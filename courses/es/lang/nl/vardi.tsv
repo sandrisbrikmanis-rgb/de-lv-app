@@ -314,7 +314,7 @@ a1:400	A1	mehr	más	meer • plus	LAB
 a1:763	A1	später	más tarde	later	DE
 a1:39	A1	Apfelsine	la naranja	sinaasappel	DE
 a1:106	A1	brauchen	necesitar	nodig hebben • hoeven	DE
-a2:229	A2	benötigen	necesitar • ser necesario	nodig hebben	DE
+a2:229	A2	benötigen	necesitar • ser necesario	nodig hebben • nodig zijn	DE
 b2:147	B2	bedürfen	precisar • ser necesario	behoeven • nodig hebben	DE
 a1:308	A1	kein	ninguno	geen	DE
 a1:436	A1	nein	no	nee • niet	LAB
@@ -726,7 +726,7 @@ a1:656	A1	wer	quién	wie	DE
 a1:657	A1	werden	convertirse en	worden	DE
 a1:658	A1	Wetter	el tiempo	weer • tijd	LAB
 a1:659	A1	wichtig	importante	belangrijk	DE
-a1:660	A1	wie	cómo • cuánto	hoe	DE
+a1:660	A1	wie	cómo • cuánto	hoe • hoeveel	DE
 a1:662	A1	wie viel	cuánto	hoeveel	DE
 a1:663	A1	Wind	el viento	wind	DE
 a1:664	A1	Zigarette	el cigarrillo	sigaret	DE
@@ -959,7 +959,7 @@ a2:1637	A2	auch	asimismo	ook	DE
 a2:370	A2	ebenfalls	igualmente	eveneens • ook	DE
 a1:569	A1	spät	tardío	laat	DE
 a1:590	A1	Tasse	la taza	kop	DE
-a2:211	A2	Becher	el vaso • la taza	beker	DE
+a2:211	A2	Becher	el vaso • la taza	glas • beker	DE
 a1:271	A1	Handy	el teléfono móvil	mobiele telefoon • mobieltje	DE
 a1:205	A1	früh	temprano	vroeg	DE
 b1:959	B1	frühzeitig	oportuno	tijdig • gepast	LAB
@@ -2196,7 +2196,7 @@ a2:1285	A2	sich auf den Weg machen	ponerse en camino	op weg gaan • zich op weg
 a2:1286	A2	sich ausziehen	desvestirse	zich uitkleden	DE
 a2:1287	A2	sich bedanken	dar las gracias	bedanken	DE
 a2:1288	A2	sich beeilen	darse prisa	zich haasten • opschieten	DE
-a2:1294	A2	sich frisieren	peinarse	je haar kammen • je kappen	DE
+a2:1294	A2	sich frisieren	peinarse	zijn haar kammen • zich kappen	DE
 a2:1295	A2	sich fühlen	sentirse	zich voelen	DE
 a2:1296	A2	sich fürchten	tener miedo	bang zijn • vrezen	DE
 a2:1297	A2	sich interessieren	interesarse por	zich interesseren • geïnteresseerd zijn	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	deksel	DE
 b2:1178	B2	Klappe	la válvula	klep	DE
 a2:1102	A2	Postkarte	la tarjeta postal	ansichtkaart • briefkaart	DE
 a2:1437	A2	Theater	el teatro	theater • schouwburg	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	toetsenbord	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	synthesizer • toetsenbord	DE
 b1:3671	B1	Tastatur	el teclado	toetsenbord	DE
 a2:1186	A2	Saison	la temporada	seizoen	DE
 a2:39	A2	angespannt	tenso	gespannen	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	uitwijken • ontwijken	DE
 b1:3087	B1	vermeiden	evitar	vermijden	DE
 b2:1303	B2	meiden	eludir	vermijden • mijden	DE
 b1:565	B1	Dasein	la existencia	bestaan	DE
-b1:396	B1	bestehen	aprobar • existir	bestaan	DE
+b1:396	B1	bestehen	aprobar • existir	slagen (voor een examen) • bestaan	DE
 b1:845	B1	existieren	existir	bestaan	DE
 b1:1	B1	Erfahrung	la experiencia	ervaring	DE
 b1:3464	B1	Erlebnis	la vivencia	belevenis	DE
@@ -4400,7 +4400,7 @@ b1:2766	B1	stöhnen	gemir	kreunen • steunen	DE
 b1:3556	B1	Manager	el/la gerente	manager	DE
 c2:36	C2	Geschäftsführer	el director general	bedrijfsleider • directeur	DE
 b1:1095	B1	Geste	el gesto	gebaar	DE
-b2:874	B2	Gebärde	el gesto • la expresión	gebaar	DE
+b2:874	B2	Gebärde	el gesto • la expresión	gebaar • gelaatsuitdrukking	DE
 b1:3235	B1	Wendung	el giro	wending	DE
 b2:2768	B2	Wende	el cambio de rumbo	koerswijziging • ommekeer	LAB
 b2:439	B2	Drehung	el giro • la vuelta	draaiing • omwenteling	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	onwel • niet lekker	DE
 b1:3032	B1	uralt	antiquísimo	oeroud • stokoud	DE
 b1:3033	B1	Ursache	la causa	oorzaak	DE
 b1:3041	B1	verärgern	enfadar	boos maken • ergeren	DE
-b1:3042	B1	Verband	el vendaje • la asociación	verband	DE
+b1:3042	B1	Verband	el vendaje • la asociación	verband • vereniging	DE
 b1:3046	B1	Verbot	la prohibición	verbod	DE
 b1:3049	B1	Verbrechen	el delito	misdaad • misdrijf	DE
 b1:3050	B1	verbreiten	difundir	verspreiden	DE
@@ -5979,7 +5979,7 @@ b2:356	B2	Datei	el archivo informático	bestand	DE
 b2:1138	B2	Hochmut	la soberbia	hoogmoed • arrogantie	DE
 b2:463	B2	Dünkel	el engreimiento	verwaandheid • eigenwaan	DE
 c1:60	C1	ekelhaft	asqueroso	walgelijk	DE
-b2:1761	B2	überfahren	atropellar • dar una pasada	overrijden	DE
+b2:1761	B2	überfahren	atropellar • dar una pasada	overrijden • eroverheen strijken	DE
 b2:1256	B2	Lohnerhöhung	el aumento salarial	loonsverhoging	DE
 c2:33	C2	Gehaltserhöhung	la subida de sueldo	salarisverhoging • loonsverhoging	DE
 b2:1993	B2	vordringen	abrirse paso	oprukken • doordringen	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	export • uitvoer	DE
 b2:741	B2	exportieren	exportar	exporteren • uitvoeren	DE
 b2:742	B2	exquisit	exquisito	exquis • uitgelezen	DE
 b2:743	B2	Extremismus	el extremismo	extremisme	DE
-b2:744	B2	Fabel	la fábula • la leyenda	fabel	DE
+b2:744	B2	Fabel	la fábula • la leyenda	fabel • legende	DE
 b2:745	B2	Fabrikat	el producto manufacturado	fabricaat • product	DE
 b2:748	B2	Fackel	la antorcha	fakkel • toorts	DE
 b2:749	B2	fahl	pálido • apagado	vaal • bleek	DE

@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	Under • Lav	LAB
 a1:105	A1	Boot	la barca	Båd	DE
 b1:1447	B1	Kahn	el bote	Pram • Båd	DE
 a1:601	A1	Toilette	el aseo	Toilet	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	Badeværelse	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	Badekar • Badeværelse	DE
 a1:65	A1	Badezimmer	el cuarto de baño	Badeværelse	DE
 a1:733	A1	Fahrkarte	el billete	Billet	DE
 a2:1440	A2	Ticket	el billete • la entrada	Billet	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	Sted	DE
 a1:416	A1	Montag	el lunes	Mandag	DE
 a2:1693	A2	montags	los lunes	Om mandagen	DE
 a1:102	A1	Bleistift	el lápiz	Blyant	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	Blyant	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	Blyant • Skriveredskab	DE
 a1:513	A1	schlecht	malo	Dårlig	DE
 a2:1230	A2	schlimm	grave	Alvorlig • Svær	LAB
 a2:277	A2	böse	malvado • enfadado	Ond • Vred	DE
@@ -422,7 +422,7 @@ a1:163	A1	Erbse	el guisante	Ært	DE
 a1:164	A1	Erde	la tierra	Jord	DE
 a1:167	A1	es	ello	Det • Den	DE
 a1:168	A1	Esslöffel	la cuchara sopera	Spiseske	DE
-a1:170	A1	euch	os • vosotros	Jer	DE
+a1:170	A1	euch	os • vosotros	Jer • I	DE
 a1:171	A1	euer	vuestro	Jeres	DE
 a1:174	A1	Familie	la familia	Familie	DE
 a1:176	A1	Farbe	el color	Farve	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	Eddike	DE
 a2:438	A2	Etikett	la etiqueta	Etiket • Mærkat	DE
 a2:440	A2	Eule	el búho	Ugle	DE
 a2:443	A2	Fabrik	la fábrica	Fabrik	DE
-a2:444	A2	Fach	el compartimento • la asignatura	Rum	DE
+a2:444	A2	Fach	el compartimento • la asignatura	Rum • Fag	DE
 a2:445	A2	Fächer	el abanico	Vifte	DE
 a2:448	A2	Fähre	el ferri	Færge	DE
 a2:449	A2	Fahrer	el conductor	Fører • Chauffør	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	At skændes • At strides	DE
 b1:352	B1	bereden	hablar de	At diskutere	DE
 b2:696	B2	erörtern	debatir	At debattere • At drøfte	LAB
 a2:1219	A2	schießen	disparar	At skyde	DE
-b1:894	B1	feuern	disparar • despedir	At skyde	DE
+b1:894	B1	feuern	disparar • despedir	At skyde • At fyre	DE
 a2:14	A2	Abstand	la distancia	Afstand	DE
 b1:886	B1	Ferne	la lejanía	Fjernhed • Det fjerne	DE
 a2:457	A2	falten	plegar	At folde • At folde sammen	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	Lykønskning	DE
 b1:1139	B1	Gratulation	la enhorabuena	Lykønskning	DE
 a2:602	A2	gratulieren	felicitar	At lykønske	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	At ønske lykke • At lykønske	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	Jernbane	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	Jernbane • Bane	DE
 a2:400	A2	Eisenbahn	el ferrocarril	Jernbane	DE
 a2:1668	A2	Festival	el festival	Festival	DE
 a2:1058	A2	Party	la fiesta	Fest	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	Endelig	DE
 a2:409	A2	endlich	por fin	Endelig	DE
 a2:1503	A2	unterschreiben	firmar	At underskrive	DE
 a2:481	A2	fest	duro	Hård • Svær	LAB
-b1:2780	B1	stramm	apretado • fuerte	Stram	DE
+b1:2780	B1	stramm	apretado • fuerte	Stram • Stærk	DE
 a2:1573	A2	Weise	la manera	Måde	DE
 a2:510	A2	Form	la forma	Form • Type	DE
 a2:156	A2	ausbilden	formar	At forme • At uddanne	LAB
@@ -2645,9 +2645,9 @@ b2:2690	B2	weitergeben	hacer llegar	At give videre	DE
 a2:1344	A2	Spaziergang	el paseo	Gåtur	DE
 a2:551	A2	Gang	el pasillo • el plato	Gang • Ret	LAB
 a2:836	A2	Korridor	el pasillo	Korridor	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	Gang	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	Opgang • Gang	DE
 a2:1251	A2	Schritt	el paso	Skridt • Overgang	LAB
-b1:2918	B1	Tritt	el paso • la patada	Trin	DE
+b1:2918	B1	Tritt	el paso • la patada	Trin • Spark	DE
 a2:1024	A2	Nudeln	los fideos	Nudler	DE
 b1:2067	B1	Paste	la pasta	Pasta	DE
 a2:525	A2	Frieden	la paz	Fred	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	Låg	DE
 b2:1178	B2	Klappe	la válvula	Klap • Ventil	DE
 a2:1102	A2	Postkarte	la tarjeta postal	Postkort	DE
 a2:1437	A2	Theater	el teatro	Teater	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	Tastatur	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	Synthesizer • Tastatur	DE
 b1:3671	B1	Tastatur	el teclado	Tastatur	DE
 a2:1186	A2	Saison	la temporada	Sæson	DE
 a2:39	A2	angespannt	tenso	Anspændt	DE
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	Uddannet	DE
 b1:996	B1	Gebirge	la cordillera	Bjergkæde	DE
 b1:997	B1	gebogen	arqueado	Buet	DE
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	Brugsanvisning	DE
-b1:1002	B1	gebunden	atado • encuadernado	Bundet	DE
+b1:1002	B1	gebunden	atado • encuadernado	Bundet • Indbundet	DE
 b1:1003	B1	Geburt	el nacimiento	Fødsel	DE
 b1:1007	B1	Gedränge	la aglomeración	Trængsel	DE
 b1:1008	B1	gedruckt	impreso	Trykt	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	At forbruge	DE
 b1:3047	B1	Verbrauch	el consumo	Forbrug	DE
 b1:450	B1	Buchhalter	el/la contable	Bogholder	DE
 b1:3721	B1	verschmutzen	contaminar	At forurene	DE
-b2:1935	B2	verseuchen	contaminar • infectar	At forurene	DE
+b2:1935	B2	verseuchen	contaminar • infectar	At forurene • At inficere	DE
 b1:754	B1	enthalten	contener	At indeholde	DE
 b2:2746	B2	beinhalten	incluir	At inkludere • At indeholde	LAB
 b1:1028	B1	Gehalt	el contenido	Indhold	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	Pant	DE
 b1:2086	B1	Pfarrer	el párroco	Præst	DE
 b1:2087	B1	Pfau	el pavo real	Påfugl	DE
 b1:2088	B1	Pfefferminze	la menta piperita	Pebermynte	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	Fløjte	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	Fløjte • Pibe	DE
 b1:2090	B1	pfeifen	silbar	At fløjte	DE
 b1:2091	B1	Pfeiler	el pilar	Søjle	DE
 b1:2092	B1	Pfiff	el silbido	Fløjt	DE
@@ -5419,7 +5419,7 @@ b1:2589	B1	Sekt	el vino espumoso	Mousserende vin	DE
 b1:2592	B1	selbstbewusst	seguro de sí mismo	Selvsikker	DE
 b1:2595	B1	Semester	el semestre	Semester	DE
 b1:2597	B1	Sender	el transmisor	Sender	DE
-b1:2598	B1	Sendung	el envío • el programa	Forsendelse	DE
+b1:2598	B1	Sendung	el envío • el programa	Forsendelse • Udsendelse	DE
 b1:2599	B1	Senior	el/la sénior	Senior	DE
 b1:2601	B1	sich senken	descender	At sænke sig	DE
 b1:2602	B1	senkrecht	vertical	Lodret	DE
@@ -5720,7 +5720,7 @@ b1:3140	B1	Volkslied	la canción popular	Folkesang	DE
 b1:3143	B1	Vollmond	la luna llena	Fuldmåne	DE
 b1:3145	B1	voraus	de antemano	På forhånd	DE
 b1:3146	B1	Vorbereitung	la preparación	Forberedelse	DE
-b1:3150	B1	vorhanden	existente • disponible	Tilgængelig	DE
+b1:3150	B1	vorhanden	existente • disponible	Eksisterende • Tilgængelig	DE
 b1:3151	B1	vorig	anterior	Forrige	DE
 b1:3155	B1	vorletzt	penúltimo	Næstsidste	DE
 b1:3163	B1	Vorspeise	el entrante	Forret	DE
@@ -5844,7 +5844,7 @@ b2:1780	B2	überwältigen	doblegar	At overvælde • At overmande	DE
 b2:231	B2	bewältigen	afrontar	At se i øjnene • At tage fat på	LAB
 b2:241	B2	bezwingen	vencer • dominar	At overvinde • At besejre	DE
 b1:2005	B1	Oberfläche	la superficie	Overflade	DE
-b1:904	B1	Fläche	la superficie • el área	Overflade	DE
+b1:904	B1	Fläche	la superficie • el área	Overflade • Areal	DE
 b1:125	B1	Annahme	la suposición	Antagelse	DE
 b2:1907	B2	Vermutung	la conjetura • la hipótesis	Antagelse • Hypotese	DE
 b1:3363	B1	Abo	la suscripción	Abonnement	DE
@@ -5966,7 +5966,7 @@ b2:700	B2	Erreger	el agente patógeno	Sygdomsfremkalder • Smitstof	DE
 c1:407	C1	Krankheitserreger	el patógeno	Sygdomsfremkalder • Patogen	DE
 b2:317	B2	Bündnis	la coalición	Koalition • Alliance	LAB
 b2:2757	B2	Halluzination	la alucinación	Hallucination	DE
-c1:474	C1	Sinnestäuschung	la ilusión sensorial • la alucinación	Hallucination	DE
+c1:474	C1	Sinnestäuschung	la ilusión sensorial • la alucinación	Sansebedrag • Hallucination	DE
 b2:1021	B2	grauen	amanecer	At gry • At dages	DE
 c1:111	C1	Morgendämmerung	el alba	Daggry	DE
 b2:2580	B2	rumlaufen	andar por ahí	At gå rundt	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	Eksport • Udførsel	DE
 b2:741	B2	exportieren	exportar	At eksportere • At udføre	DE
 b2:742	B2	exquisit	exquisito	Udsøgt • Fin	DE
 b2:743	B2	Extremismus	el extremismo	Ekstremisme	DE
-b2:744	B2	Fabel	la fábula • la leyenda	Fabel	DE
+b2:744	B2	Fabel	la fábula • la leyenda	Fabel • Sagn	DE
 b2:745	B2	Fabrikat	el producto manufacturado	Fabrikat • Produkt	DE
 b2:748	B2	Fackel	la antorcha	Fakkel	DE
 b2:749	B2	fahl	pálido • apagado	Mat • Bleg	DE
@@ -7289,7 +7289,7 @@ b2:1194	B2	Konsumgüter	los bienes de consumo	Forbrugsvarer	DE
 b2:1198	B2	korrumpieren	sobornar	At bestikke	DE
 b2:1199	B2	korrupt	sobornable	Korrupt • Bestikkelig	DE
 b2:1200	B2	Kosmonaut	el/la cosmonauta	Kosmonaut	DE
-b2:1201	B2	Krebs	el cáncer • el cangrejo	Kræft	DE
+b2:1201	B2	Krebs	el cáncer • el cangrejo	Kræft • Krebs	DE
 b2:1202	B2	Kriegszustand	el estado de guerra	Krigstilstand	DE
 b2:1203	B2	Lähmung	la parálisis	Lammelse	DE
 b2:1204	B2	Laie	el lego	Lægmand • Amatør	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	At undertvinge • At underkue	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	At undlade • At lade være med	DE
 b2:1843	B2	unterordnen	subordinar	At underordne • At underlægge	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	At underslå • At tilegne sig	DE
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	Bagvaskelse	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	Insinuation • Bagvaskelse	DE
 b2:1846	B2	Untertan	el súbdito	Undersåt	DE
 b2:1847	B2	untertauchen	bucear • sumergir	At dykke ned • At dyppe	LAB
 b2:1849	B2	unterwerfen	someter	At underkaste • At undertvinge	DE
@@ -7781,7 +7781,7 @@ b2:1895	B2	verheeren	devastar	At ødelægge	DE
 b2:1897	B2	Verhör	el interrogatorio	Forhør • Afhøring	DE
 b2:1899	B2	sich verhören	oír mal	At høre forkert	DE
 b2:1902	B2	Verleger	el editor	Forlægger • Udgiver	DE
-b2:1904	B2	Vermächtnis	el legado • el testamento	Testamente	DE
+b2:1904	B2	Vermächtnis	el legado • el testamento	Arv • Testamente	DE
 b2:1906	B2	Vermögen	el patrimonio • la capacidad	Formue • Evne	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	Politiafhøring	DE
 b2:1909	B2	Verrat	la traición	Forræderi	DE
@@ -8421,7 +8421,7 @@ c1:165	C1	Heiratsurkunde	el certificado de matrimonio	Vielsesattest	DE
 c1:166	C1	Urteil	la sentencia	Dom	DE
 c1:168	C1	verantworten	asumir la responsabilidad de	At stå til ansvar for • At påtage sig ansvaret for	DE
 c1:171	C1	Vergangenheit	el pasado	Fortid	DE
-c1:173	C1	Verlegenheit	el desconcierto • la turbación	Forlegenhed	DE
+c1:173	C1	Verlegenheit	el desconcierto • la turbación	Forvirring • Forlegenhed	DE
 c1:178	C1	sich verständigen	entenderse	At forstå hinanden • At blive enige	DE
 c1:179	C1	verständlich	comprensible	Forståelig	DE
 c1:180	C1	Vertrag	el contrato	Kontrakt	DE

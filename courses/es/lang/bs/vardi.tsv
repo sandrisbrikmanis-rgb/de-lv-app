@@ -95,7 +95,7 @@ a2:1604	A2	zubereiten	preparar la comida	kuhati • pripremati jelo	LAB
 a1:690	A1	essen	comer	jesti	DE
 a1:388	A1	Mahlzeit	la comida	obrok • hrana • ručak	LAB
 a1:411	A1	Mittagessen	el almuerzo	ručak	DE
-a1:691	A1	Essen	el alimento • la comida	hrana	DE
+a1:691	A1	Essen	el alimento • la comida	hrana • obrok	DE
 b2:1278	B2	Mahl	la comida • el banquete	obrok • gozba	DE
 a1:13	A1	Anfang	el comienzo	početak	DE
 a2:1361	A2	Start	el arranque	pokretanje • start	LAB
@@ -134,7 +134,7 @@ c1:515	C1	Verpflichtung	la obligación • el compromiso	dužnost • obaveza	DE
 a1:505	A1	sagen	decir	reći	DE
 a1:714	A1	Aussage	la afirmación	tvrdnja • izjava	LAB
 b2:370	B2	Deklaration	la declaración	deklaracija	DE
-a1:356	A1	lassen	dejar • permitir	pustiti	DE
+a1:356	A1	lassen	dejar • permitir	ostaviti • pustiti	DE
 a2:1519	A2	verlassen	abandonar	napustiti	DE
 a2:16	A2	abstellen	colocar • apagar	odložiti • isključiti	DE
 b1:1777	B1	liegen lassen	dejarse	ostaviti • zaboraviti (negdje)	LAB
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	mjesto	DE
 a1:416	A1	Montag	el lunes	ponedjeljak	DE
 a2:1693	A2	montags	los lunes	ponedjeljkom	DE
 a1:102	A1	Bleistift	el lápiz	olovka	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	olovka	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	olovka • pribor za pisanje	DE
 a1:513	A1	schlecht	malo	loš	DE
 a2:1230	A2	schlimm	grave	ozbiljan • težak	LAB
 a2:277	A2	böse	malvado • enfadado	zao • ljut	DE
@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	duž	DE
 a2:365	A2	durch	a través de	kroz	DE
 a2:1418	A2	Tanne	el abeto	jela	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	jela • novogodišnja jelka	LAB
-a2:116	A2	aufgehen	abrirse • salir	otvoriti se	DE
+a2:116	A2	aufgehen	abrirse • salir	otvoriti se • izaći	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	rasprostrijeti se • razviti se	LAB
 a2:1399	A2	streicheln	acariciar	milovati	DE
 b2:1246	B2	liebkosen	acariciar • mimar	milovati • maziti	DE
@@ -1162,7 +1162,7 @@ a2:36	A2	Änderung	la modificación	promjena • izmjena	LAB
 b1:3039	B1	Veränderung	el cambio	promjena	DE
 a2:63	A2	anstecken	prender • contagiar	zakačiti • zapaliti • zaraziti	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	zarazan	DE
-a2:67	A2	anstrengend	agotador • estresante	naporan	DE
+a2:67	A2	anstrengend	agotador • estresante	naporan • stresan	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiotik	DE
 a2:72	A2	Anwesenheit	la presencia	prisustvo	DE
 a2:76	A2	Apotheke	la farmacia	apoteka	DE
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	kolosijek	DE
 a2:190	A2	Bahnsteig	el andén	peron	DE
 a2:191	A2	Ballett	el ballet	balet	DE
 a2:192	A2	Ballon	el globo	balon	DE
-a2:193	A2	Band	la cinta • el cordón	traka	DE
+a2:193	A2	Band	la cinta • el cordón	traka • uzica	DE
 a2:194	A2	Bank	el banco	banka	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	bankovni račun	DE
 a2:197	A2	bar	en efectivo	gotovinom	DE
@@ -1241,7 +1241,7 @@ a2:221	A2	behalten	conservar • recordar	zadržati • zapamtiti	DE
 a2:223	A2	beißen	morder	gristi	DE
 a2:228	A2	bellen	ladrar	lajati	DE
 a2:231	A2	Benzin	la gasolina	benzin	DE
-a2:232	A2	bequem	cómodo • práctico	udoban	DE
+a2:232	A2	bequem	cómodo • práctico	udoban • praktičan	DE
 a2:236	A2	Beschreibung	la descripción	opis	DE
 a2:237	A2	Besen	la escoba	metla	DE
 a2:238	A2	besitzen	poseer	posjedovati	DE
@@ -1405,10 +1405,10 @@ a2:557	A2	Gas	el gas	gas	DE
 a2:558	A2	Gasse	el callejón	uličica	DE
 a2:559	A2	Gebäck	las pastas • los productos de pastelería	keksi • slastičarski proizvodi	DE
 a2:561	A2	Geburtstag	el cumpleaños	rođendan	DE
-a2:562	A2	Gedanke	el pensamiento • la idea	misao	DE
+a2:562	A2	Gedanke	el pensamiento • la idea	misao • ideja	DE
 a2:563	A2	Gedicht	el poema	pjesma	DE
 a2:564	A2	Gefahr	el peligro	opasnost	DE
-a2:565	A2	gefährlich	peligroso • arriesgado	opasan	DE
+a2:565	A2	gefährlich	peligroso • arriesgado	opasan • rizičan	DE
 a2:566	A2	Gefängnis	la prisión	zatvor	DE
 a2:570	A2	gegenüber	frente a • en comparación con	nasuprot • u poređenju s	DE
 a2:572	A2	gehören	pertenecer	pripadati	DE
@@ -1691,7 +1691,7 @@ b1:2962	B1	üblich	usual	uobičajen • običan	DE
 a2:321	A2	damit	con eso	time	DE
 b2:1114	B2	hierdurch	con esto	time • ovim	LAB
 a2:1202	A2	schalten	cambiar de marcha	promijeniti brzinu	LAB
-a2:1509	A2	verbinden	conectar • vendar	povezati	DE
+a2:1509	A2	verbinden	conectar • vendar	povezati • previti	DE
 b1:3382	B1	anschließen	conectar	priključiti	DE
 b2:901	B2	geläufig	conocido • fluido	poznat • tečan (o jeziku)	LAB
 a2:1735	A2	Tipp	el consejo	savjet • vijeće	LAB
@@ -1767,7 +1767,7 @@ a2:1494	A2	unangenehm	desagradable	neugodan	DE
 c1:503	C1	verdrießlich	desagradable • malhumorado	neprijatan • mrzovoljan • iznerviran	DE
 a2:154	A2	ausarbeiten	elaborar	izraditi • razraditi	LAB
 b1:764	B1	entwickeln	desarrollar	razvijati	DE
-a2:1291	A2	sich erholen	descansar • recuperarse	odmoriti se	DE
+a2:1291	A2	sich erholen	descansar • recuperarse	odmoriti se • oporaviti se	DE
 a2:1647	A2	ausruhen	descansar	odmoriti se	DE
 b1:2222	B1	rasten	hacer un alto	zastati • napraviti pauzu	LAB
 b1:2353	B1	ruhen	reposar	odmarati se • počivati	LAB
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	preuzeti • istovariti	LAB
 a2:145	A2	auftauen	descongelar	odmrznuti	DE
 a2:235	A2	beschreiben	describir	opisati	DE
 b1:2432	B1	schildern	relatar	pripovijedati • opisati	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	opisati	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	opisati drugim riječima • ponovo napisati	DE
 a2:1664	A2	Ermäßigung	el descuento	popust	DE
 b1:3608	B1	Rabatt	la rebaja	popust • sniženje	LAB
 a2:1181	A2	rutschen	resbalar	skliznuti • okliznuti se	LAB
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	čestitka	DE
 b1:1139	B1	Gratulation	la enhorabuena	čestitka	DE
 a2:602	A2	gratulieren	felicitar	čestitati	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	čestitati	LAB
-a2:187	A2	Bahn	el ferrocarril • la pista	željeznica	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	željeznica • staza	DE
 a2:400	A2	Eisenbahn	el ferrocarril	željeznica	DE
 a2:1668	A2	Festival	el festival	festival	DE
 a2:1058	A2	Party	la fiesta	zabava	DE
@@ -1997,7 +1997,7 @@ a2:1607	A2	Zuhause	el hogar	dom	DE
 a2:647	A2	Heim	el hogar • el refugio	dom	DE
 b1:1214	B1	Haushalt	la unidad doméstica	domaćinstvo	DE
 a2:294	A2	Brotlaib	la hogaza	vekna hljeba	DE
-a2:377	A2	ehrlich	honesto • sincero	iskren	DE
+a2:377	A2	ehrlich	honesto • sincero	pošten • iskren	DE
 c1:277	C1	ehrenhaft	honrado • honorable	pošten • častan	LAB
 a2:954	A2	Mode	la moda	moda	DE
 a2:956	A2	modern	moderno	moderan	DE
@@ -2063,7 +2063,7 @@ a2:1071	A2	Pfanne	la sartén	tiganj	DE
 a2:1073	A2	Pfeffer	la pimienta	biber	DE
 a2:1074	A2	Pfefferkuchen	la galleta de especias	medenjak	DE
 a2:1075	A2	Pfirsich	el melocotón	breskva	DE
-a2:1077	A2	Pflaster	la tirita • el adoquinado	flaster	DE
+a2:1077	A2	Pflaster	la tirita • el adoquinado	flaster • kaldrma	DE
 a2:1078	A2	Pflaume	la ciruela	šljiva	DE
 a2:1079	A2	Pflicht	la obligación	obaveza	DE
 a2:1081	A2	Physik	la física	fizika	DE
@@ -2571,7 +2571,7 @@ b1:1351	B1	indessen	entretanto	u međuvremenu	DE
 a2:955	A2	Modell	el modelo	model	DE
 b1:3147	B1	Vorbild	el modelo a seguir	uzor	DE
 a2:1394	A2	stören	molestar	smetati • gnjaviti	LAB
-a2:84	A2	ärgern	irritar • enfadar	nervirati	DE
+a2:84	A2	ärgern	irritar • enfadar	nervirati • naljutiti	DE
 b2:177	B2	belästigen	importunar • acosar	smetati • uznemiravati • dosađivati	DE
 a2:83	A2	ärgerlich	irritante • enfadado	iritantan • ljut	DE
 b2:1215	B2	lästig	molesto	dosadan • naporan	DE
@@ -2614,7 +2614,7 @@ b1:344	B1	beobachten	observar	posmatrati	DE
 a2:306	A2	Chance	la oportunidad • la posibilidad	šansa	DE
 b1:1046	B1	Gelegenheit	la oportunidad	prilika	DE
 a2:1045	A2	Ordnung	el orden	red	DE
-a2:61	A2	Anordnung	la orden • la disposición	naredba	DE
+a2:61	A2	Anordnung	la orden • la disposición	naredba • raspored	DE
 b2:1410	B2	Order	la orden • el encargo	naredba • komanda • zadatak	DE
 b2:683	B2	Erlass	el decreto • la condonación	uredba • otpis (duga)	LAB
 b2:875	B2	Gebot	el mandato • el mandamiento	nalog • zapovijest	LAB
@@ -2645,7 +2645,7 @@ b2:2690	B2	weitergeben	hacer llegar	dostaviti • proslijediti	LAB
 a2:1344	A2	Spaziergang	el paseo	šetnja	DE
 a2:551	A2	Gang	el pasillo • el plato	hodnik • slijed jela	LAB
 a2:836	A2	Korridor	el pasillo	hodnik	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	hodnik	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	stepenište • hodnik	DE
 a2:1251	A2	Schritt	el paso	korak • prijelaz	LAB
 b1:2918	B1	Tritt	el paso • la patada	korak • udarac nogom	DE
 a2:1024	A2	Nudeln	los fideos	rezanci • tjestenina	DE
@@ -2735,7 +2735,7 @@ a2:977	A2	nachdenken	reflexionar	razmišljati	DE
 b1:2950	B1	überlegen	considerar	razmotriti • smatrati	LAB
 a2:1215	A2	schenken	regalar	pokloniti	DE
 b1:3099	B1	verschenken	obsequiar	pokloniti • darovati	LAB
-a2:594	A2	gießen	regar • verter	zalijevati	DE
+a2:594	A2	gießen	regar • verter	zalijevati • sipati	DE
 b1:292	B1	begießen	regar	zalijevati	DE
 a2:1615	A2	zurückkommen	volver	vratiti se	DE
 b1:3290	B1	zurückkehren	regresar	vratiti se	DE
@@ -4354,7 +4354,7 @@ b1:1881	B1	misslingen	salir mal	ne uspjeti • poći po zlu	LAB
 b2:1932	B2	versagen	negar • fallar	uskratiti • zakazati	LAB
 b2:2638	B2	verfehlen	fallar	promašiti	DE
 b1:2355	B1	Ruhm	la fama	slava	DE
-b1:370	B1	Berühmtheit	la fama • la celebridad	slava	DE
+b1:370	B1	Berühmtheit	la fama • la celebridad	slava • slavna osoba	DE
 b1:1768	B1	Leuchtturm	el faro	svjetionik	DE
 b1:2421	B1	Scheinwerfer	el reflector • el faro	reflektor • far	LAB
 b1:1014	B1	Gefallen	el favor	usluga	DE
@@ -5760,7 +5760,7 @@ b1:3229	B1	Weltkrieg	la guerra mundial	svjetski rat	DE
 b1:3230	B1	Weltmeister	el campeón mundial	svjetski šampion	DE
 b1:3231	B1	Weltraum	el espacio exterior	svemir • kosmos	LAB
 b1:3232	B1	Weltteil	el continente	dio svijeta • kontinent	LAB
-b1:3234	B1	sich wenden	girarse • dirigirse a	okrenuti se	DE
+b1:3234	B1	sich wenden	girarse • dirigirse a	okrenuti se • obratiti se	DE
 b1:3240	B1	wertlos	sin valor	bezvrijedan	DE
 b1:3242	B1	wesentlich	esencial	bitan • suštinski	DE
 b1:3244	B1	westlich	occidental	zapadni	DE

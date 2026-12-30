@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	alla • matala	LAB
 a1:105	A1	Boot	la barca	vene	DE
 b1:1447	B1	Kahn	el bote	vene	LAB
 a1:601	A1	Toilette	el aseo	vessa • wc	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	kylpyhuone	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	kylpyamme • kylpyhuone	DE
 a1:65	A1	Badezimmer	el cuarto de baño	kylpyhuone	DE
 a1:733	A1	Fahrkarte	el billete	matkalippu	DE
 a2:1440	A2	Ticket	el billete • la entrada	lippu	DE
@@ -314,8 +314,8 @@ a1:400	A1	mehr	más	enemmän	DE
 a1:763	A1	später	más tarde	myöhemmin	DE
 a1:39	A1	Apfelsine	la naranja	appelsiini	DE
 a1:106	A1	brauchen	necesitar	tarvita	DE
-a2:229	A2	benötigen	necesitar • ser necesario	tarvita	DE
-b2:147	B2	bedürfen	precisar • ser necesario	tarvita	DE
+a2:229	A2	benötigen	necesitar • ser necesario	tarvita • olla tarpeen	DE
+b2:147	B2	bedürfen	precisar • ser necesario	tarvita • olla tarpeen	DE
 a1:308	A1	kein	ninguno	ei mikään • ei yhtään	DE
 a1:436	A1	nein	no	ei	DE
 a1:18	A1	Abend	la tarde	iltapäivä • ilta	LAB
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	etikka	DE
 a2:438	A2	Etikett	la etiqueta	etiketti	DE
 a2:440	A2	Eule	el búho	pöllö	DE
 a2:443	A2	Fabrik	la fábrica	tehdas	DE
-a2:444	A2	Fach	el compartimento • la asignatura	lokero	DE
+a2:444	A2	Fach	el compartimento • la asignatura	lokero • oppiaine	DE
 a2:445	A2	Fächer	el abanico	viuhka	DE
 a2:448	A2	Fähre	el ferri	lautta	DE
 a2:449	A2	Fahrer	el conductor	kuljettaja • ajaja	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	ladata (verkosta) • purkaa (kuorma)	LAB
 a2:145	A2	auftauen	descongelar	sulattaa	DE
 a2:235	A2	beschreiben	describir	kuvata • kuvailla	DE
 b1:2432	B1	schildern	relatar	kuvailla • kuvata	DE
-b2:1796	B2	umschreiben	parafrasear • reescribir	kuvailla	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	ilmaista toisin sanoin • kirjoittaa uudelleen	DE
 a2:1664	A2	Ermäßigung	el descuento	alennus	DE
 b1:3608	B1	Rabatt	la rebaja	alennus	DE
 a2:1181	A2	rutschen	resbalar	liukua	DE
@@ -1905,7 +1905,7 @@ a2:656	A2	herrlich	magnífico	ihana • upea	DE
 b1:1151	B1	großartig	extraordinario	poikkeuksellinen • loistava	LAB
 b1:1257	B1	hervorragend	sobresaliente	erinomainen	DE
 c1:64	C1	fabelhaft	fabuloso	upea • erinomainen	DE
-a2:1518	A2	verlangen	pedir • exigir	vaatia	DE
+a2:1518	A2	verlangen	pedir • exigir	pyytää • vaatia	DE
 b1:931	B1	fordern	exigir	vaatia	DE
 b2:152	B2	begehren	solicitar • desear	pyytää • haluta	LAB
 a2:424	A2	erklären	explicar	selittää	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	onnittelu	DE
 b1:1139	B1	Gratulation	la enhorabuena	onnittelu	DE
 a2:602	A2	gratulieren	felicitar	onnitella	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	onnitella	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	rautatie	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	rautatie • rata	DE
 a2:400	A2	Eisenbahn	el ferrocarril	rautatie	DE
 a2:1668	A2	Festival	el festival	festivaali	DE
 a2:1058	A2	Party	la fiesta	juhlat	DE
@@ -2689,7 +2689,7 @@ a2:983	A2	Nachspeise	el postre	jälkiruoka	DE
 a2:1301	A2	sich üben	ejercitarse	harjoitella	DE
 a2:1481	A2	üben	practicar	harjoitella	DE
 b1:2909	B1	treiben	empujar • practicar	työntää • harrastaa	LAB
-b2:589	B2	einüben	aprender • ensayar	harjoitella	DE
+b2:589	B2	einüben	aprender • ensayar	opetella • harjoitella	DE
 a2:1534	A2	vorbereiten	preparar	valmistella • valmistaa	DE
 b1:2365	B1	rüsten	prepararse • armarse	varustautua • valmistautua	DE
 a2:1542	A2	vorstellen	presentar	esitellä • esittää	LAB
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	tapahtua • sattua	DE
 b2:2857	B2	widerfahren	sucederle	tapahtua	DE
 a2:1240	A2	Schmutz	la suciedad	lika	DE
 b2:435	B2	Dreck	la mugre • el barro	lika • muta	LAB
-a2:272	A2	Boden	el suelo • la tierra	lattia	DE
+a2:272	A2	Boden	el suelo • la tierra	lattia • maa	DE
 a2:546	A2	Fußboden	el suelo	lattia	DE
 a2:1224	A2	Schlaf	el sueño	uni • unelma	LAB
 a2:875	A2	Leid	el sufrimiento • la pena	kärsimys • suru	DE
@@ -3728,7 +3728,7 @@ b1:1135	B1	Graben	la zanja	oja	DE
 b1:1136	B1	Grad	el grado	aste	DE
 b1:1137	B1	Graffiti	el grafiti	graffiti	DE
 b1:1142	B1	Grenzübergang	el paso fronterizo	rajanylityspaikka	DE
-b1:1144	B1	Griff	el mango • el asa	kahva • varsi	DE
+b1:1144	B1	Griff	el mango • el asa	varsi • kahva	DE
 b1:1145	B1	griffbereit	a mano	käsillä • ulottuvilla	DE
 b1:1146	B1	Grillkohle	el carbón para barbacoa	grillihiili	DE
 b1:1148	B1	Grillspieß	la brocheta de barbacoa	grillivarras	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	kuluttaa	DE
 b1:3047	B1	Verbrauch	el consumo	kulutus	DE
 b1:450	B1	Buchhalter	el/la contable	kirjanpitäjä	DE
 b1:3721	B1	verschmutzen	contaminar	saastuttaa	DE
-b2:1935	B2	verseuchen	contaminar • infectar	saastuttaa	DE
+b2:1935	B2	verseuchen	contaminar • infectar	saastuttaa • tartuttaa	DE
 b1:754	B1	enthalten	contener	sisältää	DE
 b2:2746	B2	beinhalten	incluir	sisältää	DE
 b1:1028	B1	Gehalt	el contenido	pitoisuus • sisältö	DE
@@ -5088,7 +5088,7 @@ b1:711	B1	einstecken	meter • insertar	pistää • laittaa sisään	LAB
 b2:2526	B2	reinziehen	arrastrar hacia dentro	vetää sisään	DE
 b1:1878	B1	Mischung	la mezcla	sekoitus	DE
 b1:1877	B1	Mine	la mina	kaivos • miina	DE
-b2:194	B2	Bergwerk	la explotación minera • el pozo minero	kaivos	DE
+b2:194	B2	Bergwerk	la explotación minera • el pozo minero	kaivos • kaivoskuilu	DE
 b1:1879	B1	miserabel	pésimo	surkea • kurja	DE
 b2:2695	B2	armselig	miserable	surkea	DE
 b1:578	B1	derselbe	el mismo	sama	DE
@@ -6595,11 +6595,11 @@ b2:221	B2	beteuern	aseverar	vakuuttaa	DE
 b2:224	B2	Betriebsrat	el comité de empresa	henkilöstöneuvosto	DE
 b2:225	B2	Betrug	el fraude • el engaño	petos • huijaus	DE
 b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	antaa lomaa • pidättää virasta	DE
-b2:227	B2	Beute	el botín • el trofeo	saalis	DE
+b2:227	B2	Beute	el botín • el trofeo	saalis • trofee	DE
 b2:229	B2	sich bewähren	demostrar su valía	osoittautua hyväksi • osoittaa kykynsä	DE
 b2:230	B2	bewährt	probado • fiable	koeteltu • luotettava	DE
 b2:232	B2	bewandert	versado	perehtynyt • asiantunteva	DE
-b2:233	B2	Bewässerung	el riego • el sistema de riego	kastelu	DE
+b2:233	B2	Bewässerung	el riego • el sistema de riego	kastelu • kastelujärjestelmä	DE
 b2:238	B2	bezeugen	atestiguar	todistaa	DE
 b2:240	B2	bezüglich	en lo referente a	koskien	DE
 b2:245	B2	Bildhauer	el escultor	kuvanveistäjä	DE
@@ -6854,7 +6854,7 @@ b2:519	B2	Eidechse	la lagartija	sisilisko	DE
 b2:521	B2	Eifer	el afán • el entusiasmo	into • innokkuus • ahkeruus	DE
 b2:522	B2	eifrig	diligente • entusiasta	innokas • ahkera	DE
 b2:524	B2	eigenhändig	de propia mano	omakätinen	DE
-b2:525	B2	Eigenliebe	el amor propio • el egoísmo	itserakkaus	DE
+b2:525	B2	Eigenliebe	el amor propio • el egoísmo	itserakkaus • itsekkyys	DE
 b2:528	B2	eigenwillig	obstinado • arbitrario	itsepäinen • mielivaltainen	LAB
 b2:530	B2	Eilbrief	la carta urgente	pikakirje	DE
 b2:531	B2	einäschern	incinerar • reducir a cenizas	tuhkata • polttaa	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	perustuslaki	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	tavaraliikenne • tavarankuljetus	DE
 c1:376	C1	Haft	la detención	vankeus • pidätys	DE
 c1:377	C1	Haftbefehl	la orden de detención	pidätysmääräys	DE
-c1:378	C1	haften	responder de • avalar	olla vastuussa	LAB
+c1:378	C1	haften	responder de • avalar	olla vastuussa • taata	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	säilyvyysaika	DE
 c1:382	C1	Handelsvertretung	la representación comercial	kauppaedustusto	DE
 c1:383	C1	Hauptversammlung	la junta general	yhtiökokous	DE

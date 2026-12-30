@@ -1,6 +1,6 @@
 id	level	de	es	glosa	avots
 a1:426	A1	nach	a • después de	til • etter	DE
-a1:668	A1	zu	a • en	til	DE
+a1:668	A1	zu	a • en	til • hos	DE
 a1:461	A1	oft	a menudo	ofte	DE
 a2:636	A2	häufig	frecuentemente	ofte • hyppig	DE
 b1:3135	B1	vielfach	repetidas veces	gjentekne gonger • mange gonger	LAB
@@ -345,7 +345,7 @@ a1:9	A1	alles	todo	alt	DE
 a1:10	A1	alt	viejo	gammal	DE
 a1:11	A1	Alter	la edad	alder	DE
 a1:21	A1	aber	pero	men	DE
-a1:22	A1	achten	respetar • observar	respektere • halde	DE
+a1:22	A1	achten	respetar • observar	respektere • overhalde	DE
 a1:25	A1	Album	el álbum	album	DE
 a1:34	A1	Antenne	la antena	antenne	DE
 a1:37	A1	Anzug	el traje	dress	DE
@@ -492,7 +492,7 @@ a1:268	A1	Handschuh	el guante	hanske • vott	DE
 a1:269	A1	Handtasche	el bolso	handveske	DE
 a1:270	A1	Handtuch	la toalla	handkle	DE
 a1:275	A1	heiß	caliente	varm • heit	DE
-a1:276	A1	heißen	llamarse • significar	heite	DE
+a1:276	A1	heißen	llamarse • significar	heite • tyde	DE
 a1:279	A1	Herbst	el otoño	haust	DE
 a1:280	A1	Herr	el señor	herre • herr	DE
 a1:281	A1	heute	hoy	i dag	DE
@@ -1935,7 +1935,7 @@ a2:1229	A2	schließlich	finalmente	til slutt • endeleg	DE
 a2:409	A2	endlich	por fin	endeleg • til slutt	DE
 a2:1503	A2	unterschreiben	firmar	skrive under • underskrive	DE
 a2:481	A2	fest	duro	hard • fast • vanskeleg	LAB
-b1:2780	B1	stramm	apretado • fuerte	stram	DE
+b1:2780	B1	stramm	apretado • fuerte	stram • sterk	DE
 a2:1573	A2	Weise	la manera	måte	DE
 a2:510	A2	Form	la forma	form • type	DE
 a2:156	A2	ausbilden	formar	forme • utdanne	LAB
@@ -2615,7 +2615,7 @@ a2:306	A2	Chance	la oportunidad • la posibilidad	sjanse • moglegheit	DE
 b1:1046	B1	Gelegenheit	la oportunidad	høve • moglegheit	DE
 a2:1045	A2	Ordnung	el orden	orden	DE
 a2:61	A2	Anordnung	la orden • la disposición	påbod • ordning	DE
-b2:1410	B2	Order	la orden • el encargo	ordre	DE
+b2:1410	B2	Order	la orden • el encargo	ordre • oppdrag	DE
 b2:683	B2	Erlass	el decreto • la condonación	dekret • ettergjeving	LAB
 b2:875	B2	Gebot	el mandato • el mandamiento	påbod • mandat • bod	LAB
 a2:1044	A2	ordnen	ordenar	ordne • sortere	DE
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	danna • utdanna	DE
 b1:996	B1	Gebirge	la cordillera	fjellkjede	DE
 b1:997	B1	gebogen	arqueado	krum • bøygd	LAB
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	bruksrettleiing	DE
-b1:1002	B1	gebunden	atado • encuadernado	bunden	DE
+b1:1002	B1	gebunden	atado • encuadernado	bunden • innbunden	DE
 b1:1003	B1	Geburt	el nacimiento	fødsel	DE
 b1:1007	B1	Gedränge	la aglomeración	trengsel	DE
 b1:1008	B1	gedruckt	impreso	trykt	DE
@@ -4354,7 +4354,7 @@ b1:1881	B1	misslingen	salir mal	mislukkast	DE
 b2:1932	B2	versagen	negar • fallar	svikte • nekte	DE
 b2:2638	B2	verfehlen	fallar	bomma	DE
 b1:2355	B1	Ruhm	la fama	ry • ære	DE
-b1:370	B1	Berühmtheit	la fama • la celebridad	ry	DE
+b1:370	B1	Berühmtheit	la fama • la celebridad	ry • kjendis	DE
 b1:1768	B1	Leuchtturm	el faro	fyrtårn	DE
 b1:2421	B1	Scheinwerfer	el reflector • el faro	lyskastar • frontlykt	DE
 b1:1014	B1	Gefallen	el favor	teneste	DE
@@ -4371,7 +4371,7 @@ b1:3477	B1	flexibel	flexible	fleksibel	DE
 b2:242	B2	biegsam	maleable	bøyeleg • fleksibel	DE
 b1:2319	B1	rinnen	correr	springe • renne	LAB
 b1:2802	B1	strömen	fluir	strøyme	DE
-b2:111	B2	ausströmen	emanar • irradiar	strøyme ut	DE
+b2:111	B2	ausströmen	emanar • irradiar	strøyme ut • stråle ut	DE
 b1:2173	B1	Prospekt	el folleto	brosjyre • prospekt	DE
 b1:1273	B1	Hintergrund	el fondo	botn • bakgrunn • fond	LAB
 b1:2727	B1	stärken	fortalecer	styrke	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	pant	DE
 b1:2086	B1	Pfarrer	el párroco	prest • sokneprest	DE
 b1:2087	B1	Pfau	el pavo real	påfugl	DE
 b1:2088	B1	Pfefferminze	la menta piperita	peparmynte	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	fløyte	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	fløyte • pipe	DE
 b1:2090	B1	pfeifen	silbar	plystre	DE
 b1:2091	B1	Pfeiler	el pilar	pilar • søyle	DE
 b1:2092	B1	Pfiff	el silbido	plystring • fløytesignal	DE
@@ -5885,7 +5885,7 @@ b2:1619	B2	schwerfällig	pesado	tung • kjedeleg • klossete	LAB
 b1:2335	B1	rösten	tostar	riste	DE
 b1:2889	B1	toasten	tostar pan	riste	DE
 b1:3404	B1	ausrichten	transmitir	bringe vidare	LAB
-b2:1771	B2	übermitteln	comunicar • remitir	sende over	DE
+b2:1771	B2	übermitteln	comunicar • remitir	melde frå om • sende over	DE
 c1:160	C1	transportieren	transportar	transportere	DE
 b1:3688	B1	Transport	el transporte	transport	DE
 c1:514	C1	Verkehrswesen	el sistema de transporte	samferdsel • transportvesen	DE
@@ -6196,7 +6196,7 @@ b2:722	B2	sich erweisen	revelarse como	vise seg	DE
 b2:2782	B2	offenbaren	revelar	openberra	DE
 b2:630	B2	enthüllen	desvelar	avsløre • avdekkje	DE
 b2:129	B2	Bankraub	el atraco a un banco	bankran	DE
-b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnappe	DE
+b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnappe • ta som gissel	DE
 b2:626	B2	entführen	raptar	bortføre • kidnappe	DE
 b2:1381	B2	Niederschlag	el sedimento • la precipitación	nedbør • botnfall	DE
 b2:280	B2	Bodensatz	los posos	botnfall • sediment • berme	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	eksport • utførsel	DE
 b2:741	B2	exportieren	exportar	eksportere • føre ut	DE
 b2:742	B2	exquisit	exquisito	utsøkt • fin	DE
 b2:743	B2	Extremismus	el extremismo	ekstremisme	DE
-b2:744	B2	Fabel	la fábula • la leyenda	fabel	DE
+b2:744	B2	Fabel	la fábula • la leyenda	fabel • segn	DE
 b2:745	B2	Fabrikat	el producto manufacturado	fabrikat • produkt	DE
 b2:748	B2	Fackel	la antorcha	fakkel	DE
 b2:749	B2	fahl	pálido • apagado	bleik • matt • gusten	DE
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	regional geografi	DE
 b2:1210	B2	Landsmann	el/la compatriota	landsmann	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	landing • landgang	DE
 b2:1212	B2	Landzunge	la lengua de tierra	landtunge • odde	DE
-b2:1213	B2	langfristig	a largo plazo • duradero	langsiktig	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	langsiktig • langvarig	DE
 b2:1214	B2	länglich	alargado	avlang	DE
 b2:1217	B2	lauern	acechar	ligge på lur	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	stafett	DE
@@ -7463,7 +7463,7 @@ b2:1429	B2	parteilich	partidista	partipolitisk • partitru	DE
 b2:1430	B2	parteilos	sin afiliación política	partilaus	DE
 b2:1431	B2	Parteimitglied	el miembro del partido	partimedlem	DE
 b2:1432	B2	Parteitag	el congreso del partido	landsmøte • partikongress	DE
-b2:1433	B2	Partikel	la partícula • el grano	partikkel	DE
+b2:1433	B2	Partikel	la partícula • el grano	partikkel • korn	DE
 b2:1434	B2	Pater	el padre • el fraile	pater • munk	LAB
 b2:1435	B2	Peepshow	el espectáculo erótico de cabina	peepshow	DE
 b2:1437	B2	Pendelverkehr	el servicio de cercanías • el servicio de lanzadera	pendeltrafikk • skytteltrafikk	LAB
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	forhøyr • avhøyr	DE
 b2:1899	B2	sich verhören	oír mal	høyre feil	DE
 b2:1902	B2	Verleger	el editor	forleggjar • utgjevar	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	testamente • arv	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	formue	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	formue • evne	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	avhøyr	DE
 b2:1909	B2	Verrat	la traición	svik • forræderi	DE
 b2:1910	B2	Vers	el verso	vers • strofe	DE
@@ -7809,7 +7809,7 @@ b2:1950	B2	Vertretung	la sustitución • la representación	vikariat • repres
 b2:1951	B2	verwalten	administrar	forvalte • administrere	DE
 b2:1956	B2	Verwendung	la utilización	bruk • anvending	DE
 b2:1957	B2	verwickeln	enredar • implicar	vikle inn • involvere	DE
-b2:1959	B2	Verwirrung	la confusión • el desconcierto	forvirring	DE
+b2:1959	B2	Verwirrung	la confusión • el desconcierto	forveksling • forvirring	DE
 b2:1960	B2	verwöhnen	mimar	skjemme bort	DE
 b2:1961	B2	verwundern	asombrar	undre • forundre	DE
 b2:1963	B2	Verwüstung	la devastación	øydelegging • herjing	DE
@@ -8421,7 +8421,7 @@ c1:165	C1	Heiratsurkunde	el certificado de matrimonio	vigselattest	DE
 c1:166	C1	Urteil	la sentencia	dom	DE
 c1:168	C1	verantworten	asumir la responsabilidad de	stå til ansvar for • ta ansvar for	DE
 c1:171	C1	Vergangenheit	el pasado	fortid	DE
-c1:173	C1	Verlegenheit	el desconcierto • la turbación	forlegenheit	DE
+c1:173	C1	Verlegenheit	el desconcierto • la turbación	forvirring • forlegenheit	DE
 c1:178	C1	sich verständigen	entenderse	forstå kvarandre • bli samde	DE
 c1:179	C1	verständlich	comprensible	forståeleg	DE
 c1:180	C1	Vertrag	el contrato	kontrakt • avtale	DE

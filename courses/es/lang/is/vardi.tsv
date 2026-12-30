@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	undir • lágur	LAB
 a1:105	A1	Boot	la barca	bátur	DE
 b1:1447	B1	Kahn	el bote	bátur	LAB
 a1:601	A1	Toilette	el aseo	klósett • salerni	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	baðherbergi	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	baðkar • baðherbergi	DE
 a1:65	A1	Badezimmer	el cuarto de baño	baðherbergi	DE
 a1:733	A1	Fahrkarte	el billete	farmiði	DE
 a2:1440	A2	Ticket	el billete • la entrada	miði	DE
@@ -314,7 +314,7 @@ a1:400	A1	mehr	más	meira • plús	LAB
 a1:763	A1	später	más tarde	seinna	DE
 a1:39	A1	Apfelsine	la naranja	appelsína	DE
 a1:106	A1	brauchen	necesitar	þurfa	DE
-a2:229	A2	benötigen	necesitar • ser necesario	þurfa	DE
+a2:229	A2	benötigen	necesitar • ser necesario	þurfa • vera nauðsynlegt	DE
 b2:147	B2	bedürfen	precisar • ser necesario	þurfa • þarfnast	DE
 a1:308	A1	kein	ninguno	enginn • ekki neinn	DE
 a1:436	A1	nein	no	nei • ekki	LAB
@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	meðfram	DE
 a2:365	A2	durch	a través de	í gegnum	DE
 a2:1418	A2	Tanne	el abeto	þinur	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	þinur • jólatré	LAB
-a2:116	A2	aufgehen	abrirse • salir	opnast	DE
+a2:116	A2	aufgehen	abrirse • salir	opnast • koma upp	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	opnast • þróast	LAB
 a2:1399	A2	streicheln	acariciar	strjúka • klappa	DE
 b2:1246	B2	liebkosen	acariciar • mimar	gæla við • strjúka	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	edik	DE
 a2:438	A2	Etikett	la etiqueta	merkimiði	DE
 a2:440	A2	Eule	el búho	ugla	DE
 a2:443	A2	Fabrik	la fábrica	verksmiðja	DE
-a2:444	A2	Fach	el compartimento • la asignatura	hólf	DE
+a2:444	A2	Fach	el compartimento • la asignatura	hólf • námsgrein	DE
 a2:445	A2	Fächer	el abanico	blævængur	DE
 a2:448	A2	Fähre	el ferri	ferja	DE
 a2:449	A2	Fahrer	el conductor	ökumaður • bílstjóri	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	snerting	DE
 a2:433	A2	erzählen	contar	segja frá • telja	LAB
 a2:1062	A2	Passwort	la contraseña	lykilorð	DE
 b2:1426	B2	Parole	la contraseña • la consigna	lykilorð • slagorð	DE
-a2:65	A2	anstellen	encender • contratar	kveikja á	DE
+a2:65	A2	anstellen	encender • contratar	kveikja á • ráða í vinnu	DE
 b2:2342	B2	engagieren	contratar	ráða	DE
 a2:587	A2	Gespräch	la conversación	samtal • viðtal	DE
 b1:3705	B1	Unterhaltung	la charla	spjall • samtal	LAB
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	rífast • deila	DE
 b1:352	B1	bereden	hablar de	ræða	DE
 b2:696	B2	erörtern	debatir	ræða • fjalla um	DE
 a2:1219	A2	schießen	disparar	skjóta	DE
-b1:894	B1	feuern	disparar • despedir	skjóta	DE
+b1:894	B1	feuern	disparar • despedir	skjóta • segja upp	DE
 a2:14	A2	Abstand	la distancia	fjarlægð • bil	DE
 b1:886	B1	Ferne	la lejanía	fjarlægð • fjarski	DE
 a2:457	A2	falten	plegar	brjóta saman	DE
@@ -1905,7 +1905,7 @@ a2:656	A2	herrlich	magnífico	dásamlegur • frábær	DE
 b1:1151	B1	großartig	extraordinario	frábær • stórkostlegur	DE
 b1:1257	B1	hervorragend	sobresaliente	framúrskarandi	DE
 c1:64	C1	fabelhaft	fabuloso	stórkostlegur • frábær	DE
-a2:1518	A2	verlangen	pedir • exigir	krefjast	DE
+a2:1518	A2	verlangen	pedir • exigir	biðja um • krefjast	DE
 b1:931	B1	fordern	exigir	krefjast	DE
 b2:152	B2	begehren	solicitar • desear	krefjast • þrá	LAB
 a2:424	A2	erklären	explicar	útskýra	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	hamingjuósk	DE
 b1:1139	B1	Gratulation	la enhorabuena	hamingjuósk	DE
 a2:602	A2	gratulieren	felicitar	óska til hamingju	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	óska til hamingju	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	járnbraut	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	járnbraut • braut	DE
 a2:400	A2	Eisenbahn	el ferrocarril	járnbraut	DE
 a2:1668	A2	Festival	el festival	hátíð	DE
 a2:1058	A2	Party	la fiesta	veisla • partí	DE
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	sjóða	DE
 a2:446	A2	Faden	el hilo	þráður	DE
 b1:980	B1	Garn	el hilado	garn	DE
 a2:1607	A2	Zuhause	el hogar	heimili	DE
-a2:647	A2	Heim	el hogar • el refugio	heimili	DE
+a2:647	A2	Heim	el hogar • el refugio	heimili • athvarf	DE
 b1:1214	B1	Haushalt	la unidad doméstica	heimili • heimilishald	DE
 a2:294	A2	Brotlaib	la hogaza	brauðhleifur	DE
 a2:377	A2	ehrlich	honesto • sincero	heiðarlegur • hreinskilinn	DE
@@ -2689,7 +2689,7 @@ a2:983	A2	Nachspeise	el postre	eftirréttur	DE
 a2:1301	A2	sich üben	ejercitarse	æfa sig	DE
 a2:1481	A2	üben	practicar	æfa	DE
 b1:2909	B1	treiben	empujar • practicar	ýta • stunda	LAB
-b2:589	B2	einüben	aprender • ensayar	æfa	DE
+b2:589	B2	einüben	aprender • ensayar	læra • æfa	DE
 a2:1534	A2	vorbereiten	preparar	undirbúa	DE
 b1:2365	B1	rüsten	prepararse • armarse	búa sig undir • vígbúast	DE
 a2:1542	A2	vorstellen	presentar	kynna • leggja fram	LAB
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	gerast • eiga sér stað	DE
 b2:2857	B2	widerfahren	sucederle	henda	DE
 a2:1240	A2	Schmutz	la suciedad	óhreinindi	DE
 b2:435	B2	Dreck	la mugre • el barro	skítur • óhreinindi	DE
-a2:272	A2	Boden	el suelo • la tierra	gólf	DE
+a2:272	A2	Boden	el suelo • la tierra	gólf • jörð	DE
 a2:546	A2	Fußboden	el suelo	gólf	DE
 a2:1224	A2	Schlaf	el sueño	svefn • draumur	LAB
 a2:875	A2	Leid	el sufrimiento • la pena	þjáning • sorg	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	týtuber	DE
 b1:193	B1	Aufzug	el ascensor	lyfta	DE
 b1:2611	B1	sichern	asegurar	tryggja • vista	DE
 b1:3102	B1	versichern	contratar un seguro	kaupa tryggingu • tryggja	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	tryggja sig	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	ganga úr skugga um • tryggja sig	DE
 b2:2450	B2	sichergehen	asegurarse	ganga úr skugga um	DE
 b1:147	B1	Ansiedlung	el asentamiento	byggð • smáþorp	DE
 b1:2616	B1	Siedlung	el poblado	þorp • byggð	LAB
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	menntaður	DE
 b1:996	B1	Gebirge	la cordillera	fjallgarður	DE
 b1:997	B1	gebogen	arqueado	boginn	DE
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	notkunarleiðbeiningar	DE
-b1:1002	B1	gebunden	atado • encuadernado	bundinn	DE
+b1:1002	B1	gebunden	atado • encuadernado	bundinn • innbundinn	DE
 b1:1003	B1	Geburt	el nacimiento	fæðing	DE
 b1:1007	B1	Gedränge	la aglomeración	þröng • troðningur	DE
 b1:1008	B1	gedruckt	impreso	prentaður	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	nota • eyða	DE
 b1:3047	B1	Verbrauch	el consumo	neysla • notkun	DE
 b1:450	B1	Buchhalter	el/la contable	bókari	DE
 b1:3721	B1	verschmutzen	contaminar	menga	DE
-b2:1935	B2	verseuchen	contaminar • infectar	menga	DE
+b2:1935	B2	verseuchen	contaminar • infectar	menga • smita	DE
 b1:754	B1	enthalten	contener	innihalda	DE
 b2:2746	B2	beinhalten	incluir	fela í sér	DE
 b1:1028	B1	Gehalt	el contenido	innihald	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	sérstakur	DE
 b1:850	B1	extra	aparte • adicionalmente	sér • aukalega	LAB
 b1:2682	B1	Spezialist	el/la especialista	sérfræðingur	DE
 b1:1138	B1	Gräte	la espina	fiskbein	DE
-b2:418	B2	Dorn	la espina • el aguijón	þyrnir	DE
+b2:418	B2	Dorn	la espina • el aguijón	þyrnir • broddur	DE
 b1:2150	B1	prächtig	espléndido	glæsilegur • skrautlegur	DE
 b1:2151	B1	prachtvoll	suntuoso	glæsilegur	DE
 b1:214	B1	ausstrecken	estirar	rétta út • teygja	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	spor • fótspor • slóð	LAB
 b1:910	B1	fliehen	huir	flýja	DE
 b1:938	B1	fortlaufen	salir corriendo	hlaupa burt • strjúka	DE
 b2:2780	B2	davonlaufen	salir huyendo	hlaupa burt	DE
-b1:2626	B1	sinken	hundirse • bajar	sökkva	DE
+b1:2626	B1	sinken	hundirse • bajar	sökkva • lækka	DE
 b2:1937	B2	versinken	hundirse	sökkva	DE
 b1:1085	B1	geschickt	hábil	laginn • fimur	DE
 b1:1668	B1	kunstfertig	diestro	leikinn • fær	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	veð	DE
 b1:2086	B1	Pfarrer	el párroco	sóknarprestur • prestur	DE
 b1:2087	B1	Pfau	el pavo real	páfugl	DE
 b1:2088	B1	Pfefferminze	la menta piperita	piparmynta	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	flauta	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	flauta • pípa	DE
 b1:2090	B1	pfeifen	silbar	flauta • blístra	DE
 b1:2091	B1	Pfeiler	el pilar	stólpi • súla	DE
 b1:2092	B1	Pfiff	el silbido	blístur • flaut	DE
@@ -5598,7 +5598,7 @@ b1:2902	B1	Tramper	el/la autostopista	puttaferðalangur	DE
 b1:2904	B1	Trauer	el luto	sorg	DE
 b1:2905	B1	trauern	estar de luto	syrgja	DE
 b1:2906	B1	Trauung	la ceremonia nupcial	hjónavígsla	DE
-b1:2908	B1	Treffer	el acierto	hittni • rétt svar	DE
+b1:2908	B1	Treffer	el acierto	skot í mark • rétt svar	DE
 b1:2913	B1	treten	pisar • dar una patada	stíga á • sparka	LAB
 b1:2914	B1	treu	fiel	trúr	DE
 b1:2915	B1	Treue	la lealtad	tryggð	DE
@@ -6177,7 +6177,7 @@ b2:120	B2	auszeichnen	distinguir • destacar	greina á milli • draga fram •
 b2:1465	B2	prämieren	premiar	verðlauna	DE
 b2:2836	B2	Budget	el presupuesto	fjárhagsáætlun	DE
 c1:99	C1	Kostenanschlag	la estimación de costes	kostnaðaráætlun	DE
-b2:1900	B2	verhüten	evitar • protegerse	koma í veg fyrir	DE
+b2:1900	B2	verhüten	evitar • protegerse	koma í veg fyrir • verja sig	DE
 b2:1989	B2	vorbeugen	prevenir	fyrirbyggja • koma í veg fyrir	DE
 b2:2509	B2	Premierminister	el primer ministro	forsætisráðherra	DE
 b2:2502	B2	bewirken	propiciar	stuðla að • valda	LAB
@@ -6562,7 +6562,7 @@ b2:158	B2	beharren	mantenerse firme	halda fast við • þráast við	DE
 b2:161	B2	Beihilfe	la ayuda estatal • el complemento	styrkur • aðstoð	DE
 b2:162	B2	beiläufig	casual	tilviljunarkenndur • af tilviljun	DE
 b2:163	B2	beispiellos	sin precedentes	fordæmalaus • einstakur	DE
-b2:168	B2	beizen	decapar • teñir	bæsa	DE
+b2:168	B2	beizen	decapar • teñir	æta • bæsa	DE
 b2:170	B2	bejahrt	de edad avanzada	aldraður	DE
 b2:173	B2	Fußbodenbelag	el revestimiento de suelo	gólfefni	DE
 b2:174	B2	Straßenbelag	el pavimento	slitlag	DE
@@ -6584,7 +6584,7 @@ b2:197	B2	sich berufen	remitirse a	vísa til • skírskota til	DE
 b2:198	B2	beruhen	basarse en	byggjast á • grundvallast á	DE
 b2:203	B2	beschimpfen	insultar	móðga • svívirða • úthúða	DE
 b2:204	B2	sich beschränken	limitarse a	takmarka sig við	DE
-b2:205	B2	Beschützer	el protector • el/la guardia	verndari	DE
+b2:205	B2	Beschützer	el protector • el/la guardia	verndari • vörður	DE
 b2:207	B2	besessen	obsesionado	andsetinn • heltekinn	DE
 b2:208	B2	besiedeln	poblar	nema land • byggja	DE
 b2:212	B2	beständig	constante	stöðugur • varanlegur	DE
@@ -6599,7 +6599,7 @@ b2:227	B2	Beute	el botín • el trofeo	ránsfengur • bráð	DE
 b2:229	B2	sich bewähren	demostrar su valía	reynast vel • sanna sig	DE
 b2:230	B2	bewährt	probado • fiable	reyndur • áreiðanlegur	DE
 b2:232	B2	bewandert	versado	vel að sér • fróður	DE
-b2:233	B2	Bewässerung	el riego • el sistema de riego	áveita	DE
+b2:233	B2	Bewässerung	el riego • el sistema de riego	áveita • áveitukerfi	DE
 b2:238	B2	bezeugen	atestiguar	bera vitni um • votta	DE
 b2:240	B2	bezüglich	en lo referente a	varðandi	DE
 b2:245	B2	Bildhauer	el escultor	myndhöggvari	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	útflutningur	DE
 b2:741	B2	exportieren	exportar	flytja út	DE
 b2:742	B2	exquisit	exquisito	fágaður • afbragðsgóður	DE
 b2:743	B2	Extremismus	el extremismo	öfgastefna	DE
-b2:744	B2	Fabel	la fábula • la leyenda	dæmisaga	DE
+b2:744	B2	Fabel	la fábula • la leyenda	dæmisaga • þjóðsaga	DE
 b2:745	B2	Fabrikat	el producto manufacturado	framleiðsla • framleiðsluvara	DE
 b2:748	B2	Fackel	la antorcha	kyndill	DE
 b2:749	B2	fahl	pálido • apagado	fölur • daufur	DE
@@ -7314,7 +7314,7 @@ b2:1224	B2	Lawinenopfer	la víctima de un alud	fórnarlamb snjóflóðs	DE
 b2:1226	B2	legalisieren	legalizar	lögleiða	DE
 b2:1227	B2	Lehrstuhl	la cátedra	prófessorsstaða • prófessorsembætti	DE
 b2:1229	B2	Leibwächter	el/la guardaespaldas	lífvörður	DE
-b2:1230	B2	Leichenhalle	el depósito de cadáveres • el tanatorio	líkhús	DE
+b2:1230	B2	Leichenhalle	el depósito de cadáveres • el tanatorio	líkhús • útfararstofa	DE
 b2:1231	B2	Leichtgewicht	el peso ligero	léttvigt	DE
 b2:1232	B2	leichtgläubig	crédulo	auðtrúa • trúgjarn	DE
 b2:1233	B2	leichtsinnig	temerario	glannalegur • kærulaus	DE
@@ -7349,7 +7349,7 @@ b2:1277	B2	Mähdrescher	la cosechadora	þreskivél	DE
 b2:1280	B2	Mahnschreiben	el aviso de pago	innheimtubréf • ítrekun	DE
 b2:1281	B2	Manifest	el manifiesto	stefnuyfirlýsing • ávarp	DE
 b2:1283	B2	Manuskript	el manuscrito	handrit	DE
-b2:1284	B2	Marine	la marina de guerra • el paisaje marino	sjóher	DE
+b2:1284	B2	Marine	la marina de guerra • el paisaje marino	sjóher • sjávarmynd	DE
 b2:1286	B2	Marketing	la mercadotecnia	markaðssetning • markaðsfræði	DE
 b2:1287	B2	Marktlücke	el nicho de mercado	markaðstækifæri • gat á markaði	DE
 b2:1288	B2	Marssonde	la sonda de Marte	Marsfar	DE
@@ -7762,7 +7762,7 @@ b2:1858	B2	unzulässig	inadmisible	óleyfilegur • ótækur	DE
 b2:1860	B2	Urheber	el iniciador • el autor	upphafsmaður • höfundur	DE
 b2:1861	B2	Urheberrecht	los derechos de autor	höfundarréttur	DE
 b2:1864	B2	ursprünglich	inicial	upprunalegur • upphaflegur	DE
-b2:1866	B2	väterlich	paterno • paternal	föðurlegur	DE
+b2:1866	B2	väterlich	paterno • paternal	föður- • föðurlegur	DE
 b2:1867	B2	verachten	despreciar	fyrirlíta	DE
 b2:1868	B2	veraltet	obsoleto	úreltur	DE
 b2:1871	B2	verbittert	amargado	bitur	DE
@@ -8448,14 +8448,14 @@ c1:211	C1	Befangenheit	la turbación	feimni • vandræðagangur	DE
 c1:214	C1	beiderseitig	recíproco	gagnkvæmur	DE
 c1:215	C1	Familienbeihilfe	la prestación familiar	fjölskyldubætur	DE
 c1:218	C1	Zahnbelag	la placa dental	tannsýkla	DE
-c1:220	C1	benachteiligen	perjudicar • discriminar	mismuna	DE
+c1:220	C1	benachteiligen	perjudicar • discriminar	skaða • mismuna	DE
 c1:221	C1	Berufsberater	el orientador profesional	starfsráðgjafi	DE
 c1:225	C1	Berufsberatung	la orientación profesional	starfsráðgjöf	DE
 c1:226	C1	Berufsgeheimnis	el secreto profesional	þagnarskylda	DE
 c1:227	C1	Berufung	la vocación	köllun	DE
 c1:228	C1	Besatzungsmacht	la potencia ocupante	hernámsveldi	DE
 c1:235	C1	beträchtlich	sustancial	töluverður • umtalsverður	DE
-c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	rekstrarkostnaður	DE
+c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	rekstrarkostnaður • framleiðslukostnaður	DE
 c1:237	C1	Betriebssystem	el sistema operativo	stýrikerfi	DE
 c1:239	C1	bevorstehend	inminente	yfirvofandi • væntanlegur	DE
 c1:240	C1	sich bewähren	dar buen resultado	reynast vel • sanna sig	DE
@@ -8564,14 +8564,14 @@ c1:364	C1	gesetzmäßig	conforme a la ley • regular	lögmætur • reglubundin
 c1:367	C1	Gewinnanteil	la participación en los beneficios	arðshlutur	DE
 c1:368	C1	Gewissensbisse	los remordimientos de conciencia	samviskubit	DE
 c1:369	C1	gewissermaßen	hasta cierto punto	að vissu leyti • svo að segja	DE
-c1:370	C1	glaubhaft	creíble • convincente	trúverðugur	DE
+c1:370	C1	glaubhaft	creíble • convincente	trúverðugur • sannfærandi	DE
 c1:371	C1	gleichberechtigt	en igualdad de derechos	jafnrétthár	DE
 c1:373	C1	Grenzverletzung	la violación de la frontera	landamærabrot	DE
 c1:374	C1	Grundgesetz	la ley fundamental	grundvallarlög • stjórnarskrá	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	vöruflutningar	DE
 c1:376	C1	Haft	la detención	varðhald • fangelsi	DE
 c1:377	C1	Haftbefehl	la orden de detención	handtökuskipun	DE
-c1:378	C1	haften	responder de • avalar	bera ábyrgð	LAB
+c1:378	C1	haften	responder de • avalar	bera ábyrgð • ábyrgjast	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	geymsluþol	DE
 c1:382	C1	Handelsvertretung	la representación comercial	viðskiptaskrifstofa	DE
 c1:383	C1	Hauptversammlung	la junta general	aðalfundur	DE
@@ -8682,7 +8682,7 @@ c1:517	C1	verklagen	demandar	lögsækja • stefna	DE
 c1:518	C1	vernachlässigen	descuidar	vanrækja	DE
 c1:519	C1	verpflichten	obligar	skylda • skuldbinda	DE
 c1:521	C1	sich verschließen	cerrarse • aislarse	loka sig af • einangra sig	DE
-c1:523	C1	verschlüsseln	cifrar • codificar	dulkóða	DE
+c1:523	C1	verschlüsseln	cifrar • codificar	dulkóða • kóða	DE
 c1:524	C1	verschreiben	recetar	ávísa	DE
 c1:527	C1	Versuchsanlage	la instalación de pruebas	tilraunastöð	DE
 c1:528	C1	Versuchsgelände	el campo de pruebas	tilraunasvæði	DE

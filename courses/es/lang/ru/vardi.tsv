@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	под • низкий	LAB
 a1:105	A1	Boot	la barca	лодка	DE
 b1:1447	B1	Kahn	el bote	лодка	DE
 a1:601	A1	Toilette	el aseo	туалет	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	ванная	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	ванна • ванная комната	DE
 a1:65	A1	Badezimmer	el cuarto de baño	ванная комната	DE
 a1:733	A1	Fahrkarte	el billete	билет	DE
 a2:1440	A2	Ticket	el billete • la entrada	билет	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	место	DE
 a1:416	A1	Montag	el lunes	понедельник	DE
 a2:1693	A2	montags	los lunes	по понедельникам	DE
 a1:102	A1	Bleistift	el lápiz	карандаш	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	карандаш	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	карандаш • письменная принадлежность	DE
 a1:513	A1	schlecht	malo	плохой	DE
 a2:1230	A2	schlimm	grave	серьёзный • тяжёлый	LAB
 a2:277	A2	böse	malvado • enfadado	злой • сердитый	DE
@@ -454,7 +454,7 @@ a1:212	A1	fünfzehn	quince	пятнадцать	DE
 a1:213	A1	fünfzehnte	decimoquinto	пятнадцатый	DE
 a1:214	A1	fünfzig	cincuenta	пятьдесят	DE
 a1:215	A1	fünfzigste	quincuagésimo	пятидесятый	DE
-a1:216	A1	für	para • por	для	DE
+a1:216	A1	für	para • por	для • за	DE
 a1:217	A1	Fuß	el pie	ступня	DE
 a1:218	A1	Fußball	el fútbol	футбол	DE
 a1:219	A1	ganz	entero	целый • весь	DE
@@ -492,7 +492,7 @@ a1:268	A1	Handschuh	el guante	перчатка	DE
 a1:269	A1	Handtasche	el bolso	дамская сумка • сумочка	DE
 a1:270	A1	Handtuch	la toalla	полотенце	DE
 a1:275	A1	heiß	caliente	горячий • жаркий	DE
-a1:276	A1	heißen	llamarse • significar	называться • зваться	DE
+a1:276	A1	heißen	llamarse • significar	называться • означать	DE
 a1:279	A1	Herbst	el otoño	осень	DE
 a1:280	A1	Herr	el señor	господин	DE
 a1:281	A1	heute	hoy	сегодня	DE
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	чаша бассейна	LAB
 a1:775	A1	Wohnung	el piso	квартира • этаж	LAB
 a1:475	A1	Pflanze	la planta	растение • этаж	LAB
 a1:595	A1	Teller	el plato	тарелка	DE
-a2:580	A2	Gericht	el plato • el tribunal	блюдо • еда	DE
+a2:580	A2	Gericht	el plato • el tribunal	блюдо • суд	DE
 a1:654	A1	wenig	poco	мало	DE
 a1:92	A1	bisschen	un poco	немного	DE
 a1:150	A1	dürfen	poder	иметь право • иметь разрешение	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	уксус	DE
 a2:438	A2	Etikett	la etiqueta	этикетка	DE
 a2:440	A2	Eule	el búho	сова	DE
 a2:443	A2	Fabrik	la fábrica	завод • фабрика	DE
-a2:444	A2	Fach	el compartimento • la asignatura	отделение	DE
+a2:444	A2	Fach	el compartimento • la asignatura	отделение • учебный предмет	DE
 a2:445	A2	Fächer	el abanico	веер	DE
 a2:448	A2	Fähre	el ferri	паром	DE
 a2:449	A2	Fahrer	el conductor	водитель • шофёр	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	ссориться • поссориться • р�
 b1:352	B1	bereden	hablar de	обсуждать • обсудить	DE
 b2:696	B2	erörtern	debatir	разбирать • разобрать • обсуждать • обсудить	DE
 a2:1219	A2	schießen	disparar	стрелять • выстрелить	DE
-b1:894	B1	feuern	disparar • despedir	стрелять	DE
+b1:894	B1	feuern	disparar • despedir	стрелять • увольнять • уволить	DE
 a2:14	A2	Abstand	la distancia	расстояние • дистанция	DE
 b1:886	B1	Ferne	la lejanía	даль	DE
 a2:457	A2	falten	plegar	складывать • сложить	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	поздравление	DE
 b1:1139	B1	Gratulation	la enhorabuena	поздравление	DE
 a2:602	A2	gratulieren	felicitar	поздравлять • поздравить	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	поздравлять • поздравить	LAB
-a2:187	A2	Bahn	el ferrocarril • la pista	железная дорога	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	железная дорога • трасса	DE
 a2:400	A2	Eisenbahn	el ferrocarril	железная дорога	DE
 a2:1668	A2	Festival	el festival	фестиваль	DE
 a2:1058	A2	Party	la fiesta	вечеринка	DE
@@ -2647,7 +2647,7 @@ a2:551	A2	Gang	el pasillo • el plato	коридор • блюдо (часть
 a2:836	A2	Korridor	el pasillo	коридор	DE
 b1:1213	B1	Hausflur	el portal • el pasillo	подъезд • коридор	DE
 a2:1251	A2	Schritt	el paso	шаг • переход • проход	LAB
-b1:2918	B1	Tritt	el paso • la patada	шаг	DE
+b1:2918	B1	Tritt	el paso • la patada	шаг • удар ногой	DE
 a2:1024	A2	Nudeln	los fideos	лапша	DE
 b1:2067	B1	Paste	la pasta	паста • макаронные изделия	LAB
 a2:525	A2	Frieden	la paz	мир	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	происходить • произойти
 b2:2857	B2	widerfahren	sucederle	случаться • случиться	DE
 a2:1240	A2	Schmutz	la suciedad	грязь	DE
 b2:435	B2	Dreck	la mugre • el barro	грязь • глина	LAB
-a2:272	A2	Boden	el suelo • la tierra	пол	DE
+a2:272	A2	Boden	el suelo • la tierra	пол • земля	DE
 a2:546	A2	Fußboden	el suelo	пол	DE
 a2:1224	A2	Schlaf	el sueño	сон	DE
 a2:875	A2	Leid	el sufrimiento • la pena	страдание • горе	DE
@@ -3634,14 +3634,14 @@ b1:3534	B1	Konkurrenz	la competencia	конкуренция	DE
 b2:1539	B2	Sachkenntnis	la pericia	знание дела • компетентность	DE
 b1:1572	B1	komplett	completo	полный	DE
 b1:3144	B1	vollständig	íntegro	полный • цельный	LAB
-b1:990	B1	Gasthaus	la posada • la taberna	гостиница	DE
+b1:990	B1	Gasthaus	la posada • la taberna	гостиница • трактир	DE
 b1:992	B1	gebären	dar a luz	рожать • родить	DE
 b1:993	B1	Gebet	la plegaria	молитва	DE
 b1:995	B1	gebildet	culto	образованный	DE
 b1:996	B1	Gebirge	la cordillera	горный хребет • горная цепь	DE
 b1:997	B1	gebogen	arqueado	изогнутый	DE
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	инструкция по применению	DE
-b1:1002	B1	gebunden	atado • encuadernado	связанный	DE
+b1:1002	B1	gebunden	atado • encuadernado	связанный • переплетённый	DE
 b1:1003	B1	Geburt	el nacimiento	рождение	DE
 b1:1007	B1	Gedränge	la aglomeración	давка • толпа	DE
 b1:1008	B1	gedruckt	impreso	напечатанный • печатный	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	залог	DE
 b1:2086	B1	Pfarrer	el párroco	приходской священник	LAB
 b1:2087	B1	Pfau	el pavo real	павлин	DE
 b1:2088	B1	Pfefferminze	la menta piperita	перечная мята	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	свисток	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	свисток • курительная трубка	DE
 b1:2090	B1	pfeifen	silbar	свистеть	DE
 b1:2091	B1	Pfeiler	el pilar	столб • колонна	DE
 b1:2092	B1	Pfiff	el silbido	свист	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	нездоровый	DE
 b1:3032	B1	uralt	antiquísimo	древний • старинный	DE
 b1:3033	B1	Ursache	la causa	причина	DE
 b1:3041	B1	verärgern	enfadar	сердить • рассердить	DE
-b1:3042	B1	Verband	el vendaje • la asociación	повязка	DE
+b1:3042	B1	Verband	el vendaje • la asociación	повязка • объединение	DE
 b1:3046	B1	Verbot	la prohibición	запрет	DE
 b1:3049	B1	Verbrechen	el delito	преступление	DE
 b1:3050	B1	verbreiten	difundir	распространять • распространить	DE
@@ -5844,7 +5844,7 @@ b2:1780	B2	überwältigen	doblegar	одолевать • одолеть • п�
 b2:231	B2	bewältigen	afrontar	противостоять • справляться с	LAB
 b2:241	B2	bezwingen	vencer • dominar	побеждать • победить • овладевать	LAB
 b1:2005	B1	Oberfläche	la superficie	поверхность	DE
-b1:904	B1	Fläche	la superficie • el área	поверхность	DE
+b1:904	B1	Fläche	la superficie • el área	поверхность • площадь	DE
 b1:125	B1	Annahme	la suposición	предположение	DE
 b2:1907	B2	Vermutung	la conjetura • la hipótesis	предположение • гипотеза	DE
 b1:3363	B1	Abo	la suscripción	подписка	DE
@@ -5864,7 +5864,7 @@ b1:2862	B1	taumeln	tambalearse	шататься	DE
 b1:3177	B1	wackeln	bambolearse	шататься • качаться	DE
 b1:1001	B1	Gebühr	la tasa	пошлина • сбор	DE
 b1:2841	B1	Tarif	la tarifa	тариф	DE
-b1:2586	B1	Seilbahn	el funicular	канатная дорога	DE
+b1:2586	B1	Seilbahn	el funicular	фуникулёр	DE
 b1:255	B1	beben	estremecerse	дрожать	DE
 b1:3271	B1	zittern	temblar	дрожать	DE
 b1:1048	B1	gelingen	salir bien	удаваться • удаться	DE
@@ -7596,7 +7596,7 @@ b2:1615	B2	Schwebebahn	el ferrocarril suspendido	подвесная железн
 b2:1616	B2	Schweinezucht	la cría de cerdos	свиноводство	DE
 b2:1617	B2	schwelen	arder lentamente sin llama	тлеть	DE
 b2:1618	B2	Schwerathletik	los deportes de fuerza	силовые виды спорта • тяжёлая атлетика	LAB
-b2:1620	B2	Schwerpunkt	el centro de gravedad • el punto principal	центр тяжести	DE
+b2:1620	B2	Schwerpunkt	el centro de gravedad • el punto principal	центр тяжести • главный акцент	DE
 b2:1621	B2	schwinden	disminuir • desvanecerse	уменьшаться • уменьшиться • исчезать • исчезнуть	DE
 b2:1622	B2	Seenot	la emergencia marítima	бедствие на море	DE
 b2:1623	B2	Seemacht	la potencia naval	морская держава	DE
@@ -7747,7 +7747,7 @@ b2:1840	B2	unterjochen	subyugar	порабощать • поработить	DE
 b2:1842	B2	unterlassen	dejar de hacer • omitir	воздерживаться от • упускать (не делать)	LAB
 b2:1843	B2	unterordnen	subordinar	подчинять • подчинить	DE
 b2:1844	B2	unterschlagen	apropiarse indebidamente	присваивать • присвоить	DE
-b2:1845	B2	Unterstellung	la insinuación • la calumnia	клевета	DE
+b2:1845	B2	Unterstellung	la insinuación • la calumnia	инсинуация • клевета	DE
 b2:1846	B2	Untertan	el súbdito	подданный	DE
 b2:1847	B2	untertauchen	bucear • sumergir	нырять • нырнуть • погружать • погрузить	DE
 b2:1849	B2	unterwerfen	someter	подчинять • подчинить • покорять • покорить	DE
@@ -7781,8 +7781,8 @@ b2:1895	B2	verheeren	devastar	опустошать • опустошить	DE
 b2:1897	B2	Verhör	el interrogatorio	допрос	DE
 b2:1899	B2	sich verhören	oír mal	ослышаться	DE
 b2:1902	B2	Verleger	el editor	издатель	DE
-b2:1904	B2	Vermächtnis	el legado • el testamento	завещание	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	имущество	DE
+b2:1904	B2	Vermächtnis	el legado • el testamento	наследство • завещание	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	имущество • способность	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	допрос (в полиции)	DE
 b2:1909	B2	Verrat	la traición	предательство • измена	DE
 b2:1910	B2	Vers	el verso	стих	DE

@@ -1,6 +1,6 @@
 id	level	de	es	glosa	avots
 a1:426	A1	nach	a • después de	till • efter	DE
-a1:668	A1	zu	a • en	till	DE
+a1:668	A1	zu	a • en	till • vid	DE
 a1:461	A1	oft	a menudo	ofta	DE
 a2:636	A2	häufig	frecuentemente	ofta	DE
 b1:3135	B1	vielfach	repetidas veces	upprepade gånger • många gånger	LAB
@@ -314,7 +314,7 @@ a1:400	A1	mehr	más	mer • mera	DE
 a1:763	A1	später	más tarde	senare	DE
 a1:39	A1	Apfelsine	la naranja	apelsin	DE
 a1:106	A1	brauchen	necesitar	behöva	DE
-a2:229	A2	benötigen	necesitar • ser necesario	behöva	DE
+a2:229	A2	benötigen	necesitar • ser necesario	behöva • behövas	DE
 b2:147	B2	bedürfen	precisar • ser necesario	behöva • kräva	DE
 a1:308	A1	kein	ninguno	ingen • inte någon	DE
 a1:436	A1	nein	no	nej • inte	LAB
@@ -1223,7 +1223,7 @@ a2:188	A2	Bahngleis	la vía férrea	spår • järnvägsspår	DE
 a2:190	A2	Bahnsteig	el andén	perrong • plattform	DE
 a2:191	A2	Ballett	el ballet	balett	DE
 a2:192	A2	Ballon	el globo	ballong	DE
-a2:193	A2	Band	la cinta • el cordón	band	DE
+a2:193	A2	Band	la cinta • el cordón	band • snöre	DE
 a2:194	A2	Bank	el banco	bank	DE
 a2:196	A2	Bankkonto	la cuenta bancaria	bankkonto	DE
 a2:197	A2	bar	en efectivo	kontant	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	vinäger • ättika	DE
 a2:438	A2	Etikett	la etiqueta	etikett	DE
 a2:440	A2	Eule	el búho	uggla	DE
 a2:443	A2	Fabrik	la fábrica	fabrik	DE
-a2:444	A2	Fach	el compartimento • la asignatura	fack	DE
+a2:444	A2	Fach	el compartimento • la asignatura	fack • ämne	DE
 a2:445	A2	Fächer	el abanico	solfjäder	DE
 a2:448	A2	Fähre	el ferri	färja	DE
 a2:449	A2	Fahrer	el conductor	förare • chaufför	DE
@@ -1408,7 +1408,7 @@ a2:561	A2	Geburtstag	el cumpleaños	födelsedag	DE
 a2:562	A2	Gedanke	el pensamiento • la idea	tanke • idé	DE
 a2:563	A2	Gedicht	el poema	dikt	DE
 a2:564	A2	Gefahr	el peligro	fara	DE
-a2:565	A2	gefährlich	peligroso • arriesgado	farlig	DE
+a2:565	A2	gefährlich	peligroso • arriesgado	farlig • riskabel	DE
 a2:566	A2	Gefängnis	la prisión	fängelse	DE
 a2:570	A2	gegenüber	frente a • en comparación con	mittemot • gentemot • jämfört med	DE
 a2:572	A2	gehören	pertenecer	tillhöra • höra till	DE
@@ -3493,7 +3493,7 @@ b2:2267	B2	bewaffnen	armar	beväpna	DE
 b1:1518	B1	klarkommen	arreglárselas	klara sig	DE
 b1:3776	B1	zurechtkommen	desenvolverse	klara sig	DE
 b1:1556	B1	knüllen	estrujar	krama • skrynkla ihop	LAB
-b2:1536	B2	runzeln	arrugar • fruncir	rynka	DE
+b2:1536	B2	runzeln	arrugar • fruncir	skrynkla • rynka	DE
 b1:1670	B1	künstlich	artificial	konstgjord	DE
 b2:898	B2	gekünstelt	forzado	konstlad • tillgjord	DE
 b1:1905	B1	Moosbeere	el arándano rojo	tranbär	DE
@@ -5979,7 +5979,7 @@ b2:356	B2	Datei	el archivo informático	fil	DE
 b2:1138	B2	Hochmut	la soberbia	högmod • arrogans	DE
 b2:463	B2	Dünkel	el engreimiento	högfärd • inbilskhet	DE
 c1:60	C1	ekelhaft	asqueroso	äcklig • vidrig	DE
-b2:1761	B2	überfahren	atropellar • dar una pasada	köra över	DE
+b2:1761	B2	überfahren	atropellar • dar una pasada	köra över • stryka över	DE
 b2:1256	B2	Lohnerhöhung	el aumento salarial	löneförhöjning	DE
 c2:33	C2	Gehaltserhöhung	la subida de sueldo	löneförhöjning	DE
 b2:1993	B2	vordringen	abrirse paso	tränga fram • avancera	DE
@@ -6196,7 +6196,7 @@ b2:722	B2	sich erweisen	revelarse como	visa sig vara • visa sig	DE
 b2:2782	B2	offenbaren	revelar	uppenbara	DE
 b2:630	B2	enthüllen	desvelar	avslöja • avtäcka	DE
 b2:129	B2	Bankraub	el atraco a un banco	bankrån	DE
-b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnappa	DE
+b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnappa • ta som gisslan	DE
 b2:626	B2	entführen	raptar	kidnappa • röva bort	DE
 b2:1381	B2	Niederschlag	el sedimento • la precipitación	nederbörd • fällning	DE
 b2:280	B2	Bodensatz	los posos	bottensats • drägg	DE
@@ -6599,7 +6599,7 @@ b2:227	B2	Beute	el botín • el trofeo	byte	DE
 b2:229	B2	sich bewähren	demostrar su valía	visa sig duglig • hålla måttet	DE
 b2:230	B2	bewährt	probado • fiable	beprövad • pålitlig	DE
 b2:232	B2	bewandert	versado	bevandrad • kunnig	DE
-b2:233	B2	Bewässerung	el riego • el sistema de riego	bevattning	DE
+b2:233	B2	Bewässerung	el riego • el sistema de riego	bevattning • bevattningssystem	DE
 b2:238	B2	bezeugen	atestiguar	vittna om • intyga	DE
 b2:240	B2	bezüglich	en lo referente a	beträffande • angående	DE
 b2:245	B2	Bildhauer	el escultor	skulptör • bildhuggare	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	export • utförsel	DE
 b2:741	B2	exportieren	exportar	exportera • föra ut	DE
 b2:742	B2	exquisit	exquisito	utsökt • exklusiv	DE
 b2:743	B2	Extremismus	el extremismo	extremism	DE
-b2:744	B2	Fabel	la fábula • la leyenda	fabel	DE
+b2:744	B2	Fabel	la fábula • la leyenda	fabel • sägen	DE
 b2:745	B2	Fabrikat	el producto manufacturado	fabrikat • produkt	DE
 b2:748	B2	Fackel	la antorcha	fackla • bloss	DE
 b2:749	B2	fahl	pálido • apagado	blek • matt	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	förhör	DE
 b2:1899	B2	sich verhören	oír mal	höra fel	DE
 b2:1902	B2	Verleger	el editor	förläggare	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	testamente • legat	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	förmögenhet	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	förmögenhet • förmåga	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	förhör	DE
 b2:1909	B2	Verrat	la traición	förräderi • svek	DE
 b2:1910	B2	Vers	el verso	vers • strof	DE
@@ -8455,7 +8455,7 @@ c1:226	C1	Berufsgeheimnis	el secreto profesional	tystnadsplikt • yrkeshemlighe
 c1:227	C1	Berufung	la vocación	kall • kallelse	DE
 c1:228	C1	Besatzungsmacht	la potencia ocupante	ockupationsmakt	DE
 c1:235	C1	beträchtlich	sustancial	betydande • avsevärd	DE
-c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	driftskostnader	DE
+c1:236	C1	Betriebskosten	los gastos de explotación • los costes de producción	driftskostnader • produktionskostnader	DE
 c1:237	C1	Betriebssystem	el sistema operativo	operativsystem	DE
 c1:239	C1	bevorstehend	inminente	förestående • kommande	DE
 c1:240	C1	sich bewähren	dar buen resultado	stå provet • visa sig duga	DE
@@ -8661,7 +8661,7 @@ c1:483	C1	Steuereinnahmen	los ingresos fiscales	skatteintäkter	DE
 c1:485	C1	Studienbewerber	el/la aspirante a una plaza universitaria	högskolesökande	DE
 c1:487	C1	Tageseinnahmen	los ingresos diarios	dagskassa • dagsinkomst	DE
 c1:488	C1	Transfusion	la transfusión de sangre	transfusion • blodtransfusion	DE
-c1:489	C1	überanstrengen	forzar en exceso • esforzarse demasiado	överanstränga	DE
+c1:489	C1	überanstrengen	forzar en exceso • esforzarse demasiado	överanstränga • överanstränga sig	DE
 c1:490	C1	Überbevölkerung	la superpoblación	överbefolkning	DE
 c1:492	C1	übereinstimmen	coincidir • estar de acuerdo	stämma överens • vara överens	DE
 c1:493	C1	Überschuss	el excedente • el superávit	överskott	DE

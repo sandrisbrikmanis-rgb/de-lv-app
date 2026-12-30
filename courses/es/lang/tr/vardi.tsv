@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	altında • alçak	LAB
 a1:105	A1	Boot	la barca	kayık • tekne	DE
 b1:1447	B1	Kahn	el bote	kayık • sandal	DE
 a1:601	A1	Toilette	el aseo	tuvalet	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	banyo	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	küvet • banyo	DE
 a1:65	A1	Badezimmer	el cuarto de baño	banyo	DE
 a1:733	A1	Fahrkarte	el billete	bilet	DE
 a2:1440	A2	Ticket	el billete • la entrada	bilet	DE
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	havuz	DE
 a1:775	A1	Wohnung	el piso	daire • kat	LAB
 a1:475	A1	Pflanze	la planta	bitki • kat	LAB
 a1:595	A1	Teller	el plato	tabak	DE
-a2:580	A2	Gericht	el plato • el tribunal	yemek	DE
+a2:580	A2	Gericht	el plato • el tribunal	yemek • mahkeme	DE
 a1:654	A1	wenig	poco	az	DE
 a1:92	A1	bisschen	un poco	biraz	DE
 a1:150	A1	dürfen	poder	izinli olmak • izni olmak	DE
@@ -1162,7 +1162,7 @@ a2:36	A2	Änderung	la modificación	değişiklik	DE
 b1:3039	B1	Veränderung	el cambio	değişiklik • değişim	DE
 a2:63	A2	anstecken	prender • contagiar	iğneyle tutturmak • tutuşturmak • bulaştırmak	DE
 a2:64	A2	ansteckend	contagioso • infeccioso	bulaşıcı	DE
-a2:67	A2	anstrengend	agotador • estresante	yorucu	DE
+a2:67	A2	anstrengend	agotador • estresante	yorucu • stresli	DE
 a2:68	A2	Antibiotikum	el antibiótico	antibiyotik	DE
 a2:72	A2	Anwesenheit	la presencia	varlık • hazır bulunma	DE
 a2:76	A2	Apotheke	la farmacia	eczane	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	tartışmak • kavga etmek	DE
 b1:352	B1	bereden	hablar de	hakkında konuşmak • görüşmek	LAB
 b2:696	B2	erörtern	debatir	tartışmak • ele almak	DE
 a2:1219	A2	schießen	disparar	ateş etmek • şut çekmek	DE
-b1:894	B1	feuern	disparar • despedir	ateş etmek	DE
+b1:894	B1	feuern	disparar • despedir	ateş etmek • işten çıkarmak	DE
 a2:14	A2	Abstand	la distancia	mesafe • aralık	DE
 b1:886	B1	Ferne	la lejanía	uzaklık	DE
 a2:457	A2	falten	plegar	katlamak • bükmek	LAB
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	kapak	DE
 b2:1178	B2	Klappe	la válvula	valf • supap	LAB
 a2:1102	A2	Postkarte	la tarjeta postal	kartpostal	DE
 a2:1437	A2	Theater	el teatro	tiyatro	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	klavye	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	sentezleyici • klavye	DE
 b1:3671	B1	Tastatur	el teclado	klavye	DE
 a2:1186	A2	Saison	la temporada	sezon • mevsim	DE
 a2:39	A2	angespannt	tenso	gergin	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	özel	DE
 b1:850	B1	extra	aparte • adicionalmente	ayrı • ayrıca • ek olarak	LAB
 b1:2682	B1	Spezialist	el/la especialista	uzman	DE
 b1:1138	B1	Gräte	la espina	kılçık	DE
-b2:418	B2	Dorn	la espina • el aguijón	diken	DE
+b2:418	B2	Dorn	la espina • el aguijón	diken • iğne	DE
 b1:2150	B1	prächtig	espléndido	görkemli • muhteşem	DE
 b1:2151	B1	prachtvoll	suntuoso	görkemli • ihtişamlı	DE
 b1:214	B1	ausstrecken	estirar	uzatmak	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	iz • ayak izi	LAB
 b1:910	B1	fliehen	huir	kaçmak	DE
 b1:938	B1	fortlaufen	salir corriendo	kaçıp gitmek	DE
 b2:2780	B2	davonlaufen	salir huyendo	kaçmak	DE
-b1:2626	B1	sinken	hundirse • bajar	batmak	DE
+b1:2626	B1	sinken	hundirse • bajar	batmak • düşmek	DE
 b2:1937	B2	versinken	hundirse	batmak • gömülmek	DE
 b1:1085	B1	geschickt	hábil	becerikli • usta	DE
 b1:1668	B1	kunstfertig	diestro	becerikli • usta	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	rehin • depozito	DE
 b1:2086	B1	Pfarrer	el párroco	papaz • rahip	DE
 b1:2087	B1	Pfau	el pavo real	tavus kuşu	DE
 b1:2088	B1	Pfefferminze	la menta piperita	nane	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	düdük	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	düdük • pipo	DE
 b1:2090	B1	pfeifen	silbar	ıslık çalmak	DE
 b1:2091	B1	Pfeiler	el pilar	sütun • ayak	DE
 b1:2092	B1	Pfiff	el silbido	ıslık • düdük sesi	DE
@@ -6144,7 +6144,7 @@ b2:217	B2	bestreiten	rebatir • costear	çürütmek • karşılamak (masraf)	L
 b2:1436	B2	Pegel	el nivel del agua	su seviyesi	LAB
 b2:2032	B2	Wasserspiegel	el nivel del agua • la superficie del agua	su seviyesi • su yüzeyi	DE
 b2:2066	B2	Widerrede	la objeción	itiraz • karşı çıkma	DE
-b2:581	B2	Einspruch	la protesta • la objeción	itiraz	DE
+b2:581	B2	Einspruch	la protesta • la objeción	protesto • itiraz	DE
 b2:1068	B2	hartnäckig	tenaz	inatçı • ısrarlı	DE
 b2:1693	B2	starrköpfig	testarudo	inatçı • dikkafalı	DE
 b2:1715	B2	stur	terco	inatçı • dikkafalı	DE
@@ -6645,7 +6645,7 @@ b2:291	B2	brach	en barbecho	nadasa bırakılmış • işlenmemiş	DE
 b2:292	B2	Brandschaden	los daños por incendio	yangın hasarı	DE
 b2:293	B2	Brandstätte	el lugar del incendio	yangın yeri	DE
 b2:294	B2	Brandanschlag	el incendio provocado	kundaklama	DE
-b2:295	B2	Brandmal	la quemadura • la cicatriz de quemadura	yanık izi	DE
+b2:295	B2	Brandmal	la quemadura • la cicatriz de quemadura	yanık • yanık izi	DE
 b2:296	B2	Brandstifter	el incendiario	kundakçı	DE
 b2:297	B2	Brandwunde	la quemadura	yanık • yanık yarası	DE
 b2:298	B2	brauen	elaborar cerveza	bira yapmak	LAB
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	bölgesel coğrafya	DE
 b2:1210	B2	Landsmann	el/la compatriota	yurttaş • hemşehri	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	karaya çıkarma • iniş	LAB
 b2:1212	B2	Landzunge	la lengua de tierra	kara dili • burun	DE
-b2:1213	B2	langfristig	a largo plazo • duradero	uzun vadeli	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	uzun vadeli • uzun süreli	DE
 b2:1214	B2	länglich	alargado	uzunca • uzun biçimli	DE
 b2:1217	B2	lauern	acechar	pusuya yatmak • kollamak	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	bayrak yarışı	DE
@@ -7535,7 +7535,7 @@ b2:1531	B2	rückständig	atrasado • moroso	geri kalmış • borcunu ödemeyen
 b2:1532	B2	Rücktritt	la renuncia	istifa • görevden çekilme	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	övmek • övünmek	LAB
 b2:1535	B2	rührselig	sentimental	aşırı duygusal • içli	DE
-b2:1537	B2	Rüstung	el armamento • el rearme	silahlanma • silah donanımı	DE
+b2:1537	B2	Rüstung	el armamento • el rearme	silah donanımı • yeniden silahlanma	DE
 b2:1538	B2	Sabotage	el sabotaje	sabotaj	DE
 b2:1542	B2	sächlich	neutro	nötr	DE
 b2:1543	B2	Sägewerk	el aserradero	bıçkıhane • kereste fabrikası	DE

@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	ispod • pod • nizak	LAB
 a1:105	A1	Boot	la barca	čamac	DE
 b1:1447	B1	Kahn	el bote	čamac	DE
 a1:601	A1	Toilette	el aseo	toalet	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	kupatilo	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	kada • kupatilo	DE
 a1:65	A1	Badezimmer	el cuarto de baño	kupatilo	DE
 a1:733	A1	Fahrkarte	el billete	karta	DE
 a2:1440	A2	Ticket	el billete • la entrada	karta	DE
@@ -845,7 +845,7 @@ b1:258	B1	Becken	el vaso de piscina	bazen	DE
 a1:775	A1	Wohnung	el piso	stan • sprat	LAB
 a1:475	A1	Pflanze	la planta	biljka • sprat	LAB
 a1:595	A1	Teller	el plato	tanjir	DE
-a2:580	A2	Gericht	el plato • el tribunal	jelo	DE
+a2:580	A2	Gericht	el plato • el tribunal	jelo • sud	DE
 a1:654	A1	wenig	poco	malo	DE
 a1:92	A1	bisschen	un poco	malo	DE
 a1:150	A1	dürfen	poder	smeti	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	lagan dodir • trenje	LAB
 a2:433	A2	erzählen	contar	pričati • brojati	LAB
 a2:1062	A2	Passwort	la contraseña	lozinka	DE
 b2:1426	B2	Parole	la contraseña • la consigna	lozinka • parola	DE
-a2:65	A2	anstellen	encender • contratar	uključiti	DE
+a2:65	A2	anstellen	encender • contratar	uključiti • zaposliti	DE
 b2:2342	B2	engagieren	contratar	zaposliti • angažovati	LAB
 a2:587	A2	Gespräch	la conversación	razgovor	DE
 b1:3705	B1	Unterhaltung	la charla	razgovor • ćaskanje	LAB
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	svađati se • izgrditi	LAB
 b1:352	B1	bereden	hablar de	razgovarati o • raspraviti	LAB
 b2:696	B2	erörtern	debatir	raspravljati • debatovati	LAB
 a2:1219	A2	schießen	disparar	pucati	DE
-b1:894	B1	feuern	disparar • despedir	pucati	DE
+b1:894	B1	feuern	disparar • despedir	pucati • otpustiti	DE
 a2:14	A2	Abstand	la distancia	razmak • rastojanje	DE
 b1:886	B1	Ferne	la lejanía	daljina • udaljenost	LAB
 a2:457	A2	falten	plegar	presaviti • sklopiti	LAB
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	čestitka	DE
 b1:1139	B1	Gratulation	la enhorabuena	čestitka	DE
 a2:602	A2	gratulieren	felicitar	čestitati	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	čestitati	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	železnica	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	železnica • staza	DE
 a2:400	A2	Eisenbahn	el ferrocarril	železnica	DE
 a2:1668	A2	Festival	el festival	festival	DE
 a2:1058	A2	Party	la fiesta	žurka • zabava	DE
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	ključati • kuvati se	DE
 a2:446	A2	Faden	el hilo	konac • nit	DE
 b1:980	B1	Garn	el hilado	pređa	LAB
 a2:1607	A2	Zuhause	el hogar	dom	DE
-a2:647	A2	Heim	el hogar • el refugio	dom	DE
+a2:647	A2	Heim	el hogar • el refugio	dom • sklonište	DE
 b1:1214	B1	Haushalt	la unidad doméstica	domaćinstvo	DE
 a2:294	A2	Brotlaib	la hogaza	vekna hleba	DE
 a2:377	A2	ehrlich	honesto • sincero	pošten • iskren	DE
@@ -2647,7 +2647,7 @@ a2:551	A2	Gang	el pasillo • el plato	hodnik • jelo (deo obroka)	LAB
 a2:836	A2	Korridor	el pasillo	hodnik • koridor	DE
 b1:1213	B1	Hausflur	el portal • el pasillo	ulaz u zgradu • hodnik	DE
 a2:1251	A2	Schritt	el paso	korak • prelaz	LAB
-b1:2918	B1	Tritt	el paso • la patada	korak	DE
+b1:2918	B1	Tritt	el paso • la patada	korak • udarac nogom	DE
 a2:1024	A2	Nudeln	los fideos	rezanci • testenina	DE
 b1:2067	B1	Paste	la pasta	pasta • testenina	LAB
 a2:525	A2	Frieden	la paz	mir	DE
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	izuzetno • krajnje	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	izgledi • pogled	DE
 b1:210	B1	Aussichtsturm	la torre de observación	osmatračnica • vidikovac	LAB
 b1:211	B1	Aussprache	la pronunciación	izgovor	DE
-b1:213	B1	ausstellen	expedir • exponer	izdati	DE
+b1:213	B1	ausstellen	expedir • exponer	izdati • izložiti	DE
 b1:215	B1	sich ausstrecken	estirarse	ispružiti se	DE
 b1:217	B1	austrocknen	secarse	isušiti se • presušiti	DE
 b1:218	B1	ausüben	ejercer	obavljati • vršiti	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	brusnica	DE
 b1:193	B1	Aufzug	el ascensor	lift	DE
 b1:2611	B1	sichern	asegurar	obezbediti • osigurati	DE
 b1:3102	B1	versichern	contratar un seguro	sklopiti osiguranje • osigurati se	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	osigurati se	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	uveriti se • osigurati se	DE
 b2:2450	B2	sichergehen	asegurarse	uveriti se	DE
 b1:147	B1	Ansiedlung	el asentamiento	naselje	DE
 b1:2616	B1	Siedlung	el poblado	naselje • selo	LAB
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	obrazovan	DE
 b1:996	B1	Gebirge	la cordillera	planinski venac • planine	DE
 b1:997	B1	gebogen	arqueado	savijen • zakrivljen	DE
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	uputstvo za upotrebu	DE
-b1:1002	B1	gebunden	atado • encuadernado	vezan	DE
+b1:1002	B1	gebunden	atado • encuadernado	vezan • ukoričen	DE
 b1:1003	B1	Geburt	el nacimiento	rođenje • porođaj	DE
 b1:1007	B1	Gedränge	la aglomeración	gužva • tiskanje	DE
 b1:1008	B1	gedruckt	impreso	štampan	DE
@@ -4231,7 +4231,7 @@ c1:500	C1	verabschieden	despedir • aprobar	ispratiti • oprostiti se • usvo
 b1:3392	B1	aufwachen	despertarse	probuditi se	DE
 b1:2654	B1	sorglos	despreocupado	bezbrižan	DE
 b1:3767	B1	zerstören	destruir	uništiti	DE
-b2:1927	B2	vernichten	destruir • devastar	uništiti	DE
+b2:1927	B2	vernichten	destruir • devastar	uništiti • opustošiti	DE
 b1:3028	B1	unverschämt	desvergonzado	bezobrazan • drzak	DE
 b1:943	B1	frech	insolente	drzak • bezobrazan	DE
 b1:2978	B1	Umleitung	el desvío	obilazni put	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	loše • nelagodno	DE
 b1:3032	B1	uralt	antiquísimo	drevan • prastar	DE
 b1:3033	B1	Ursache	la causa	uzrok • razlog	DE
 b1:3041	B1	verärgern	enfadar	naljutiti	DE
-b1:3042	B1	Verband	el vendaje • la asociación	zavoj	DE
+b1:3042	B1	Verband	el vendaje • la asociación	zavoj • udruženje	DE
 b1:3046	B1	Verbot	la prohibición	zabrana	DE
 b1:3049	B1	Verbrechen	el delito	zločin	DE
 b1:3050	B1	verbreiten	difundir	širiti	DE
@@ -5694,7 +5694,7 @@ b1:3091	B1	vernünftig	razonable	razuman	DE
 b1:3093	B1	verraten	traicionar	izdati	LAB
 b1:3094	B1	sich verrechnen	errar el cálculo	preračunati se • pogrešiti u računu	LAB
 b1:3097	B1	sich versammeln	reunirse	okupiti se • sastati se	LAB
-b1:3101	B1	verschlafen	quedarse dormido • dormir de más	prespavati	DE
+b1:3101	B1	verschlafen	quedarse dormido • dormir de más	uspavati se • prespavati	DE
 b1:3104	B1	versorgen	abastecer	snabdeti • zbrinuti	DE
 b1:3105	B1	sich versorgen	abastecerse	snabdeti se • obezbediti se	DE
 b1:3106	B1	sich verspäten	llegar tarde	zakasniti • kasniti	DE
@@ -6595,7 +6595,7 @@ b2:221	B2	beteuern	aseverar	uveravati • tvrditi	DE
 b2:224	B2	Betriebsrat	el comité de empresa	savet zaposlenih	DE
 b2:225	B2	Betrug	el fraude • el engaño	prevara • obmana	DE
 b2:226	B2	beurlauben	conceder un permiso • suspender de empleo	dati odsustvo • udaljiti s posla	DE
-b2:227	B2	Beute	el botín • el trofeo	plen	DE
+b2:227	B2	Beute	el botín • el trofeo	plen • trofej	DE
 b2:229	B2	sich bewähren	demostrar su valía	dokazati se	LAB
 b2:230	B2	bewährt	probado • fiable	proveren • pouzdan	DE
 b2:232	B2	bewandert	versado	upućen • stručan • kompetentan	DE
@@ -6833,7 +6833,7 @@ b2:493	B2	ebenbürtig	equivalente	jednakovredan • ekvivalentan	DE
 b2:494	B2	Eberesche	el serbal	jarebika	DE
 b2:495	B2	ebnen	nivelar	poravnati • izravnati	DE
 b2:496	B2	Echse	el lagarto	gušter	DE
-b2:497	B2	edel	noble • excelso	plemenit	DE
+b2:497	B2	edel	noble • excelso	plemenit • uzvišen	DE
 b2:498	B2	Edelstein	la gema	dragi kamen	DE
 b2:499	B2	effektvoll	impactante	efektan	DE
 b2:500	B2	Egge	la grada	drljača	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	izvoz	DE
 b2:741	B2	exportieren	exportar	izvoziti	DE
 b2:742	B2	exquisit	exquisito	izvrstan • otmen	DE
 b2:743	B2	Extremismus	el extremismo	ekstremizam	DE
-b2:744	B2	Fabel	la fábula • la leyenda	basna	DE
+b2:744	B2	Fabel	la fábula • la leyenda	basna • legenda	DE
 b2:745	B2	Fabrikat	el producto manufacturado	proizvod • fabrikat	DE
 b2:748	B2	Fackel	la antorcha	baklja	DE
 b2:749	B2	fahl	pálido • apagado	bled • bledunjav	DE
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	regionalna geografija	DE
 b2:1210	B2	Landsmann	el/la compatriota	zemljak	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	sletanje • iskrcavanje	DE
 b2:1212	B2	Landzunge	la lengua de tierra	rt • jezik kopna	DE
-b2:1213	B2	langfristig	a largo plazo • duradero	dugoročan	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	dugoročan • dugotrajan	DE
 b2:1214	B2	länglich	alargado	duguljast	DE
 b2:1217	B2	lauern	acechar	vrebati	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	štafeta • štafetna trka	LAB
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	osnovni zakon • ustav	DE
 c1:375	C1	Gütertransport	el transporte de mercancías	prevoz robe	DE
 c1:376	C1	Haft	la detención	pritvor • zatvor	DE
 c1:377	C1	Haftbefehl	la orden de detención	nalog za hapšenje	DE
-c1:378	C1	haften	responder de • avalar	odgovarati (za)	LAB
+c1:378	C1	haften	responder de • avalar	odgovarati (za) • jemčiti	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	rok trajanja	DE
 c1:382	C1	Handelsvertretung	la representación comercial	trgovinsko predstavništvo	DE
 c1:383	C1	Hauptversammlung	la junta general	glavna skupština • skupština akcionara	DE

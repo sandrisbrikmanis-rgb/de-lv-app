@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	alatt • alacsony	LAB
 a1:105	A1	Boot	la barca	csónak • bárka	LAB
 b1:1447	B1	Kahn	el bote	csónak • ladik	DE
 a1:601	A1	Toilette	el aseo	vécé • mosdó	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	fürdőszoba	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	fürdőkád • fürdőszoba	DE
 a1:65	A1	Badezimmer	el cuarto de baño	fürdőszoba	DE
 a1:733	A1	Fahrkarte	el billete	menetjegy	DE
 a2:1440	A2	Ticket	el billete • la entrada	jegy	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	ecet	DE
 a2:438	A2	Etikett	la etiqueta	címke	DE
 a2:440	A2	Eule	el búho	bagoly	DE
 a2:443	A2	Fabrik	la fábrica	gyár	DE
-a2:444	A2	Fach	el compartimento • la asignatura	rekesz	DE
+a2:444	A2	Fach	el compartimento • la asignatura	rekesz • tantárgy	DE
 a2:445	A2	Fächer	el abanico	legyező	DE
 a2:448	A2	Fähre	el ferri	komp	DE
 a2:449	A2	Fahrer	el conductor	sofőr • vezető	DE
@@ -1408,7 +1408,7 @@ a2:561	A2	Geburtstag	el cumpleaños	születésnap	DE
 a2:562	A2	Gedanke	el pensamiento • la idea	gondolat • ötlet	DE
 a2:563	A2	Gedicht	el poema	vers	DE
 a2:564	A2	Gefahr	el peligro	veszély	DE
-a2:565	A2	gefährlich	peligroso • arriesgado	veszélyes	DE
+a2:565	A2	gefährlich	peligroso • arriesgado	veszélyes • kockázatos	DE
 a2:566	A2	Gefängnis	la prisión	börtön	DE
 a2:570	A2	gegenüber	frente a • en comparación con	szemben • iránt • képest	DE
 a2:572	A2	gehören	pertenecer	tartozik	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	súrlódás • érintés	LAB
 a2:433	A2	erzählen	contar	mesél • elmesél • számol	LAB
 a2:1062	A2	Passwort	la contraseña	jelszó	DE
 b2:1426	B2	Parole	la contraseña • la consigna	jelszó • jelmondat	DE
-a2:65	A2	anstellen	encender • contratar	bekapcsol	DE
+a2:65	A2	anstellen	encender • contratar	bekapcsol • felvesz (munkára)	DE
 b2:2342	B2	engagieren	contratar	alkalmaz • szerződtet • felvesz	LAB
 a2:587	A2	Gespräch	la conversación	beszélgetés	DE
 b1:3705	B1	Unterhaltung	la charla	beszélgetés	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	letölt • kirakodik	LAB
 a2:145	A2	auftauen	descongelar	kiolvaszt • felenged	DE
 a2:235	A2	beschreiben	describir	leír	DE
 b1:2432	B1	schildern	relatar	elmesél • elbeszél	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	körülír	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	körülír • átír	DE
 a2:1664	A2	Ermäßigung	el descuento	kedvezmény	DE
 b1:3608	B1	Rabatt	la rebaja	árengedmény	DE
 a2:1181	A2	rutschen	resbalar	csúszik	DE
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	forr	DE
 a2:446	A2	Faden	el hilo	cérna • fonal	DE
 b1:980	B1	Garn	el hilado	fonal	DE
 a2:1607	A2	Zuhause	el hogar	otthon	DE
-a2:647	A2	Heim	el hogar • el refugio	otthon	DE
+a2:647	A2	Heim	el hogar • el refugio	otthon • menhely	DE
 b1:1214	B1	Haushalt	la unidad doméstica	háztartás	DE
 a2:294	A2	Brotlaib	la hogaza	kenyércipó	DE
 a2:377	A2	ehrlich	honesto • sincero	őszinte • becsületes	DE
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	országismeret • regionális f�
 b2:1210	B2	Landsmann	el/la compatriota	honfitárs • földi	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	leszállás • partraszállás	DE
 b2:1212	B2	Landzunge	la lengua de tierra	földnyelv	DE
-b2:1213	B2	langfristig	a largo plazo • duradero	hosszú távú	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	hosszú távú • tartós	DE
 b2:1214	B2	länglich	alargado	hosszúkás	DE
 b2:1217	B2	lauern	acechar	leselkedik • lesben áll	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	váltófutás	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	kihallgatás	DE
 b2:1899	B2	sich verhören	oír mal	rosszul hall • félrehall	DE
 b2:1902	B2	Verleger	el editor	kiadó • könyvkiadó	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	hagyaték • végrendelet	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	vagyon	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	vagyon • képesség	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	kihallgatás	DE
 b2:1909	B2	Verrat	la traición	árulás	DE
 b2:1910	B2	Vers	el verso	verssor • vers	DE

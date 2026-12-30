@@ -33,7 +33,7 @@ a2:1740	A2	vorher	antes	enne	DE
 a2:536	A2	früher	anteriormente	varem	DE
 b1:3298	B1	zuvor	previamente	eelnevalt	DE
 a1:704	A1	Ansage	el aviso por megafonía	teadaanne	DE
-a2:74	A2	Anzeige	el anuncio • el aviso	kuulutus	DE
+a2:74	A2	Anzeige	el anuncio • el aviso	kuulutus • teade	DE
 b1:1376	B1	Inserat	el anuncio	kuulutus	DE
 b1:3648	B1	Spot	el anuncio publicitario	reklaam • reklaamklipp	LAB
 a1:713	A1	ausmachen	apagar	välja lülitama	DE
@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	all • madal	LAB
 a1:105	A1	Boot	la barca	paat	DE
 b1:1447	B1	Kahn	el bote	paat	DE
 a1:601	A1	Toilette	el aseo	tualett	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	vannituba	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	vann • vannituba	DE
 a1:65	A1	Badezimmer	el cuarto de baño	vannituba	DE
 a1:733	A1	Fahrkarte	el billete	pilet	DE
 a2:1440	A2	Ticket	el billete • la entrada	pilet	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	koht	DE
 a1:416	A1	Montag	el lunes	esmaspäev	DE
 a2:1693	A2	montags	los lunes	esmaspäeviti	DE
 a1:102	A1	Bleistift	el lápiz	pliiats	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	pliiats	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	pliiats • kirjutusvahend	DE
 a1:513	A1	schlecht	malo	halb	DE
 a2:1230	A2	schlimm	grave	tõsine • raske	LAB
 a2:277	A2	böse	malvado • enfadado	kuri • pahane	DE
@@ -314,8 +314,8 @@ a1:400	A1	mehr	más	rohkem • pluss	LAB
 a1:763	A1	später	más tarde	hiljem	DE
 a1:39	A1	Apfelsine	la naranja	apelsin	DE
 a1:106	A1	brauchen	necesitar	vajama	DE
-a2:229	A2	benötigen	necesitar • ser necesario	vajama	DE
-b2:147	B2	bedürfen	precisar • ser necesario	vajama	DE
+a2:229	A2	benötigen	necesitar • ser necesario	vajama • vaja olema	DE
+b2:147	B2	bedürfen	precisar • ser necesario	vajama • vaja olema	DE
 a1:308	A1	kein	ninguno	mitte ükski • mitte mingi	DE
 a1:436	A1	nein	no	ei	DE
 a1:18	A1	Abend	la tarde	pärastlõuna • õhtu	LAB
@@ -811,7 +811,7 @@ a2:44	A2	Anhänger	el remolque • el partidario	haagis • pooldaja	LAB
 a2:46	A2	Anker	el ancla	ankur	DE
 a2:47	A2	Anklage	la acusación	süüdistus	DE
 a2:52	A2	Ankunft	la llegada	saabumine	DE
-a2:53	A2	Anlass	el motivo • la ocasión	põhjus	DE
+a2:53	A2	Anlass	el motivo • la ocasión	põhjus • puhk	DE
 a2:54	A2	anlässlich	con motivo de	puhul	DE
 a2:56	A2	Anleitung	las instrucciones	juhend	DE
 a2:57	A2	anmelden	inscribir • registrar	kirja panema • registreerima	LAB
@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	mööda	DE
 a2:365	A2	durch	a través de	läbi	DE
 a2:1418	A2	Tanne	el abeto	nulg	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	nulg • jõulukuusk	LAB
-a2:116	A2	aufgehen	abrirse • salir	avanema	DE
+a2:116	A2	aufgehen	abrirse • salir	avanema • tõusma	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	avanema • arenema	LAB
 a2:1399	A2	streicheln	acariciar	silitama	DE
 b2:1246	B2	liebkosen	acariciar • mimar	hellitama • paitama	DE
@@ -1052,7 +1052,7 @@ b1:712	B1	einstellen	ajustar	reguleerima	DE
 a2:1742	A2	wenigstens	al menos	vähemalt	DE
 a2:941	A2	mindestens	como mínimo	vähemalt	DE
 a2:359	A2	drüben	al otro lado	teisel pool	DE
-a2:428	A2	erreichen	alcanzar • llegar a tiempo	saavutama	DE
+a2:428	A2	erreichen	alcanzar • llegar a tiempo	saavutama • õigeks ajaks jõudma	DE
 b1:682	B1	einholen	dar alcance	järele jõudma	LAB
 b2:682	B2	erlangen	lograr • obtener	saavutama • saama	DE
 a2:1293	A2	sich freuen	alegrarse	rõõmustama	DE
@@ -1097,7 +1097,7 @@ b1:2734	B1	steigern	incrementar	suurendama	DE
 b1:3065	B1	vergrößern	ampliar	laiendama • suurendama	LAB
 b1:3066	B1	sich vergrößern	aumentar	suurenema	DE
 b1:793	B1	erhöhen	elevar	tõstma	DE
-b2:1920	B2	vermehren	multiplicar • reproducir	suurendama	DE
+b2:1920	B2	vermehren	multiplicar • reproducir	suurendama • paljundama	DE
 a2:1034	A2	obwohl	aunque	kuigi	DE
 b1:3330	B1	obwohl	si bien	kuigi • ehkki	DE
 b2:1393	B2	obgleich	aun cuando	kuigi	DE
@@ -1198,7 +1198,7 @@ a2:132	A2	Aufnahme	la admisión • la grabación	vastuvõtt • salvestus	LAB
 a2:136	A2	aufregen	alterar	ärritama	DE
 a2:137	A2	Aufregung	el nerviosismo	ärevus	DE
 a2:141	A2	Aufschub	el aplazamiento	edasilükkamine	DE
-a2:142	A2	aufspringen	saltar • abrirse de golpe	üles hüppama	DE
+a2:142	A2	aufspringen	saltar • abrirse de golpe	üles hüppama • lahti kargama	DE
 a2:144	A2	Aufstrich	la crema para untar	määre	DE
 a2:152	A2	Augenarzt	el oftalmólogo	silmaarst	DE
 a2:153	A2	Augentropfen	el colirio	silmatilgad	DE
@@ -1277,7 +1277,7 @@ a2:282	A2	Bratkartoffeln	las patatas salteadas	praekartulid	DE
 a2:283	A2	Braut	la novia	pruut	DE
 a2:284	A2	Bräutigam	el novio	peigmees	DE
 a2:286	A2	Brei	las gachas	puder	DE
-a2:287	A2	Bremse	el freno • el tábano	pidur	DE
+a2:287	A2	Bremse	el freno • el tábano	pidur • parm	DE
 a2:288	A2	bremsen	frenar	pidurdama	DE
 a2:290	A2	Briefkasten	el buzón	postkast	DE
 a2:292	A2	Briefträger	el cartero	kirjakandja	DE
@@ -1369,11 +1369,11 @@ a2:488	A2	Fieber	la fiebre	palavik	DE
 a2:491	A2	filmen	filmar	filmima	DE
 a2:494	A2	Fischsuppe	la sopa de pescado	kalasupp	DE
 a2:496	A2	Flaschenöffner	el abrebotellas	pudeliavaja	DE
-a2:499	A2	Fliege	la mosca • la pajarita	kärbes	DE
+a2:499	A2	Fliege	la mosca • la pajarita	kärbes • kikilips	DE
 a2:500	A2	Fliese	la baldosa	plaat	DE
 a2:501	A2	Flohmarkt	el mercadillo	kirbuturg	DE
 a2:502	A2	Flug	el vuelo	lend	DE
-a2:505	A2	Flur	el vestíbulo • el pasillo	esik	DE
+a2:505	A2	Flur	el vestíbulo • el pasillo	esik • koridor	DE
 a2:507	A2	föhnen	secarse el pelo	juukseid fööniga kuivatama	DE
 a2:509	A2	folgend	siguiente	järgnev	DE
 a2:512	A2	Formular	el formulario	vorm	DE
@@ -1399,7 +1399,7 @@ a2:545	A2	Fußballspieler	el/la futbolista	jalgpallur	DE
 a2:547	A2	Fußgänger	el peatón	jalakäija	DE
 a2:550	A2	Galerie	la galería	galerii	DE
 a2:552	A2	Gans	el ganso	hani	DE
-a2:554	A2	Garderobe	el guardarropa • el vestuario	garderoob	DE
+a2:554	A2	Garderobe	el guardarropa • el vestuario	garderoob • riietusruum	DE
 a2:556	A2	Gärtner	el jardinero	aednik	DE
 a2:557	A2	Gas	el gas	gaas	DE
 a2:558	A2	Gasse	el callejón	kitsas tänav	DE
@@ -1424,7 +1424,7 @@ a2:588	A2	gestreift	a rayas	triibuline	DE
 a2:589	A2	getrennt	separado	eraldi • lahus	LAB
 a2:590	A2	Gewicht	el peso	kaal	DE
 a2:593	A2	Gewürz	la especia	vürts	DE
-a2:595	A2	glatt	liso • resbaladizo	sile	DE
+a2:595	A2	glatt	liso • resbaladizo	sile • libe	DE
 a2:597	A2	Glühwein	el vino caliente	hõõgvein	DE
 a2:598	A2	Gold	el oro	kuld	DE
 a2:600	A2	graben	cavar	kaevama	DE
@@ -1575,7 +1575,7 @@ a2:844	A2	Kreditkarte	la tarjeta de crédito	krediitkaart	DE
 a2:845	A2	Kreis	el círculo	ring	DE
 a2:846	A2	Kreuz	la cruz	rist	DE
 a2:847	A2	Krieg	la guerra	sõda	DE
-a2:848	A2	Kugel	la bola • la esfera	kuul	DE
+a2:848	A2	Kugel	la bola • la esfera	kuul • kera	DE
 a2:849	A2	Kugelschreiber	el bolígrafo	pastapliiats	DE
 a2:851	A2	kühlen	enfriar	jahutama	DE
 a2:852	A2	Kunst	el arte	kunst	DE
@@ -1695,7 +1695,7 @@ a2:1509	A2	verbinden	conectar • vendar	ühendama • siduma	DE
 b1:3382	B1	anschließen	conectar	ühendama	DE
 b2:901	B2	geläufig	conocido • fluido	tuttav • ladus	LAB
 a2:1735	A2	Tipp	el consejo	nõuanne • nõukogu	LAB
-a2:106	A2	Aufbau	la estructura • la creación	ülesehitus	DE
+a2:106	A2	Aufbau	la estructura • la creación	ülesehitus • loomine	DE
 a2:206	A2	bauen	construir • fabricar	ehitama • püstitama • valmistama	DE
 b1:815	B1	errichten	erigir	püstitama • ehitama	LAB
 b2:2227	B2	aufbauen	construir	üles ehitama	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	puudutus	DE
 a2:433	A2	erzählen	contar	jutustama • loendama	LAB
 a2:1062	A2	Passwort	la contraseña	parool	DE
 b2:1426	B2	Parole	la contraseña • la consigna	loosung • parool	DE
-a2:65	A2	anstellen	encender • contratar	sisse lülitama	DE
+a2:65	A2	anstellen	encender • contratar	sisse lülitama • tööle võtma	DE
 b2:2342	B2	engagieren	contratar	palkama	DE
 a2:587	A2	Gespräch	la conversación	vestlus	DE
 b1:3705	B1	Unterhaltung	la charla	vestlus	DE
@@ -1718,11 +1718,11 @@ a2:1246	A2	Schnürsenkel	el cordón de zapato	kingapael	DE
 b1:2502	B1	Schnur	el cordón	nöör	DE
 a2:1241	A2	schneiden	cortar	lõikama	DE
 b2:59	B2	abschlagen	cortar • rechazar	maha lõikama • tagasi lükkama	LAB
-a2:1536	A2	Vorhang	la cortina • el telón	kardin	DE
+a2:1536	A2	Vorhang	la cortina • el telón	kardin • eesriie	DE
 a2:555	A2	Gardine	la cortina	aknakardin	DE
 a2:1547	A2	wachsen	crecer	kasvama	DE
 b2:2250	B2	aufwachsen	criarse	üles kasvama	DE
-a2:151	A2	aufziehen	criar • fastidiar	üles kasvatama	DE
+a2:151	A2	aufziehen	criar • fastidiar	üles kasvatama • ärritama	DE
 b1:837	B1	erziehen	educar	kasvatama	DE
 a2:241	A2	Besteck	los cubiertos	söögiriistad	DE
 a2:435	A2	Essbesteck	la cubertería	söögiriistad	DE
@@ -1767,7 +1767,7 @@ a2:1494	A2	unangenehm	desagradable	ebameeldiv	DE
 c1:503	C1	verdrießlich	desagradable • malhumorado	tusane • ebameeldiv	DE
 a2:154	A2	ausarbeiten	elaborar	välja töötama	DE
 b1:764	B1	entwickeln	desarrollar	arendama	DE
-a2:1291	A2	sich erholen	descansar • recuperarse	puhkama	DE
+a2:1291	A2	sich erholen	descansar • recuperarse	puhkama • taastuma	DE
 a2:1647	A2	ausruhen	descansar	puhkama	DE
 b1:2222	B1	rasten	hacer un alto	peatust tegema • puhkama	LAB
 b1:2353	B1	ruhen	reposar	puhkama	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	riidlema	DE
 b1:352	B1	bereden	hablar de	rääkima • arutama	LAB
 b2:696	B2	erörtern	debatir	arutlema • väitlema	LAB
 a2:1219	A2	schießen	disparar	tulistama	DE
-b1:894	B1	feuern	disparar • despedir	tulistama	DE
+b1:894	B1	feuern	disparar • despedir	tulistama • vallandama	DE
 a2:14	A2	Abstand	la distancia	vahemaa	DE
 b1:886	B1	Ferne	la lejanía	kaugus	DE
 a2:457	A2	falten	plegar	voltima • kokku murdma	LAB
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	õnnitlus	DE
 b1:1139	B1	Gratulation	la enhorabuena	õnnitlus	DE
 a2:602	A2	gratulieren	felicitar	õnnitlema	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	õnnitlema • õnne soovima	LAB
-a2:187	A2	Bahn	el ferrocarril • la pista	raudtee	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	raudtee • rada	DE
 a2:400	A2	Eisenbahn	el ferrocarril	raudtee	DE
 a2:1668	A2	Festival	el festival	festival	DE
 a2:1058	A2	Party	la fiesta	pidu	DE
@@ -1943,7 +1943,7 @@ a2:511	A2	formen	moldear	vormima	DE
 a2:1388	A2	Stirn	la frente	laup	DE
 b1:956	B1	Front	la línea del frente	rinne	DE
 a2:751	A2	kalt	frío	külm	DE
-a2:166	A2	auswärts	fuera de casa • como visitante	kodust väljas	DE
+a2:166	A2	auswärts	fuera de casa • como visitante	kodust väljas • võõrsil	DE
 a2:1708	A2	raus	fuera	väljas • välja	LAB
 b1:3407	B1	außen	por fuera	väljas	DE
 a2:839	A2	Kraft	la fuerza	jõud	DE
@@ -1994,7 +1994,7 @@ b1:2615	B1	sieden	hervir	keema	DE
 a2:446	A2	Faden	el hilo	niit	DE
 b1:980	B1	Garn	el hilado	lõng	DE
 a2:1607	A2	Zuhause	el hogar	kodu	DE
-a2:647	A2	Heim	el hogar • el refugio	kodu	DE
+a2:647	A2	Heim	el hogar • el refugio	kodu • varjupaik	DE
 b1:1214	B1	Haushalt	la unidad doméstica	leibkond • majapidamine	LAB
 a2:294	A2	Brotlaib	la hogaza	leivapäts	DE
 a2:377	A2	ehrlich	honesto • sincero	aus • avameelne	DE
@@ -2040,7 +2040,7 @@ a2:1019	A2	notieren	anotar	üles kirjutama	DE
 a2:1027	A2	Nuss	la nuez	pähkel	DE
 a2:1032	A2	Obstbaum	el árbol frutal	viljapuu	DE
 a2:1037	A2	Öffnungszeit	el horario de apertura	lahtiolekuaeg	DE
-a2:1038	A2	Öl	el aceite • el petróleo	õli	DE
+a2:1038	A2	Öl	el aceite • el petróleo	õli • nafta	DE
 a2:1039	A2	Olive	la aceituna	oliiv	DE
 a2:1040	A2	Omelett	la tortilla	omlett	DE
 a2:1041	A2	Oper	la ópera	ooper	DE
@@ -2371,7 +2371,7 @@ a2:1601	A2	Zirkus	el circo	tsirkus	DE
 a2:1602	A2	Zopf	la trenza	pats	DE
 a2:1603	A2	zu sein	estar cerrado	suletud olema	DE
 a2:1606	A2	zufrieden	satisfecho	rahul	DE
-a2:1610	A2	zuletzt	por último • la última vez	lõpuks	DE
+a2:1610	A2	zuletzt	por último • la última vez	lõpuks • viimast korda	DE
 a2:1613	A2	Zunge	la lengua	keel	DE
 a2:1617	A2	Zuschauer	el espectador	vaataja	DE
 a2:1618	A2	zweitens	en segundo lugar	teiseks	DE
@@ -2571,7 +2571,7 @@ b1:1351	B1	indessen	entretanto	vahepeal	DE
 a2:955	A2	Modell	el modelo	mudel	DE
 b1:3147	B1	Vorbild	el modelo a seguir	eeskuju	DE
 a2:1394	A2	stören	molestar	segama	DE
-a2:84	A2	ärgern	irritar • enfadar	ärritama	DE
+a2:84	A2	ärgern	irritar • enfadar	ärritama • vihastama	DE
 b2:177	B2	belästigen	importunar • acosar	tüütama • ahistama	DE
 a2:83	A2	ärgerlich	irritante • enfadado	ärritav • vihane	DE
 b2:1215	B2	lästig	molesto	tüütu • tülikas	DE
@@ -2605,16 +2605,16 @@ b2:1905	B2	Vermerk	la anotación	märge • märkus	DE
 a2:285	A2	brav	obediente	kuulekas	DE
 a2:1598	A2	Ziel	el objetivo	eesmärk	DE
 b1:3301	B1	Zweck	la finalidad	eesmärk	DE
-a2:569	A2	Gegenstand	el objeto • el tema	ese	DE
+a2:569	A2	Gegenstand	el objeto • el tema	ese • teema	DE
 b1:2009	B1	Objekt	el objeto	objekt	DE
 a2:1652	A2	Baustelle	la obra	ehitusplats • teos	LAB
-a2:210	A2	beachten	observar • considerar	järgima	DE
+a2:210	A2	beachten	observar • considerar	järgima • arvesse võtma	DE
 b1:276	B1	befolgen	acatar	järgima	DE
 b1:344	B1	beobachten	observar	vaatlema	DE
 a2:306	A2	Chance	la oportunidad • la posibilidad	võimalus	DE
 b1:1046	B1	Gelegenheit	la oportunidad	võimalus	DE
 a2:1045	A2	Ordnung	el orden	kord	DE
-a2:61	A2	Anordnung	la orden • la disposición	korraldus	DE
+a2:61	A2	Anordnung	la orden • la disposición	korraldus • paigutus	DE
 b2:1410	B2	Order	la orden • el encargo	korraldus • käsk • tellimus	DE
 b2:683	B2	Erlass	el decreto • la condonación	määrus • võla kustutamine	LAB
 b2:875	B2	Gebot	el mandato • el mandamiento	korraldus • käsk	LAB
@@ -2647,7 +2647,7 @@ a2:551	A2	Gang	el pasillo • el plato	koridor • roog	LAB
 a2:836	A2	Korridor	el pasillo	koridor	DE
 b1:1213	B1	Hausflur	el portal • el pasillo	trepikoda • koridor	DE
 a2:1251	A2	Schritt	el paso	samm • ülekäik	LAB
-b1:2918	B1	Tritt	el paso • la patada	samm	DE
+b1:2918	B1	Tritt	el paso • la patada	samm • jalahoop	DE
 a2:1024	A2	Nudeln	los fideos	nuudlid	DE
 b1:2067	B1	Paste	la pasta	pasta	DE
 a2:525	A2	Frieden	la paz	rahu	DE
@@ -2691,7 +2691,7 @@ a2:1481	A2	üben	practicar	harjutama	DE
 b1:2909	B1	treiben	empujar • practicar	tõukama • harrastama	LAB
 b2:589	B2	einüben	aprender • ensayar	harjutama • selgeks õppima	DE
 a2:1534	A2	vorbereiten	preparar	ette valmistama	DE
-b1:2365	B1	rüsten	prepararse • armarse	valmistuma	DE
+b1:2365	B1	rüsten	prepararse • armarse	valmistuma • relvastuma	DE
 a2:1542	A2	vorstellen	presentar	tutvustama • esitama	LAB
 b1:3169	B1	vorweisen	exhibir	ette näitama	DE
 a2:315	A2	dabei	presente	kohal • olevik	LAB
@@ -2726,7 +2726,7 @@ b1:3109	B1	Verstand	el entendimiento	mõistus	DE
 a2:1161	A2	Rezeption	la recepción	vastuvõtt • registratuur	LAB
 a2:1117	A2	Quittung	el recibo	kviitung	DE
 b1:3417	B1	Beleg	el tique	kviitung • pilet	LAB
-a2:423	A2	erkennen	reconocer • comprender	ära tundma	DE
+a2:423	A2	erkennen	reconocer • comprender	ära tundma • taipama	DE
 b1:3376	B1	anerkennen	reconocer	tunnustama • ära tundma	LAB
 a2:420	A2	erinnern	recordar	meelde tuletama	DE
 b2:880	B2	gedenken	recordar • conmemorar	meenutama • mälestama	LAB
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	äärmiselt	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	väljavaade • vaade	DE
 b1:210	B1	Aussichtsturm	la torre de observación	vaatetorn	DE
 b1:211	B1	Aussprache	la pronunciación	hääldus	DE
-b1:213	B1	ausstellen	expedir • exponer	väljastama	DE
+b1:213	B1	ausstellen	expedir • exponer	väljastama • eksponeerima	DE
 b1:215	B1	sich ausstrecken	estirarse	end sirutama	DE
 b1:217	B1	austrocknen	secarse	ära kuivama	DE
 b1:218	B1	ausüben	ejercer	teostama	DE
@@ -3293,7 +3293,7 @@ b1:986	B1	Gasherd	la cocina de gas	gaasipliit	DE
 b1:987	B1	Gästebuch	el libro de visitas	külalisteraamat	DE
 b1:988	B1	Gastfamilie	la familia anfitriona	võõrustajapere	DE
 b1:989	B1	Gastfreundschaft	la hospitalidad	külalislahkus	DE
-a2:58	A2	Anmeldung	la solicitud • la inscripción	registreerimine	DE
+a2:58	A2	Anmeldung	la solicitud • la inscripción	avaldus • registreerimine	DE
 b1:154	B1	Ansuchen	la solicitud	taotlus • palve	LAB
 b1:157	B1	Antrag	la instancia	avaldus	DE
 b2:234	B2	Bewerbung	la candidatura • la solicitud	kandidatuur • taotlus	LAB
@@ -3316,10 +3316,10 @@ b1:3340	B1	sich ereignen	acontecer	juhtuma	DE
 b2:2857	B2	widerfahren	sucederle	juhtuma	DE
 a2:1240	A2	Schmutz	la suciedad	mustus	DE
 b2:435	B2	Dreck	la mugre • el barro	mustus • pori	LAB
-a2:272	A2	Boden	el suelo • la tierra	põrand	DE
+a2:272	A2	Boden	el suelo • la tierra	põrand • maa	DE
 a2:546	A2	Fußboden	el suelo	põrand	DE
 a2:1224	A2	Schlaf	el sueño	uni • unenägu	LAB
-a2:875	A2	Leid	el sufrimiento • la pena	kannatused	DE
+a2:875	A2	Leid	el sufrimiento • la pena	kannatused • kurbus	DE
 b1:1754	B1	Leid	el sufrimiento	kannatus • valu	DE
 b2:1234	B2	Leiden	la dolencia crónica	krooniline haigus • tõbi	LAB
 a2:876	A2	leiden	sufrir	kannatama	DE
@@ -3402,7 +3402,7 @@ a2:573	A2	Geige	el violín	viiul	DE
 a2:866	A2	lebendig	vivo	elus	DE
 b2:1506	B2	rege	animado • activo	elav • aktiivne	LAB
 a2:881	A2	Lenkrad	el volante	rool	DE
-a2:568	A2	Gegend	la zona • los alrededores	piirkond	DE
+a2:568	A2	Gegend	la zona • los alrededores	piirkond • ümbruskond	DE
 b1:3276	B1	Zone	la zona	tsoon	DE
 a2:1033	A2	Obstsaft	el zumo de frutas	puuviljamahl	DE
 a2:419	A2	Erfolg	el éxito	edu	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	pohl	DE
 b1:193	B1	Aufzug	el ascensor	lift	DE
 b1:2611	B1	sichern	asegurar	kindlustama	DE
 b1:3102	B1	versichern	contratar un seguro	kindlustust võtma	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	end kindlustama	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	veenduma • end kindlustama	DE
 b2:2450	B2	sichergehen	asegurarse	veenduma	DE
 b1:147	B1	Ansiedlung	el asentamiento	väike asula	DE
 b1:2616	B1	Siedlung	el poblado	asula	DE
@@ -3634,14 +3634,14 @@ b1:3534	B1	Konkurrenz	la competencia	konkurents	DE
 b2:1539	B2	Sachkenntnis	la pericia	asjatundlikkus • pädevus	DE
 b1:1572	B1	komplett	completo	täielik	DE
 b1:3144	B1	vollständig	íntegro	täielik	DE
-b1:990	B1	Gasthaus	la posada • la taberna	võõrastemaja	DE
+b1:990	B1	Gasthaus	la posada • la taberna	võõrastemaja • kõrts	DE
 b1:992	B1	gebären	dar a luz	sünnitama	DE
 b1:993	B1	Gebet	la plegaria	palve	DE
 b1:995	B1	gebildet	culto	haritud	DE
 b1:996	B1	Gebirge	la cordillera	mäestik	DE
 b1:997	B1	gebogen	arqueado	kaardus • kõver	LAB
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	kasutusjuhend	DE
-b1:1002	B1	gebunden	atado • encuadernado	seotud	DE
+b1:1002	B1	gebunden	atado • encuadernado	seotud • köidetud	DE
 b1:1003	B1	Geburt	el nacimiento	sünd	DE
 b1:1007	B1	Gedränge	la aglomeración	tunglemine • trügimine	DE
 b1:1008	B1	gedruckt	impreso	trükitud	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	tarbima	DE
 b1:3047	B1	Verbrauch	el consumo	tarbimine	DE
 b1:450	B1	Buchhalter	el/la contable	raamatupidaja	DE
 b1:3721	B1	verschmutzen	contaminar	saastama	DE
-b2:1935	B2	verseuchen	contaminar • infectar	reostama	DE
+b2:1935	B2	verseuchen	contaminar • infectar	reostama • nakatama	DE
 b1:754	B1	enthalten	contener	sisaldama	DE
 b2:2746	B2	beinhalten	incluir	sisaldama	DE
 b1:1028	B1	Gehalt	el contenido	sisu	DE
@@ -4273,7 +4273,7 @@ c1:2	C1	Auswirkung	la repercusión	tagajärg • mõju	LAB
 b1:1221	B1	Heer	el ejército	sõjavägi	DE
 b1:385	B1	beseitigen	eliminar	kõrvaldama	DE
 b1:3317	B1	Firma	la empresa	ettevõte • firma	LAB
-c1:162	C1	Unternehmen	la empresa • la iniciativa	ettevõte	DE
+c1:162	C1	Unternehmen	la empresa • la iniciativa	ettevõte • ettevõtmine	DE
 b1:553	B1	dagegen	en cambio	seevastu	DE
 b2:2304	B2	stattdessen	en su lugar	selle asemel	DE
 b1:1377	B1	insofern	en esa medida	niivõrd	DE
@@ -4336,7 +4336,7 @@ b1:221	B1	ausweichen	esquivar	vältima	DE
 b1:3087	B1	vermeiden	evitar	vältima	DE
 b2:1303	B2	meiden	eludir	vältima	DE
 b1:565	B1	Dasein	la existencia	olemasolu	DE
-b1:396	B1	bestehen	aprobar • existir	eksisteerima • sooritama (eksamit)	DE
+b1:396	B1	bestehen	aprobar • existir	sooritama (eksamit) • eksisteerima	DE
 b1:845	B1	existieren	existir	eksisteerima	DE
 b1:1	B1	Erfahrung	la experiencia	kogemus	DE
 b1:3464	B1	Erlebnis	la vivencia	elamus	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	jälg	DE
 b1:910	B1	fliehen	huir	põgenema	DE
 b1:938	B1	fortlaufen	salir corriendo	ära jooksma	DE
 b2:2780	B2	davonlaufen	salir huyendo	ära jooksma	DE
-b1:2626	B1	sinken	hundirse • bajar	vajuma	DE
+b1:2626	B1	sinken	hundirse • bajar	vajuma • langema	DE
 b2:1937	B2	versinken	hundirse	vajuma	DE
 b1:1085	B1	geschickt	hábil	osav	DE
 b1:1668	B1	kunstfertig	diestro	osav	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	tagatis	DE
 b1:2086	B1	Pfarrer	el párroco	kirikuõpetaja • preester	LAB
 b1:2087	B1	Pfau	el pavo real	paabulind	DE
 b1:2088	B1	Pfefferminze	la menta piperita	piparmünt	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	vile	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	vile • piip	DE
 b1:2090	B1	pfeifen	silbar	vilistama	DE
 b1:2091	B1	Pfeiler	el pilar	sammas	DE
 b1:2092	B1	Pfiff	el silbido	vile	DE
@@ -5088,7 +5088,7 @@ b1:711	B1	einstecken	meter • insertar	sisse pistma	DE
 b2:2526	B2	reinziehen	arrastrar hacia dentro	sisse tõmbama	DE
 b1:1878	B1	Mischung	la mezcla	segu	DE
 b1:1877	B1	Mine	la mina	kaevandus	DE
-b2:194	B2	Bergwerk	la explotación minera • el pozo minero	kaevandus	DE
+b2:194	B2	Bergwerk	la explotación minera • el pozo minero	kaevandus • šaht	DE
 b1:1879	B1	miserabel	pésimo	väga halb • armetu	LAB
 b2:2695	B2	armselig	miserable	armetu	DE
 b1:578	B1	derselbe	el mismo	seesama	DE
@@ -5529,7 +5529,7 @@ b1:2774	B1	Stoßzahn	el colmillo	kihv • võhk	DE
 b1:2775	B1	stottern	tartamudear	kokutama	DE
 b1:2777	B1	Strahl	el haz	kiir	DE
 b1:2782	B1	Straßenverkehrsordnung	el reglamento de circulación	liikluseeskiri	DE
-b1:2784	B1	Strecke	el tramo • la distancia	lõik	DE
+b1:2784	B1	Strecke	el tramo • la distancia	lõik • vahemaa	DE
 b1:2786	B1	Streich	la broma	vemp	DE
 b1:2790	B1	Streik	la huelga	streik	DE
 b1:2791	B1	streiken	hacer huelga	streikima	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	halva enesetundega	DE
 b1:3032	B1	uralt	antiquísimo	iidne	DE
 b1:3033	B1	Ursache	la causa	põhjus	DE
 b1:3041	B1	verärgern	enfadar	vihastama	DE
-b1:3042	B1	Verband	el vendaje • la asociación	side	DE
+b1:3042	B1	Verband	el vendaje • la asociación	side • ühendus	DE
 b1:3046	B1	Verbot	la prohibición	keeld	DE
 b1:3049	B1	Verbrechen	el delito	kuritegu	DE
 b1:3050	B1	verbreiten	difundir	levitama	DE
@@ -5720,7 +5720,7 @@ b1:3140	B1	Volkslied	la canción popular	rahvalaul	DE
 b1:3143	B1	Vollmond	la luna llena	täiskuu	DE
 b1:3145	B1	voraus	de antemano	eelnevalt	DE
 b1:3146	B1	Vorbereitung	la preparación	ettevalmistus	DE
-b1:3150	B1	vorhanden	existente • disponible	olemas	DE
+b1:3150	B1	vorhanden	existente • disponible	olemas • saadaval	DE
 b1:3151	B1	vorig	anterior	eelmine	DE
 b1:3155	B1	vorletzt	penúltimo	eelviimane	DE
 b1:3163	B1	Vorspeise	el entrante	eelroog	DE
@@ -6062,7 +6062,7 @@ b2:1981	B2	vollziehen	llevar a efecto	täide viima • ellu viima	LAB
 b2:2566	B2	hinrichten	ajusticiar	hukkama	DE
 b2:2752	B2	Exemplar	el ejemplar	eksemplar	DE
 c1:216	C1	beispielhaft	modélico	eeskujulik	DE
-b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	läbi töötama	DE
+b2:467	B2	durcharbeiten	desarrollar • estudiar a fondo	välja töötama • läbi töötama	DE
 b2:1338	B2	Müllentsorgung	la eliminación de residuos	jäätmete kõrvaldamine	DE
 b2:1442	B2	pfänden	embargar	vara arestima	DE
 c1:232	C1	beschlagnahmen	incautarse de • confiscar	konfiskeerima • arestima	LAB
@@ -6562,7 +6562,7 @@ b2:158	B2	beharren	mantenerse firme	kindlaks jääma • püsima	DE
 b2:161	B2	Beihilfe	la ayuda estatal • el complemento	toetus • abiraha • lisatasu	DE
 b2:162	B2	beiläufig	casual	juhuslik	LAB
 b2:163	B2	beispiellos	sin precedentes	enneolematu • võrratu	DE
-b2:168	B2	beizen	decapar • teñir	peitsima	DE
+b2:168	B2	beizen	decapar • teñir	söövitama • peitsima	DE
 b2:170	B2	bejahrt	de edad avanzada	eakas • elatanud	DE
 b2:173	B2	Fußbodenbelag	el revestimiento de suelo	põrandakate	DE
 b2:174	B2	Straßenbelag	el pavimento	tänavakate	DE
@@ -6570,7 +6570,7 @@ b2:175	B2	belagern	asediar	piirama	DE
 b2:176	B2	belanglos	insignificante	tähtsusetu • ebaoluline	DE
 b2:179	B2	beleben	revitalizar	elustama	DE
 b2:181	B2	beleibt	corpulento	tüse • priske	DE
-b2:183	B2	Belieben	el gusto • la voluntad	soov	DE
+b2:183	B2	Belieben	el gusto • la voluntad	heameel • soov	DE
 b2:185	B2	sich bemächtigen	apoderarse de	haarama • enda valdusesse võtma	DE
 b2:186	B2	Benennung	la designación	nimetus • nimetamine	DE
 b2:187	B2	Steuerberater	el asesor fiscal	maksukonsultant	DE
@@ -6584,7 +6584,7 @@ b2:197	B2	sich berufen	remitirse a	viitama	LAB
 b2:198	B2	beruhen	basarse en	põhinema	DE
 b2:203	B2	beschimpfen	insultar	sõimama	DE
 b2:204	B2	sich beschränken	limitarse a	piirduma	DE
-b2:205	B2	Beschützer	el protector • el/la guardia	kaitsja	DE
+b2:205	B2	Beschützer	el protector • el/la guardia	kaitsja • valvur	DE
 b2:207	B2	besessen	obsesionado	kinnisideest haaratud	LAB
 b2:208	B2	besiedeln	poblar	asustama	DE
 b2:212	B2	beständig	constante	püsiv • muutumatu	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	eksport	DE
 b2:741	B2	exportieren	exportar	eksportima	DE
 b2:742	B2	exquisit	exquisito	peen	DE
 b2:743	B2	Extremismus	el extremismo	ekstremism	DE
-b2:744	B2	Fabel	la fábula • la leyenda	valm	DE
+b2:744	B2	Fabel	la fábula • la leyenda	valm • legend	DE
 b2:745	B2	Fabrikat	el producto manufacturado	toode • valmistis	DE
 b2:748	B2	Fackel	la antorcha	tõrvik	DE
 b2:749	B2	fahl	pálido • apagado	kahvatu • tuhm	DE
@@ -7378,7 +7378,7 @@ b2:1313	B2	Hausstaubmilbe	el ácaro del polvo	tolmulest	DE
 b2:1314	B2	mildern	mitigar • atenuar	leevendama • pehmendama	DE
 b2:1315	B2	militant	beligerante	sõjakas	DE
 b2:1318	B2	militärfrei	exento del servicio militar	ajateenistusest vabastatud	DE
-b2:1319	B2	minder	menor • menos	vähem	DE
+b2:1319	B2	minder	menor • menos	väiksem • vähem	DE
 b2:1321	B2	minderwertig	de baja calidad	väheväärtuslik	DE
 b2:1323	B2	missbilligen	desaprobar	taunima • hukka mõistma	DE
 b2:1324	B2	missbrauchen	abusar de	kuritarvitama	DE
@@ -7535,7 +7535,7 @@ b2:1531	B2	rückständig	atrasado • moroso	mahajäänud • tasumata	DE
 b2:1532	B2	Rücktritt	la renuncia	ametist tagasiastumine	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	kiitma • kiitlema	LAB
 b2:1535	B2	rührselig	sentimental	sentimentaalne	DE
-b2:1537	B2	Rüstung	el armamento • el rearme	relvastumine • relvastus	DE
+b2:1537	B2	Rüstung	el armamento • el rearme	relvastus • relvastumine	DE
 b2:1538	B2	Sabotage	el sabotaje	sabotaaž	DE
 b2:1542	B2	sächlich	neutro	kesksooline	DE
 b2:1543	B2	Sägewerk	el aserradero	saeveski	DE
@@ -7762,7 +7762,7 @@ b2:1858	B2	unzulässig	inadmisible	lubamatu	DE
 b2:1860	B2	Urheber	el iniciador • el autor	autor • algataja • looja	DE
 b2:1861	B2	Urheberrecht	los derechos de autor	autoriõigus	DE
 b2:1864	B2	ursprünglich	inicial	algne	DE
-b2:1866	B2	väterlich	paterno • paternal	isalik	DE
+b2:1866	B2	väterlich	paterno • paternal	isa- • isalik	DE
 b2:1867	B2	verachten	despreciar	põlgama • halvustama	DE
 b2:1868	B2	veraltet	obsoleto	vananenud	DE
 b2:1871	B2	verbittert	amargado	kibestunud	DE
@@ -8302,14 +8302,14 @@ b2:2870	B2	identisch	idéntico	identne	DE
 c1:0	C1	Wahrnehmung	la percepción	taju	DE
 c1:3	C1	umstritten	controvertido	vastuoluline	DE
 c1:4	C1	Stellungnahme	la declaración oficial • el pronunciamiento	ametlik avaldus • seisukohavõtt	DE
-c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	stressitaluvus	DE
+c1:7	C1	Belastbarkeit	la resistencia al estrés • la capacidad de carga	stressitaluvus • koormustaluvus	DE
 c1:8	C1	akkreditieren	acreditar	akrediteerima	DE
 c1:9	C1	Aktiengesellschaft	la sociedad anónima	aktsiaselts	DE
 c1:10	C1	Aktionsprogramm	el programa de acción	tegevusprogramm	DE
 c1:11	C1	Alarmbereitschaft	el estado de alerta	häirevalmidus	DE
 c1:12	C1	Altweibersommer	el veranillo de San Martín	vananaistesuvi	DE
 c1:13	C1	anfechten	impugnar	vaidlustama	DE
-c1:15	C1	anderweitig	en otro lugar • de otro modo	mujal	DE
+c1:15	C1	anderweitig	en otro lugar • de otro modo	mujal • teisiti	DE
 c1:16	C1	Abrüstungsabkommen	el acuerdo de desarme	desarmeerimisleping	DE
 c1:17	C1	Abrüstungsverhandlungen	las negociaciones de desarme	desarmeerimisläbirääkimised	DE
 c1:19	C1	Abart	la variante • la desviación	variant • kõrvalekalle	LAB
@@ -8470,8 +8470,8 @@ c1:248	C1	Blutsverwandte	el/la pariente consanguíneo	veresugulane	DE
 c1:249	C1	Botschafter	el embajador	suursaadik	DE
 c1:251	C1	Computersprache	el lenguaje informático	programmeerimiskeel	DE
 c1:252	C1	Dachgepäckträger	la baca	katusepagasiraam	DE
-c1:255	C1	dauerhaft	duradero • resistente	püsiv	DE
-c1:256	C1	dazwischenkommen	surgir • interponerse	vahele tulema	DE
+c1:255	C1	dauerhaft	duradero • resistente	püsiv • vastupidav	DE
+c1:256	C1	dazwischenkommen	surgir • interponerse	tekkima • vahele tulema	DE
 c1:257	C1	Haushaltsdefizit	el déficit presupuestario	eelarvedefitsiit	DE
 c1:258	C1	Zolldeklaration	la declaración aduanera	tollideklaratsioon	DE
 c1:259	C1	Delegation	la delegación	delegatsioon	DE
@@ -8493,7 +8493,7 @@ c1:279	C1	eingeschrieben	certificado • inscrito	tähitud • registreeritud	LA
 c1:281	C1	Einkommensteuer	el impuesto sobre la renta	tulumaks	DE
 c1:283	C1	einreden	hacer creer • tratar de convencer	sisendama	DE
 c1:284	C1	sich einschmeicheln	ganarse el favor	soosingut võitma • sisse pugema	LAB
-c1:286	C1	Einspruchsrecht	el derecho de objeción • el derecho de veto	vastuväiteõigus	DE
+c1:286	C1	Einspruchsrecht	el derecho de objeción • el derecho de veto	vastuväiteõigus • vetoõigus	DE
 c1:288	C1	Einverständnis	el acuerdo • el consentimiento	nõusolek • üksmeel	DE
 c1:289	C1	Eisenbahnunglück	el accidente ferroviario	raudteeõnnetus	DE
 c1:290	C1	Eisenbahnverkehr	el tráfico ferroviario	raudteeliiklus	DE
@@ -8548,7 +8548,7 @@ c1:346	C1	Generalprobe	el ensayo general	peaproov	DE
 c1:347	C1	Generalstreik	la huelga general	üldstreik	DE
 c1:348	C1	genmanipuliert	modificado genéticamente	geneetiliselt muundatud	DE
 c1:349	C1	Gepäckschein	el resguardo de equipaje	pagasikviitung	LAB
-c1:351	C1	geradebiegen	enderezar • corregir	sirgeks ajama	DE
+c1:351	C1	geradebiegen	enderezar • corregir	sirgeks ajama • parandama	DE
 c1:352	C1	Schwurgericht	el tribunal del jurado	vandekohus	DE
 c1:353	C1	Gerichtshof	la sala judicial • el tribunal	kohtukoda	DE
 c1:354	C1	geringschätzig	desdeñoso	põlglik	DE
@@ -8560,7 +8560,7 @@ c1:359	C1	Geschäftsjahr	el ejercicio económico	majandusaasta	DE
 c1:360	C1	geschlechtsreif	sexualmente maduro	suguküps	DE
 c1:362	C1	gesetzgebend	legislativo	seadusandlik	DE
 c1:363	C1	gesetzlos	fuera de la ley	seadusetu	DE
-c1:364	C1	gesetzmäßig	conforme a la ley • regular	seaduslik	DE
+c1:364	C1	gesetzmäßig	conforme a la ley • regular	seaduslik • seaduspärane	DE
 c1:367	C1	Gewinnanteil	la participación en los beneficios	kasumiosa	DE
 c1:368	C1	Gewissensbisse	los remordimientos de conciencia	süümepiinad	DE
 c1:369	C1	gewissermaßen	hasta cierto punto	teataval määral	DE
@@ -8682,7 +8682,7 @@ c1:517	C1	verklagen	demandar	kohtusse kaebama	DE
 c1:518	C1	vernachlässigen	descuidar	hooletusse jätma	DE
 c1:519	C1	verpflichten	obligar	kohustama	DE
 c1:521	C1	sich verschließen	cerrarse • aislarse	endasse tõmbuma	DE
-c1:523	C1	verschlüsseln	cifrar • codificar	krüpteerima	DE
+c1:523	C1	verschlüsseln	cifrar • codificar	krüpteerima • kodeerima	DE
 c1:524	C1	verschreiben	recetar	välja kirjutama (ravimit)	LAB
 c1:527	C1	Versuchsanlage	la instalación de pruebas	katserajatis	DE
 c1:528	C1	Versuchsgelände	el campo de pruebas	katsepolügoon	DE

@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	под • низок	LAB
 a1:105	A1	Boot	la barca	чамец	DE
 b1:1447	B1	Kahn	el bote	чамец	DE
 a1:601	A1	Toilette	el aseo	тоалет	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	бања	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	када • бања	DE
 a1:65	A1	Badezimmer	el cuarto de baño	бања	DE
 a1:733	A1	Fahrkarte	el billete	билет	DE
 a2:1440	A2	Ticket	el billete • la entrada	билет	DE
@@ -492,7 +492,7 @@ a1:268	A1	Handschuh	el guante	ракавица	DE
 a1:269	A1	Handtasche	el bolso	рачна торба	DE
 a1:270	A1	Handtuch	la toalla	пешкир	DE
 a1:275	A1	heiß	caliente	жежок	DE
-a1:276	A1	heißen	llamarse • significar	се вика	DE
+a1:276	A1	heißen	llamarse • significar	се вика • значи	DE
 a1:279	A1	Herbst	el otoño	есен	DE
 a1:280	A1	Herr	el señor	господин	DE
 a1:281	A1	heute	hoy	денес	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	честитка	DE
 b1:1139	B1	Gratulation	la enhorabuena	честитка	DE
 a2:602	A2	gratulieren	felicitar	честита	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	честита • посакува среќа	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	железница	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	железница • писта	DE
 a2:400	A2	Eisenbahn	el ferrocarril	железница	DE
 a2:1668	A2	Festival	el festival	фестивал	DE
 a2:1058	A2	Party	la fiesta	забава	DE
@@ -2647,7 +2647,7 @@ a2:551	A2	Gang	el pasillo • el plato	ходник • јадење (во об�
 a2:836	A2	Korridor	el pasillo	ходник • коридор	DE
 b1:1213	B1	Hausflur	el portal • el pasillo	ходник • претсобје	DE
 a2:1251	A2	Schritt	el paso	чекор • премин	LAB
-b1:2918	B1	Tritt	el paso • la patada	чекор	DE
+b1:2918	B1	Tritt	el paso • la patada	чекор • клоца	DE
 a2:1024	A2	Nudeln	los fideos	фиде • тестенини	LAB
 b1:2067	B1	Paste	la pasta	паста • тестенини	LAB
 a2:525	A2	Frieden	la paz	мир	DE
@@ -2966,7 +2966,7 @@ b1:356	B1	bereuen	arrepentirse	се кае • се покае • жали	DE
 b1:357	B1	Bergführer	el/la guía de montaña	планински водич	DE
 b1:358	B1	bergab	cuesta abajo	надолу	DE
 b1:359	B1	bergauf	cuesta arriba	нагоре	DE
-b1:360	B1	Bergbahn	el funicular • el teleférico	жичница	DE
+b1:360	B1	Bergbahn	el funicular • el teleférico	фуникулар • жичница	DE
 b1:361	B1	bergig	montañoso	планински • ридест	DE
 b1:362	B1	Bericht	el informe	извештај	DE
 b1:364	B1	Bernstein	el ámbar	килибар	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	се случува • се случи	DE
 b2:2857	B2	widerfahren	sucederle	му се случува (некому)	LAB
 a2:1240	A2	Schmutz	la suciedad	нечистотија	DE
 b2:435	B2	Dreck	la mugre • el barro	нечистотија • кал	LAB
-a2:272	A2	Boden	el suelo • la tierra	под	DE
+a2:272	A2	Boden	el suelo • la tierra	под • земја	DE
 a2:546	A2	Fußboden	el suelo	под	DE
 a2:1224	A2	Schlaf	el sueño	сон	DE
 a2:875	A2	Leid	el sufrimiento • la pena	страдање • тага	DE
@@ -5419,7 +5419,7 @@ b1:2589	B1	Sekt	el vino espumoso	пенливо вино	DE
 b1:2592	B1	selbstbewusst	seguro de sí mismo	самоуверен • самосвесен	DE
 b1:2595	B1	Semester	el semestre	семестар	DE
 b1:2597	B1	Sender	el transmisor	предавател	DE
-b1:2598	B1	Sendung	el envío • el programa	пратка	DE
+b1:2598	B1	Sendung	el envío • el programa	пратка • емисија	DE
 b1:2599	B1	Senior	el/la sénior	сениор • постар граѓанин	DE
 b1:2601	B1	sich senken	descender	се спушта • се спушти • опаѓа • опадне	DE
 b1:2602	B1	senkrecht	vertical	вертикален	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	нездрав • нерасположен	DE
 b1:3032	B1	uralt	antiquísimo	прастар • древен	DE
 b1:3033	B1	Ursache	la causa	причина	DE
 b1:3041	B1	verärgern	enfadar	лути • налути	DE
-b1:3042	B1	Verband	el vendaje • la asociación	завој	DE
+b1:3042	B1	Verband	el vendaje • la asociación	завој • здружение	DE
 b1:3046	B1	Verbot	la prohibición	забрана	DE
 b1:3049	B1	Verbrechen	el delito	злосторство • кривично дело	DE
 b1:3050	B1	verbreiten	difundir	шири • рашири	DE
@@ -5826,7 +5826,7 @@ b1:1227	B1	heilig	santo	свет	DE
 b1:2590	B1	Sektion	la sección	секција	DE
 b1:74	B1	Abschnitt	el tramo	делница • отсек	LAB
 b1:488	B1	Branche	el sector	гранка • сектор	DE
-b1:2369	B1	Saat	la simiente • la siembra	семе	DE
+b1:2369	B1	Saat	la simiente • la siembra	семе • сеидба	DE
 b1:2378	B1	Samen	la semilla	семе	DE
 b1:3637	B1	sinnvoll	con sentido	смислен	DE
 b1:744	B1	empfindlich	sensible	чувствителен	DE
@@ -5966,7 +5966,7 @@ b2:700	B2	Erreger	el agente patógeno	патоген • причинител н
 c1:407	C1	Krankheitserreger	el patógeno	предизвикувач на болест • патоген	DE
 b2:317	B2	Bündnis	la coalición	коалиција • сојуз	LAB
 b2:2757	B2	Halluzination	la alucinación	халуцинација	DE
-c1:474	C1	Sinnestäuschung	la ilusión sensorial • la alucinación	халуцинација	DE
+c1:474	C1	Sinnestäuschung	la ilusión sensorial • la alucinación	измама на сетилата • халуцинација	DE
 b2:1021	B2	grauen	amanecer	се разденува • се раздени	DE
 c1:111	C1	Morgendämmerung	el alba	разденување • зора	LAB
 b2:2580	B2	rumlaufen	andar por ahí	шета наоколу	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	извоз	DE
 b2:741	B2	exportieren	exportar	извезува • извезе	DE
 b2:742	B2	exquisit	exquisito	избран • префинет	DE
 b2:743	B2	Extremismus	el extremismo	екстремизам	DE
-b2:744	B2	Fabel	la fábula • la leyenda	басна	DE
+b2:744	B2	Fabel	la fábula • la leyenda	басна • легенда	DE
 b2:745	B2	Fabrikat	el producto manufacturado	производ	DE
 b2:748	B2	Fackel	la antorcha	факел	DE
 b2:749	B2	fahl	pálido • apagado	блед • матен	DE
@@ -7037,7 +7037,7 @@ b2:819	B2	sich fortpflanzen	reproducirse • propagarse	се размножув�
 b2:824	B2	fraglich	discutible	сомнителен • спорен	DE
 b2:826	B2	Fraktion	la fracción	фракција	DE
 b2:827	B2	fräsen	fresar	глода	DE
-b2:828	B2	Fräser	el fresador • la fresa	глодач	DE
+b2:828	B2	Fräser	el fresador • la fresa	глодач • глодало	DE
 b2:829	B2	Freiheitskampf	la lucha por la libertad	борба за слобода	DE
 b2:831	B2	Freilichtbühne	el teatro al aire libre	театар на отворено	DE
 b2:833	B2	freisprechen	absolver	ослободува од обвинение • ослободи	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	распит • испрашување	DE
 b2:1899	B2	sich verhören	oír mal	погрешно слушне • не слуша добро	LAB
 b2:1902	B2	Verleger	el editor	издавач	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	тестамент • завештание	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	имот	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	имот • способност	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	распит (во полиција)	DE
 b2:1909	B2	Verrat	la traición	предавство	DE
 b2:1910	B2	Vers	el verso	стих	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	основен закон • уста�
 c1:375	C1	Gütertransport	el transporte de mercancías	превоз на стоки	DE
 c1:376	C1	Haft	la detención	притвор • апсење	DE
 c1:377	C1	Haftbefehl	la orden de detención	налог за притвор	DE
-c1:378	C1	haften	responder de • avalar	одговара (за)	LAB
+c1:378	C1	haften	responder de • avalar	одговара (за) • гарантира	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	рок на траење	DE
 c1:382	C1	Handelsvertretung	la representación comercial	трговско претставништво	DE
 c1:383	C1	Hauptversammlung	la junta general	општо собрание	DE

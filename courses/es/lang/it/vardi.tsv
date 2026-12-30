@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	sotto • basso	LAB
 a1:105	A1	Boot	la barca	barca	DE
 b1:1447	B1	Kahn	el bote	barca • canotto	LAB
 a1:601	A1	Toilette	el aseo	bagno • gabinetto	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	bagno	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	vasca da bagno • bagno	DE
 a1:65	A1	Badezimmer	el cuarto de baño	bagno • stanza da bagno	DE
 a1:733	A1	Fahrkarte	el billete	biglietto	DE
 a2:1440	A2	Ticket	el billete • la entrada	biglietto	DE
@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	lungo	DE
 a2:365	A2	durch	a través de	attraverso	DE
 a2:1418	A2	Tanne	el abeto	abete	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	abete • albero di Natale	DE
-a2:116	A2	aufgehen	abrirse • salir	aprirsi	DE
+a2:116	A2	aufgehen	abrirse • salir	aprirsi • sorgere	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	spiegarsi • svilupparsi	LAB
 a2:1399	A2	streicheln	acariciar	accarezzare	DE
 b2:1246	B2	liebkosen	acariciar • mimar	accarezzare • coccolare	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	sfioramento • contatto	LAB
 a2:433	A2	erzählen	contar	raccontare • contare	LAB
 a2:1062	A2	Passwort	la contraseña	password	DE
 b2:1426	B2	Parole	la contraseña • la consigna	parola d'ordine • slogan	DE
-a2:65	A2	anstellen	encender • contratar	accendere	DE
+a2:65	A2	anstellen	encender • contratar	accendere • assumere	DE
 b2:2342	B2	engagieren	contratar	ingaggiare • assumere	LAB
 a2:587	A2	Gespräch	la conversación	conversazione • colloquio	DE
 b1:3705	B1	Unterhaltung	la charla	chiacchierata • conversazione	LAB
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	litigare	DE
 b1:352	B1	bereden	hablar de	parlare di • discutere	LAB
 b2:696	B2	erörtern	debatir	dibattere • discutere	LAB
 a2:1219	A2	schießen	disparar	sparare • tirare	DE
-b1:894	B1	feuern	disparar • despedir	sparare	DE
+b1:894	B1	feuern	disparar • despedir	sparare • licenziare	DE
 a2:14	A2	Abstand	la distancia	distanza	DE
 b1:886	B1	Ferne	la lejanía	lontananza	DE
 a2:457	A2	falten	plegar	piegare	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	congratulazioni • auguri	DE
 b1:1139	B1	Gratulation	la enhorabuena	congratulazioni • felicitazioni	LAB
 a2:602	A2	gratulieren	felicitar	congratularsi • fare gli auguri	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	congratularsi con • fare le congratulazioni	LAB
-a2:187	A2	Bahn	el ferrocarril • la pista	ferrovia	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	ferrovia • pista	DE
 a2:400	A2	Eisenbahn	el ferrocarril	ferrovia	DE
 a2:1668	A2	Festival	el festival	festival	DE
 a2:1058	A2	Party	la fiesta	festa	DE
@@ -4400,7 +4400,7 @@ b1:2766	B1	stöhnen	gemir	gemere	DE
 b1:3556	B1	Manager	el/la gerente	manager	DE
 c2:36	C2	Geschäftsführer	el director general	amministratore delegato • direttore generale	DE
 b1:1095	B1	Geste	el gesto	gesto	DE
-b2:874	B2	Gebärde	el gesto • la expresión	gesto	DE
+b2:874	B2	Gebärde	el gesto • la expresión	gesto • espressione	DE
 b1:3235	B1	Wendung	el giro	svolta • curva	DE
 b2:2768	B2	Wende	el cambio de rumbo	cambio di rotta • svolta	LAB
 b2:439	B2	Drehung	el giro • la vuelta	rotazione • giro	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	esportazione	DE
 b2:741	B2	exportieren	exportar	esportare	DE
 b2:742	B2	exquisit	exquisito	squisito • raffinato	DE
 b2:743	B2	Extremismus	el extremismo	estremismo	DE
-b2:744	B2	Fabel	la fábula • la leyenda	favola	DE
+b2:744	B2	Fabel	la fábula • la leyenda	favola • leggenda	DE
 b2:745	B2	Fabrikat	el producto manufacturado	prodotto manifatturiero • manufatto	LAB
 b2:748	B2	Fackel	la antorcha	fiaccola • torcia	DE
 b2:749	B2	fahl	pálido • apagado	pallido • spento	LAB
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	geografia regionale	DE
 b2:1210	B2	Landsmann	el/la compatriota	compatriota • conterraneo	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	atterraggio • sbarco	DE
 b2:1212	B2	Landzunge	la lengua de tierra	lingua di terra	LAB
-b2:1213	B2	langfristig	a largo plazo • duradero	a lungo termine	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	a lungo termine • duraturo	DE
 b2:1214	B2	länglich	alargado	allungato • oblungo	DE
 b2:1217	B2	lauern	acechar	stare in agguato • appostarsi	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	staffetta • corsa a staffetta	DE

@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	sous • bas	LAB
 a1:105	A1	Boot	la barca	barque • bateau	LAB
 b1:1447	B1	Kahn	el bote	canot • barque	LAB
 a1:601	A1	Toilette	el aseo	toilettes	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	salle de bain	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	baignoire • salle de bain	DE
 a1:65	A1	Badezimmer	el cuarto de baño	salle de bain	DE
 a1:733	A1	Fahrkarte	el billete	billet	DE
 a2:1440	A2	Ticket	el billete • la entrada	billet • entrée	LAB
@@ -1160,7 +1160,7 @@ b2:2107	B2	wechseln	cambiar • sustituir	échanger • remplacer	DE
 a2:1302	A2	sich umziehen	cambiarse de ropa	se changer	DE
 a2:36	A2	Änderung	la modificación	changement • modification	DE
 b1:3039	B1	Veränderung	el cambio	changement	DE
-a2:63	A2	anstecken	prender • contagiar	épingler • contaminer	LAB
+a2:63	A2	anstecken	prender • contagiar	épingler • allumer • contaminer	LAB
 a2:64	A2	ansteckend	contagioso • infeccioso	contagieux • infectieux	DE
 a2:67	A2	anstrengend	agotador • estresante	épuisant • stressant	LAB
 a2:68	A2	Antibiotikum	el antibiótico	antibiotique	DE
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	télécharger	DE
 a2:145	A2	auftauen	descongelar	décongeler • dégeler	DE
 a2:235	A2	beschreiben	describir	décrire	DE
 b1:2432	B1	schildern	relatar	relater • raconter	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	décrire	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	paraphraser • réécrire	DE
 a2:1664	A2	Ermäßigung	el descuento	réduction	DE
 b1:3608	B1	Rabatt	la rebaja	rabais • remise	LAB
 a2:1181	A2	rutschen	resbalar	glisser	DE
@@ -2645,7 +2645,7 @@ b2:2690	B2	weitergeben	hacer llegar	faire parvenir • transmettre	LAB
 a2:1344	A2	Spaziergang	el paseo	promenade	DE
 a2:551	A2	Gang	el pasillo • el plato	couloir • plat	LAB
 a2:836	A2	Korridor	el pasillo	couloir	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	couloir	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	entrée d'immeuble • couloir	DE
 a2:1251	A2	Schritt	el paso	pas	DE
 b1:2918	B1	Tritt	el paso • la patada	pas • coup de pied	DE
 a2:1024	A2	Nudeln	los fideos	nouilles • vermicelles	LAB
@@ -3634,14 +3634,14 @@ b1:3534	B1	Konkurrenz	la competencia	concurrence	DE
 b2:1539	B2	Sachkenntnis	la pericia	maîtrise • compétence	DE
 b1:1572	B1	komplett	completo	complet	DE
 b1:3144	B1	vollständig	íntegro	intégral • complet	LAB
-b1:990	B1	Gasthaus	la posada • la taberna	auberge	DE
+b1:990	B1	Gasthaus	la posada • la taberna	auberge • taverne	DE
 b1:992	B1	gebären	dar a luz	accoucher • mettre au monde	DE
 b1:993	B1	Gebet	la plegaria	prière	DE
 b1:995	B1	gebildet	culto	instruit	DE
 b1:996	B1	Gebirge	la cordillera	chaîne de montagnes	DE
 b1:997	B1	gebogen	arqueado	arqué • courbé	LAB
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	mode d'emploi	DE
-b1:1002	B1	gebunden	atado • encuadernado	lié	DE
+b1:1002	B1	gebunden	atado • encuadernado	attaché • relié	DE
 b1:1003	B1	Geburt	el nacimiento	naissance	DE
 b1:1007	B1	Gedränge	la aglomeración	foule	DE
 b1:1008	B1	gedruckt	impreso	imprimé	DE
@@ -4158,7 +4158,7 @@ b1:3048	B1	verbrauchen	consumir	consommer	DE
 b1:3047	B1	Verbrauch	el consumo	consommation	DE
 b1:450	B1	Buchhalter	el/la contable	comptable	DE
 b1:3721	B1	verschmutzen	contaminar	polluer	DE
-b2:1935	B2	verseuchen	contaminar • infectar	polluer	DE
+b2:1935	B2	verseuchen	contaminar • infectar	polluer • infecter	DE
 b1:754	B1	enthalten	contener	contenir	DE
 b2:2746	B2	beinhalten	incluir	inclure • comprendre	LAB
 b1:1028	B1	Gehalt	el contenido	teneur • contenu	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	exportation	DE
 b2:741	B2	exportieren	exportar	exporter	DE
 b2:742	B2	exquisit	exquisito	exquis • raffiné	DE
 b2:743	B2	Extremismus	el extremismo	extrémisme	DE
-b2:744	B2	Fabel	la fábula • la leyenda	fable	DE
+b2:744	B2	Fabel	la fábula • la leyenda	fable • légende	DE
 b2:745	B2	Fabrikat	el producto manufacturado	produit manufacturé	LAB
 b2:748	B2	Fackel	la antorcha	torche	DE
 b2:749	B2	fahl	pálido • apagado	pâle • terne	LAB

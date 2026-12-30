@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	Under • Low	LAB
 a1:105	A1	Boot	la barca	A boat	DE
 b1:1447	B1	Kahn	el bote	A boat	DE
 a1:601	A1	Toilette	el aseo	Toilet	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	Bathroom	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	Bathtub • Bathroom	DE
 a1:65	A1	Badezimmer	el cuarto de baño	Bathroom	DE
 a1:733	A1	Fahrkarte	el billete	Ticket	DE
 a2:1440	A2	Ticket	el billete • la entrada	Ticket	DE
@@ -279,7 +279,7 @@ a2:1046	A2	Ort	el lugar	Place	DE
 a1:416	A1	Montag	el lunes	Monday	DE
 a2:1693	A2	montags	los lunes	On Mondays	DE
 a1:102	A1	Bleistift	el lápiz	Pencil	DE
-b1:2755	B1	Stift	el lápiz • el instrumento de escritura	Pencil	DE
+b1:2755	B1	Stift	el lápiz • el instrumento de escritura	Pencil • Writing instrument	DE
 a1:513	A1	schlecht	malo	Bad	DE
 a2:1230	A2	schlimm	grave	Serious • Grave	LAB
 a2:277	A2	böse	malvado • enfadado	Mean • Angry	DE
@@ -607,7 +607,7 @@ a1:467	A1	Ostern	la Pascua de Resurrección	Easter	DE
 a1:468	A1	Paar	el par • la pareja	A couple	DE
 a1:469	A1	Papier	el papel	Paper	DE
 a1:470	A1	Park	el parque	Park	DE
-a1:471	A1	passen	servir • quedar bien	Fit	DE
+a1:471	A1	passen	servir • quedar bien	Fit • Suit	DE
 a1:474	A1	Pferd	el caballo	A horse	DE
 a1:476	A1	Pizza	la pizza	Pizza	DE
 a1:477	A1	Plan	el plan	Plan	DE
@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	Along	DE
 a2:365	A2	durch	a través de	Through	DE
 a2:1418	A2	Tanne	el abeto	Fir tree	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	Fir tree • Christmas tree	LAB
-a2:116	A2	aufgehen	abrirse • salir	To open up	DE
+a2:116	A2	aufgehen	abrirse • salir	To open up • To rise	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	Open up • Develop • Unfold	DE
 a2:1399	A2	streicheln	acariciar	Caress	DE
 b2:1246	B2	liebkosen	acariciar • mimar	To caress • To fondle	DE
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	Vinegar	DE
 a2:438	A2	Etikett	la etiqueta	Product label	DE
 a2:440	A2	Eule	el búho	An owl	DE
 a2:443	A2	Fabrik	la fábrica	Factory	DE
-a2:444	A2	Fach	el compartimento • la asignatura	Compartment	DE
+a2:444	A2	Fach	el compartimento • la asignatura	Compartment • School subject	DE
 a2:445	A2	Fächer	el abanico	Fan	DE
 a2:448	A2	Fähre	el ferri	Ferry	DE
 a2:449	A2	Fahrer	el conductor	Driver	DE
@@ -1634,7 +1634,7 @@ a2:953	A2	Möbel	el mueble	Furniture	DE
 a2:23	A2	Acker	el campo de cultivo	Arable field • Field	LAB
 a2:474	A2	Feld	el campo	Field	DE
 b1:353	B1	Bereich	el ámbito	Field • Sphere	LAB
-b1:994	B1	Gebiet	el ámbito • la región	Field	DE
+b1:994	B1	Gebiet	el ámbito • la región	Field • Region	DE
 b2:809	B2	Flur	el campo • el descampado	Field	DE
 a2:756	A2	Kanal	el canal	Channel	DE
 b1:2318	B1	Rinne	la canaleta	Gutter • Channel	LAB
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	Touch • Brushing contact	LAB
 a2:433	A2	erzählen	contar	To tell • To count	LAB
 a2:1062	A2	Passwort	la contraseña	Password	DE
 b2:1426	B2	Parole	la contraseña • la consigna	Password • Slogan	DE
-a2:65	A2	anstellen	encender • contratar	Turn on	DE
+a2:65	A2	anstellen	encender • contratar	Turn on • Hire	DE
 b2:2342	B2	engagieren	contratar	To hire • To engage	LAB
 a2:587	A2	Gespräch	la conversación	Conversation	DE
 b1:3705	B1	Unterhaltung	la charla	Chat • Conversation	LAB
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	To quarrel	LAB
 b1:352	B1	bereden	hablar de	To talk about • To discuss	LAB
 b2:696	B2	erörtern	debatir	Discuss	DE
 a2:1219	A2	schießen	disparar	To shoot	DE
-b1:894	B1	feuern	disparar • despedir	To shoot	DE
+b1:894	B1	feuern	disparar • despedir	To shoot • To dismiss	DE
 a2:14	A2	Abstand	la distancia	Distance	DE
 b1:886	B1	Ferne	la lejanía	Distance • Remoteness	LAB
 a2:457	A2	falten	plegar	To fold • Bend	LAB
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	Congratulation	DE
 b1:1139	B1	Gratulation	la enhorabuena	Congratulation	DE
 a2:602	A2	gratulieren	felicitar	To congratulate	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	To wish happiness • To congratulate	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	Railway	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	Railway • Track	DE
 a2:400	A2	Eisenbahn	el ferrocarril	Railway	DE
 a2:1668	A2	Festival	el festival	Festival	DE
 a2:1058	A2	Party	la fiesta	A party	DE
@@ -1977,7 +1977,7 @@ a2:463	A2	Farm	la granja	Farm	DE
 a2:834	A2	Korn	el grano	Grain	DE
 b1:1097	B1	Getreide	el cereal	Cereal • Grain	LAB
 b1:2107	B1	Pickel	la espinilla	Blackhead • Pimple	LAB
-a2:1490	A2	umsonst	gratis • en vano	In vain	DE
+a2:1490	A2	umsonst	gratis • en vano	Free of charge • In vain	DE
 a2:601	A2	gratis	gratis	Free of charge • For nothing	DE
 a2:837	A2	kostenlos	gratuitamente	For free • Free of charge	LAB
 a2:323	A2	Dank	la gratitud	Gratitude	DE
@@ -2371,7 +2371,7 @@ a2:1601	A2	Zirkus	el circo	Circus	DE
 a2:1602	A2	Zopf	la trenza	Plait	DE
 a2:1603	A2	zu sein	estar cerrado	To be closed	DE
 a2:1606	A2	zufrieden	satisfecho	Satisfied	DE
-a2:1610	A2	zuletzt	por último • la última vez	Finally	DE
+a2:1610	A2	zuletzt	por último • la última vez	Finally • The last time	DE
 a2:1613	A2	Zunge	la lengua	The tongue	DE
 a2:1617	A2	Zuschauer	el espectador	The viewer	DE
 a2:1618	A2	zweitens	en segundo lugar	Secondly	DE
@@ -2645,9 +2645,9 @@ b2:2690	B2	weitergeben	hacer llegar	To get (something) to • To pass on	LAB
 a2:1344	A2	Spaziergang	el paseo	A walk	DE
 a2:551	A2	Gang	el pasillo • el plato	Corridor • Course (of a meal)	LAB
 a2:836	A2	Korridor	el pasillo	Corridor	DE
-b1:1213	B1	Hausflur	el portal • el pasillo	Hallway	DE
+b1:1213	B1	Hausflur	el portal • el pasillo	Stairwell • Hallway	DE
 a2:1251	A2	Schritt	el paso	Step • Crossing	LAB
-b1:2918	B1	Tritt	el paso • la patada	Step	DE
+b1:2918	B1	Tritt	el paso • la patada	Step • Kick	DE
 a2:1024	A2	Nudeln	los fideos	Noodles	DE
 b1:2067	B1	Paste	la pasta	Paste • Pasta	LAB
 a2:525	A2	Frieden	la paz	Peace	DE
@@ -2691,7 +2691,7 @@ a2:1481	A2	üben	practicar	To exercise	DE
 b1:2909	B1	treiben	empujar • practicar	To push • To practise	LAB
 b2:589	B2	einüben	aprender • ensayar	Practise • Rehearse	DE
 a2:1534	A2	vorbereiten	preparar	To prepare	DE
-b1:2365	B1	rüsten	prepararse • armarse	To prepare	DE
+b1:2365	B1	rüsten	prepararse • armarse	To prepare • To arm oneself	DE
 a2:1542	A2	vorstellen	presentar	To introduce • To present • To submit	LAB
 b1:3169	B1	vorweisen	exhibir	Present • Exhibit	LAB
 a2:315	A2	dabei	presente	Present	DE
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	Extremely	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	The prospect • The view	DE
 b1:210	B1	Aussichtsturm	la torre de observación	Observation tower	DE
 b1:211	B1	Aussprache	la pronunciación	Pronunciation	DE
-b1:213	B1	ausstellen	expedir • exponer	To issue	DE
+b1:213	B1	ausstellen	expedir • exponer	To issue • To exhibit	DE
 b1:215	B1	sich ausstrecken	estirarse	Stretch out	DE
 b1:217	B1	austrocknen	secarse	Dry up	DE
 b1:218	B1	ausüben	ejercer	Perform	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	To happen	DE
 b2:2857	B2	widerfahren	sucederle	To happen (to someone)	LAB
 a2:1240	A2	Schmutz	la suciedad	Dirt	DE
 b2:435	B2	Dreck	la mugre • el barro	Dirt • Mud	LAB
-a2:272	A2	Boden	el suelo • la tierra	The floor	DE
+a2:272	A2	Boden	el suelo • la tierra	The floor • The ground	DE
 a2:546	A2	Fußboden	el suelo	The floor	DE
 a2:1224	A2	Schlaf	el sueño	Sleep • Dream	LAB
 a2:875	A2	Leid	el sufrimiento • la pena	Suffering • Grief	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	Lid	DE
 b2:1178	B2	Klappe	la válvula	Valve	DE
 a2:1102	A2	Postkarte	la tarjeta postal	Postcard	DE
 a2:1437	A2	Theater	el teatro	Theatre	LAB
-a2:793	A2	Keyboard	el sintetizador • el teclado	Keyboard	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	Synthesiser • Keyboard	DE
 b1:3671	B1	Tastatur	el teclado	Keyboard	DE
 a2:1186	A2	Saison	la temporada	Season	DE
 a2:39	A2	angespannt	tenso	Tense	DE
@@ -3543,7 +3543,7 @@ b1:465	B1	Block	el bloque	Block	DE
 b1:2681	B1	sperren	bloquear	To block	DE
 b1:466	B1	blockieren	obstruir	To block • To obstruct	LAB
 b1:3530	B1	Kloß	la bola de masa	Dumpling	DE
-b1:1797	B1	Los	el billete • la suerte	Lot	DE
+b1:1797	B1	Los	el billete • la suerte	Lottery ticket • Fate	DE
 b1:2739	B1	Steinpilz	el boleto	Boletus	DE
 b1:2183	B1	Pumpe	la bomba	Pump • Bomb	LAB
 b1:3426	B1	betrunken	borracho	Drunk	DE
@@ -4445,7 +4445,7 @@ b1:2709	B1	Spur	la huella	Track • Trace • Footprint	LAB
 b1:910	B1	fliehen	huir	Run away	DE
 b1:938	B1	fortlaufen	salir corriendo	To run off	LAB
 b2:2780	B2	davonlaufen	salir huyendo	To run away	DE
-b1:2626	B1	sinken	hundirse • bajar	To sink	DE
+b1:2626	B1	sinken	hundirse • bajar	To sink • To fall	DE
 b2:1937	B2	versinken	hundirse	To sink	DE
 b1:1085	B1	geschickt	hábil	Skilful • Clever	DE
 b1:1668	B1	kunstfertig	diestro	Skilful • Dexterous	LAB
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	Pledge	DE
 b1:2086	B1	Pfarrer	el párroco	Parish priest	LAB
 b1:2087	B1	Pfau	el pavo real	The peacock	DE
 b1:2088	B1	Pfefferminze	la menta piperita	Peppermint	LAB
-b1:2089	B1	Pfeife	el silbato • la pipa	Whistle	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	Whistle • Pipe	DE
 b1:2090	B1	pfeifen	silbar	Whistle	DE
 b1:2091	B1	Pfeiler	el pilar	Pillar	DE
 b1:2092	B1	Pfiff	el silbido	Whistle	DE
@@ -5084,7 +5084,7 @@ b1:391	B1	bessern	mejorar	Improve	DE
 b1:392	B1	sich bessern	mejorarse	To get better • To improve	LAB
 b1:827	B1	erwähnen	mencionar	To mention	DE
 b2:17	B2	anführen	citar • encabezar	To cite • To head	LAB
-b1:711	B1	einstecken	meter • insertar	To stick	DE
+b1:711	B1	einstecken	meter • insertar	To put in • To insert	DE
 b2:2526	B2	reinziehen	arrastrar hacia dentro	To pull in	DE
 b1:1878	B1	Mischung	la mezcla	A mixture	DE
 b1:1877	B1	Mine	la mina	Mine	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	Unwell • Uneasy	DE
 b1:3032	B1	uralt	antiquísimo	Ancient	DE
 b1:3033	B1	Ursache	la causa	The reason	DE
 b1:3041	B1	verärgern	enfadar	Annoy • Anger	DE
-b1:3042	B1	Verband	el vendaje • la asociación	Bandage	DE
+b1:3042	B1	Verband	el vendaje • la asociación	Bandage • Association	DE
 b1:3046	B1	Verbot	la prohibición	Prohibition	DE
 b1:3049	B1	Verbrechen	el delito	A crime	DE
 b1:3050	B1	verbreiten	difundir	Spread	DE
@@ -5720,7 +5720,7 @@ b1:3140	B1	Volkslied	la canción popular	Folk song	DE
 b1:3143	B1	Vollmond	la luna llena	Full moon	DE
 b1:3145	B1	voraus	de antemano	In advance	DE
 b1:3146	B1	Vorbereitung	la preparación	Preparation	DE
-b1:3150	B1	vorhanden	existente • disponible	Available	DE
+b1:3150	B1	vorhanden	existente • disponible	Existing • Available	DE
 b1:3151	B1	vorig	anterior	The previous one	DE
 b1:3155	B1	vorletzt	penúltimo	Penultimate	DE
 b1:3163	B1	Vorspeise	el entrante	Starter	DE
@@ -5844,7 +5844,7 @@ b2:1780	B2	überwältigen	doblegar	Subdue • Overpower	LAB
 b2:231	B2	bewältigen	afrontar	Face • Deal with	LAB
 b2:241	B2	bezwingen	vencer • dominar	Defeat • Overcome • Master	LAB
 b1:2005	B1	Oberfläche	la superficie	Surface	DE
-b1:904	B1	Fläche	la superficie • el área	Surface	DE
+b1:904	B1	Fläche	la superficie • el área	Surface • Area	DE
 b1:125	B1	Annahme	la suposición	Assumption	DE
 b2:1907	B2	Vermutung	la conjetura • la hipótesis	Assumption • Hypothesis	DE
 b1:3363	B1	Abo	la suscripción	Subscription	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	Export	DE
 b2:741	B2	exportieren	exportar	Export • Take out	DE
 b2:742	B2	exquisit	exquisito	Exquisite • Fine	DE
 b2:743	B2	Extremismus	el extremismo	Extremism	DE
-b2:744	B2	Fabel	la fábula • la leyenda	A fable	DE
+b2:744	B2	Fabel	la fábula • la leyenda	A fable • A legend	DE
 b2:745	B2	Fabrikat	el producto manufacturado	Manufactured product	LAB
 b2:748	B2	Fackel	la antorcha	Torch	DE
 b2:749	B2	fahl	pálido • apagado	Dull • Pale	DE
@@ -7140,7 +7140,7 @@ b2:989	B2	Glaser	el cristalero	Glazier	DE
 b2:990	B2	gläsern	de vidrio • vidrioso	Glass • Glassy	DE
 b2:991	B2	Glasfiber	la fibra de vidrio	Glass fibre	DE
 b2:992	B2	Glashütte	la fábrica de vidrio	Glass factory	DE
-b2:993	B2	Glasur	el glaseado • el esmalte	Glaze	DE
+b2:993	B2	Glasur	el glaseado • el esmalte	Icing • Glaze	DE
 b2:994	B2	Glatze	la calva	Bald head	DE
 b2:995	B2	Stirnglatze	las entradas	Receding hairline	DE
 b2:996	B2	gleichmütig	ecuánime	Composed • Even-tempered	DE
@@ -7231,7 +7231,7 @@ b2:1111	B2	hetzen	azuzar • perseguir	Incite • Chase • Hound	LAB
 b2:1113	B2	Heuschnupfen	la fiebre del heno	Hay fever	LAB
 b2:1115	B2	Hilfsaktion	la campaña de ayuda	Aid campaign	DE
 b2:1116	B2	Hilfsdienst	el servicio de asistencia	Assistance service	LAB
-b2:1118	B2	sich hingeben	entregarse • dedicarse	Surrender	DE
+b2:1118	B2	sich hingeben	entregarse • dedicarse	Surrender • Devote oneself	DE
 b2:1119	B2	hinreißen	entusiasmar • conmover	To carry away • To enrapture	DE
 b2:1120	B2	Hinsicht	el aspecto	Respect • Aspect • Appearance	LAB
 b2:1121	B2	hinsichtlich	con respecto a	With regard to • Regarding	LAB
@@ -7289,7 +7289,7 @@ b2:1194	B2	Konsumgüter	los bienes de consumo	Consumer goods	DE
 b2:1198	B2	korrumpieren	sobornar	To bribe	DE
 b2:1199	B2	korrupt	sobornable	Corrupt • Bribable	DE
 b2:1200	B2	Kosmonaut	el/la cosmonauta	A cosmonaut	DE
-b2:1201	B2	Krebs	el cáncer • el cangrejo	Cancer	DE
+b2:1201	B2	Krebs	el cáncer • el cangrejo	Cancer • Crab	DE
 b2:1202	B2	Kriegszustand	el estado de guerra	State of war	DE
 b2:1203	B2	Lähmung	la parálisis	Paralysis	DE
 b2:1204	B2	Laie	el lego	A layperson • A non-expert	DE
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	Regional geography	DE
 b2:1210	B2	Landsmann	el/la compatriota	Compatriot	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	Landing (from the sea) • Landing (of an aircraft)	LAB
 b2:1212	B2	Landzunge	la lengua de tierra	Spit (of land)	LAB
-b2:1213	B2	langfristig	a largo plazo • duradero	Long-term	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	Long-term • Lasting	DE
 b2:1214	B2	länglich	alargado	Elongated	DE
 b2:1217	B2	lauern	acechar	To lurk • To lie in wait	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	Relay race	DE
@@ -7535,7 +7535,7 @@ b2:1531	B2	rückständig	atrasado • moroso	Backward • In arrears	DE
 b2:1532	B2	Rücktritt	la renuncia	Resignation	DE
 b2:1534	B2	rühmen	elogiar • jactarse de	To praise • To brag about	LAB
 b2:1535	B2	rührselig	sentimental	Sentimental	DE
-b2:1537	B2	Rüstung	el armamento • el rearme	Arming • Armament	DE
+b2:1537	B2	Rüstung	el armamento • el rearme	Armament • Rearmament	DE
 b2:1538	B2	Sabotage	el sabotaje	Sabotage	DE
 b2:1542	B2	sächlich	neutro	Neuter	DE
 b2:1543	B2	Sägewerk	el aserradero	Sawmill	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	Interrogation	DE
 b2:1899	B2	sich verhören	oír mal	To mishear	LAB
 b2:1902	B2	Verleger	el editor	The publisher	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	Legacy • Bequest	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	Property	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	Property • Ability	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	Police interrogation	LAB
 b2:1909	B2	Verrat	la traición	Betrayal	DE
 b2:1910	B2	Vers	el verso	Verse	DE

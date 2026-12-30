@@ -126,3 +126,32 @@ nr	fails	vieta	spāņu	lēmums	bija	ir	iemesls	kas atzīmēja
 52054	vardi	c2:44	el servicio de protección civil	ielikts	служба ліквідації катастроф	служба цивільного захисту	protección civil = civilā aizsardzība = цивільний захист	A3
 52097	vardi	c2:98	el delito contra la moral	ielikts	порушення норм моралі	злочин проти моральності	delito = noziegums = злочин	B3
 52179	vardi	c2:191	la reclamación escrita	ielikts	скарга	письмова скарга	trūka „escrita” = rakstiska = письмова (v.py)	A3
+44750	vardi	a2:623	el pabellón • la nave	ielikts	зал	цех	3. lasījums: la nave ir ražošanas/noliktavas halle; зал ir zāle; sarakstā la nave industrial = цех	CClaude
+43359	vardi	a1:64	la bañera • el cuarto de baño	ielikts	ванна кімната	ванна • ванна кімната	3. lasījums: la bañera = vanna; bija tikai vannas istaba	CClaude
+43584	vardi	b1:2755	el lápiz • el instrumento de escritura	ielikts	олівець	олівець • письмове приладдя	3. lasījums: trūka el instrumento de escritura (rakstāmais)	CClaude
+43619	vardi	a2:229	necesitar • ser necesario	ielikts	потребувати	потребувати • бути потрібним	3. lasījums: trūka ser necesario (būt nepieciešamam)	CClaude
+43620	vardi	b2:147	precisar • ser necesario	ielikts	потребувати	потребувати • бути потрібним	3. lasījums: trūka ser necesario (būt nepieciešamam)	CClaude
+43759	vardi	a1:216	para • por	ielikts	для	для • за	3. lasījums: trūka por (par); sarakstā por = через • за	CClaude
+43797	vardi	a1:276	llamarse • significar	ielikts	називатися	називатися • означати	3. lasījums: trūka significar (nozīmēt)	CClaude
+44150	vardi	a2:580	el plato • el tribunal	ielikts	страва	страва • суд	3. lasījums: trūka el tribunal (tiesa)	CClaude
+44939	vardi	b1:994	el ámbito • la región	ielikts	галузь	галузь • регіон	3. lasījums: trūka la región (apgabals)	CClaude
+45114	vardi	b1:894	disparar • despedir	ielikts	стріляти	стріляти • звільняти • звільнити	3. lasījums: trūka despedir (atlaist no darba)	CClaude
+45210	vardi	a2:1518	pedir • exigir	ielikts	вимагати	просити • попросити • вимагати	3. lasījums: вимагати ir tikai exigir; trūka pedir (prasīt)	CClaude
+45226	vardi	a2:187	el ferrocarril • la pista	ielikts	залізниця	залізниця • траса	3. lasījums: trūka la pista (trase)	CClaude
+45299	vardi	a2:647	el hogar • el refugio	ielikts	житло	житло • притулок	3. lasījums: trūka el refugio (patversme)	CClaude
+45952	vardi	b1:2918	el paso • la patada	ielikts	крок	крок • удар ногою	3. lasījums: trūka la patada (spēriens)	CClaude
+46271	vardi	b1:360	el funicular • el teleférico	ielikts	гірський підйомник	фунікулер • канатна дорога	3. lasījums: divi dažādi transporta veidi; підйомник nav el funicular	CClaude
+46621	vardi	a2:272	el suelo • la tierra	ielikts	підлога	підлога • земля	3. lasījums: trūka la tierra (zeme, augsne)	CClaude
+46946	vardi	b1:1002	atado • encuadernado	ielikts	зв’язаний	зв’язаний • оправлений	3. lasījums: trūka encuadernado (iesiets, par grāmatu)	CClaude
+47275	vardi	b1:1531	la pinza • el borne	ielikts	клема	затискач • клема	3. lasījums: trūka la pinza (skava)	CClaude
+47659	vardi	b1:370	la fama • la celebridad	ielikts	слава	слава • знаменитість	3. lasījums: trūka la celebridad (slavenība)	CClaude
+48007	vardi	b1:2089	el silbato • la pipa	ielikts	свисток	свисток • люлька	3. lasījums: trūka la pipa (pīpe)	CClaude
+48794	vardi	b1:2714	el tren urbano • el metro ligero	ielikts	міська електрична залізниця	міська електрична залізниця • легке метро	3. lasījums: trūka el metro ligero (vieglais metro)	CClaude
+48975	vardi	b1:3042	el vendaje • la asociación	ielikts	пов’язка	пов’язка • об’єднання	3. lasījums: trūka la asociación (apvienība)	CClaude
+49149	vardi	b1:904	la superficie • el área	ielikts	поверхня	поверхня • площа	3. lasījums: trūka el área (laukums)	CClaude
+49260	vardi	b2:1348	el énfasis • la reimpresión	ielikts	наголос	наголос • передрук	3. lasījums: trūka la reimpresión (pārdruka)	CClaude
+51051	vardi	b2:1845	la insinuación • la calumnia	ielikts	наклеп	інсинуація • наклеп	3. lasījums: trūka la insinuación; наклеп ir tikai la calumnia	CClaude
+51085	vardi	b2:1904	el legado • el testamento	ielikts	заповіт	спадщина • заповіт	3. lasījums: trūka el legado (mantojums)	CClaude
+51086	vardi	b2:1906	el patrimonio • la capacidad	ielikts	майно	майно • здатність	3. lasījums: trūka la capacidad (spēja)	CClaude
+44646	vardi	a2:444	el compartimento • la asignatura	ielikts	відсік	навчальний предмет	Claude: 3. lasījums	CClaude
+49169	vardi	b1:2586	el funicular	ielikts	канатна дорога	фунікулер	Claude: 3. lasījums	CClaude

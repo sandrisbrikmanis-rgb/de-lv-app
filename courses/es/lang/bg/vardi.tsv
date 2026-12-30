@@ -54,7 +54,7 @@ a1:615	A1	unter	bajo	под • нисък	LAB
 a1:105	A1	Boot	la barca	лодка	DE
 b1:1447	B1	Kahn	el bote	лодка	DE
 a1:601	A1	Toilette	el aseo	тоалетна	DE
-a1:64	A1	Bad	la bañera • el cuarto de baño	баня	DE
+a1:64	A1	Bad	la bañera • el cuarto de baño	вана • баня	DE
 a1:65	A1	Badezimmer	el cuarto de baño	баня	DE
 a1:733	A1	Fahrkarte	el billete	билет	DE
 a2:1440	A2	Ticket	el billete • la entrada	билет	DE
@@ -172,7 +172,7 @@ a1:14	A1	anfangen	empezar	започвам • започна	DE
 a1:77	A1	beginnen	comenzar	започвам • започна	DE
 a2:1362	A2	starten	arrancar	стартирам • тръгвам • запалвам (за двигател)	LAB
 b2:2306	B2	losgehen	dar comienzo	започвам • започна	DE
-b2:25	B2	anbrechen	empezar • forzar	настъпвам • настъпя • разбивам • разбия	DE
+b2:25	B2	anbrechen	empezar • forzar	започвам • започна • разбивам • разбия	DE
 b2:2708	B2	loslegen	ponerse manos a la obra	залавям се за работа • заловя се за работа	LAB
 a1:12	A1	an	junto a	до • край	LAB
 a1:295	A1	in	en • a	в • на	DE
@@ -315,7 +315,7 @@ a1:763	A1	später	más tarde	по-късно	DE
 a1:39	A1	Apfelsine	la naranja	портокал	DE
 a1:106	A1	brauchen	necesitar	трябва ми • нуждая се	DE
 a2:229	A2	benötigen	necesitar • ser necesario	нуждая се от • трябва ми	DE
-b2:147	B2	bedürfen	precisar • ser necesario	нуждая се от	DE
+b2:147	B2	bedürfen	precisar • ser necesario	нуждая се от • необходимо е	DE
 a1:308	A1	kein	ninguno	никакъв • нито един	DE
 a1:436	A1	nein	no	не	DE
 a1:18	A1	Abend	la tarde	следобед • вечер	LAB
@@ -1341,7 +1341,7 @@ a2:436	A2	Essig	el vinagre	оцет	DE
 a2:438	A2	Etikett	la etiqueta	етикет	DE
 a2:440	A2	Eule	el búho	сова	DE
 a2:443	A2	Fabrik	la fábrica	фабрика • завод	DE
-a2:444	A2	Fach	el compartimento • la asignatura	отделение	DE
+a2:444	A2	Fach	el compartimento • la asignatura	отделение • учебен предмет	DE
 a2:445	A2	Fächer	el abanico	ветрило	DE
 a2:448	A2	Fähre	el ferri	ферибот	DE
 a2:449	A2	Fahrer	el conductor	шофьор • водач	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	поздравление • чести�
 b1:1139	B1	Gratulation	la enhorabuena	поздравление • честитка	DE
 a2:602	A2	gratulieren	felicitar	поздравявам • поздравя • честитя	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	поздравявам • поздравя • честитя	DE
-a2:187	A2	Bahn	el ferrocarril • la pista	железница	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	железница • писта	DE
 a2:400	A2	Eisenbahn	el ferrocarril	железница	DE
 a2:1668	A2	Festival	el festival	фестивал	DE
 a2:1058	A2	Party	la fiesta	парти	DE
@@ -2647,7 +2647,7 @@ a2:551	A2	Gang	el pasillo • el plato	коридор • ястие	LAB
 a2:836	A2	Korridor	el pasillo	коридор	DE
 b1:1213	B1	Hausflur	el portal • el pasillo	вход (на сграда) • коридор	DE
 a2:1251	A2	Schritt	el paso	стъпка • крачка • проход • преход	LAB
-b1:2918	B1	Tritt	el paso • la patada	стъпка	DE
+b1:2918	B1	Tritt	el paso • la patada	стъпка • ритник	DE
 a2:1024	A2	Nudeln	los fideos	юфка • фиде	LAB
 b1:2067	B1	Paste	la pasta	паста • тестени изделия	LAB
 a2:525	A2	Frieden	la paz	мир	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	случва се • случи се	DE
 b2:2857	B2	widerfahren	sucederle	случва се (на някого) • сполетявам	LAB
 a2:1240	A2	Schmutz	la suciedad	мръсотия	DE
 b2:435	B2	Dreck	la mugre • el barro	мръсотия • кал	LAB
-a2:272	A2	Boden	el suelo • la tierra	под	DE
+a2:272	A2	Boden	el suelo • la tierra	под • земя	DE
 a2:546	A2	Fußboden	el suelo	под	DE
 a2:1224	A2	Schlaf	el sueño	сън • мечта	LAB
 a2:875	A2	Leid	el sufrimiento • la pena	страдание • мъка	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	залог • депозит	DE
 b1:2086	B1	Pfarrer	el párroco	енорийски свещеник	LAB
 b1:2087	B1	Pfau	el pavo real	паун	DE
 b1:2088	B1	Pfefferminze	la menta piperita	мента	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	свирка	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	свирка • лула	DE
 b1:2090	B1	pfeifen	silbar	свиря • изсвиря	DE
 b1:2091	B1	Pfeiler	el pilar	стълб • колона	DE
 b1:2092	B1	Pfiff	el silbido	изсвирване	DE
@@ -5419,7 +5419,7 @@ b1:2589	B1	Sekt	el vino espumoso	пенливо вино	DE
 b1:2592	B1	selbstbewusst	seguro de sí mismo	самоуверен • уверен в себе си	DE
 b1:2595	B1	Semester	el semestre	семестър	DE
 b1:2597	B1	Sender	el transmisor	предавател	DE
-b1:2598	B1	Sendung	el envío • el programa	пратка	DE
+b1:2598	B1	Sendung	el envío • el programa	пратка • предаване	DE
 b1:2599	B1	Senior	el/la sénior	възрастен човек • пенсионер	DE
 b1:2601	B1	sich senken	descender	спускам се • спусна се • спадам • спадна	DE
 b1:2602	B1	senkrecht	vertical	вертикален • отвесен	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	неразположен	DE
 b1:3032	B1	uralt	antiquísimo	древен • прастар	DE
 b1:3033	B1	Ursache	la causa	причина	DE
 b1:3041	B1	verärgern	enfadar	ядосвам • ядосам	DE
-b1:3042	B1	Verband	el vendaje • la asociación	превръзка	DE
+b1:3042	B1	Verband	el vendaje • la asociación	превръзка • сдружение	DE
 b1:3046	B1	Verbot	la prohibición	забрана	DE
 b1:3049	B1	Verbrechen	el delito	престъпление	DE
 b1:3050	B1	verbreiten	difundir	разпространявам • разпространя	DE
@@ -7781,7 +7781,7 @@ b2:1895	B2	verheeren	devastar	опустошавам • опустоша	DE
 b2:1897	B2	Verhör	el interrogatorio	разпит	DE
 b2:1899	B2	sich verhören	oír mal	дочувам погрешно • не чувам добре	LAB
 b2:1902	B2	Verleger	el editor	издател	DE
-b2:1904	B2	Vermächtnis	el legado • el testamento	завещание	DE
+b2:1904	B2	Vermächtnis	el legado • el testamento	наследство • завещание	DE
 b2:1906	B2	Vermögen	el patrimonio • la capacidad	имущество • състояние	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	разпит	DE
 b2:1909	B2	Verrat	la traición	предателство	DE

@@ -1,6 +1,6 @@
 id	level	de	es	glosa	avots
 a1:426	A1	nach	a • después de	til • etter	DE
-a1:668	A1	zu	a • en	til	DE
+a1:668	A1	zu	a • en	til • hos	DE
 a1:461	A1	oft	a menudo	ofte	DE
 a2:636	A2	häufig	frecuentemente	ofte • hyppig	DE
 b1:3135	B1	vielfach	repetidas veces	gjentatte ganger • mange ganger	LAB
@@ -492,7 +492,7 @@ a1:268	A1	Handschuh	el guante	hanske • vott	DE
 a1:269	A1	Handtasche	el bolso	håndveske	DE
 a1:270	A1	Handtuch	la toalla	håndkle	DE
 a1:275	A1	heiß	caliente	varm • het	DE
-a1:276	A1	heißen	llamarse • significar	hete	DE
+a1:276	A1	heißen	llamarse • significar	hete • bety	DE
 a1:279	A1	Herbst	el otoño	høst	DE
 a1:280	A1	Herr	el señor	herre • herr	DE
 a1:281	A1	heute	hoy	i dag	DE
@@ -2615,7 +2615,7 @@ a2:306	A2	Chance	la oportunidad • la posibilidad	sjanse • mulighet	DE
 b1:1046	B1	Gelegenheit	la oportunidad	anledning • mulighet	DE
 a2:1045	A2	Ordnung	el orden	orden	DE
 a2:61	A2	Anordnung	la orden • la disposición	ordre • ordning	DE
-b2:1410	B2	Order	la orden • el encargo	ordre	DE
+b2:1410	B2	Order	la orden • el encargo	ordre • oppdrag	DE
 b2:683	B2	Erlass	el decreto • la condonación	dekret • ettergivelse	LAB
 b2:875	B2	Gebot	el mandato • el mandamiento	påbud • bud	LAB
 a2:1044	A2	ordnen	ordenar	ordne • sortere	DE
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	ytterst • svært	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	utsikt • sjanse	DE
 b1:210	B1	Aussichtsturm	la torre de observación	utsiktstårn	DE
 b1:211	B1	Aussprache	la pronunciación	uttale	DE
-b1:213	B1	ausstellen	expedir • exponer	utstede	DE
+b1:213	B1	ausstellen	expedir • exponer	utstede • stille ut	DE
 b1:215	B1	sich ausstrecken	estirarse	strekke seg ut	DE
 b1:217	B1	austrocknen	secarse	tørke ut	DE
 b1:218	B1	ausüben	ejercer	utøve	DE
@@ -3641,7 +3641,7 @@ b1:995	B1	gebildet	culto	dannet • utdannet	DE
 b1:996	B1	Gebirge	la cordillera	fjellkjede	DE
 b1:997	B1	gebogen	arqueado	buet • bøyd	LAB
 b1:1000	B1	Gebrauchsanweisung	el manual de instrucciones	bruksanvisning	DE
-b1:1002	B1	gebunden	atado • encuadernado	bundet	DE
+b1:1002	B1	gebunden	atado • encuadernado	bundet • innbundet	DE
 b1:1003	B1	Geburt	el nacimiento	fødsel	DE
 b1:1007	B1	Gedränge	la aglomeración	trengsel	DE
 b1:1008	B1	gedruckt	impreso	trykt	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	pant	DE
 b1:2086	B1	Pfarrer	el párroco	prest • sogneprest	DE
 b1:2087	B1	Pfau	el pavo real	påfugl	DE
 b1:2088	B1	Pfefferminze	la menta piperita	peppermynte	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	fløyte	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	fløyte • pipe	DE
 b1:2090	B1	pfeifen	silbar	plystre	DE
 b1:2091	B1	Pfeiler	el pilar	pilar • søyle	DE
 b1:2092	B1	Pfiff	el silbido	plystring • fløytesignal	DE
@@ -6196,7 +6196,7 @@ b2:722	B2	sich erweisen	revelarse como	vise seg	DE
 b2:2782	B2	offenbaren	revelar	åpenbare	DE
 b2:630	B2	enthüllen	desvelar	avsløre • avdekke	DE
 b2:129	B2	Bankraub	el atraco a un banco	bankran	DE
-b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnappe	DE
+b2:1176	B2	kidnappen	secuestrar • tomar como rehén	kidnappe • ta som gissel	DE
 b2:626	B2	entführen	raptar	bortføre • kidnappe	DE
 b2:1381	B2	Niederschlag	el sedimento • la precipitación	bunnfall • nedbør	DE
 b2:280	B2	Bodensatz	los posos	bunnfall • sediment • berme	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	eksport • utførsel	DE
 b2:741	B2	exportieren	exportar	eksportere • utføre	DE
 b2:742	B2	exquisit	exquisito	utsøkt • fin	DE
 b2:743	B2	Extremismus	el extremismo	ekstremisme	DE
-b2:744	B2	Fabel	la fábula • la leyenda	fabel	DE
+b2:744	B2	Fabel	la fábula • la leyenda	fabel • sagn	DE
 b2:745	B2	Fabrikat	el producto manufacturado	fabrikat • produkt	DE
 b2:748	B2	Fackel	la antorcha	fakkel	DE
 b2:749	B2	fahl	pálido • apagado	blek • matt • gusten	DE
@@ -7301,7 +7301,7 @@ b2:1209	B2	Länderkunde	la geografía regional	regional geografi	DE
 b2:1210	B2	Landsmann	el/la compatriota	landsmann	DE
 b2:1211	B2	Landung	el desembarco • el aterrizaje	landing • landgang	DE
 b2:1212	B2	Landzunge	la lengua de tierra	landtunge • odde	DE
-b2:1213	B2	langfristig	a largo plazo • duradero	langsiktig	DE
+b2:1213	B2	langfristig	a largo plazo • duradero	langsiktig • langvarig	DE
 b2:1214	B2	länglich	alargado	avlang	DE
 b2:1217	B2	lauern	acechar	ligge på lur	DE
 b2:1218	B2	Staffellauf	la carrera de relevos	stafett	DE
@@ -7463,7 +7463,7 @@ b2:1429	B2	parteilich	partidista	partipolitisk • partitro	DE
 b2:1430	B2	parteilos	sin afiliación política	partiløs	DE
 b2:1431	B2	Parteimitglied	el miembro del partido	partimedlem	DE
 b2:1432	B2	Parteitag	el congreso del partido	landsmøte • partikongress	DE
-b2:1433	B2	Partikel	la partícula • el grano	partikkel	DE
+b2:1433	B2	Partikel	la partícula • el grano	partikkel • korn	DE
 b2:1434	B2	Pater	el padre • el fraile	pater • munk	LAB
 b2:1435	B2	Peepshow	el espectáculo erótico de cabina	peepshow	DE
 b2:1437	B2	Pendelverkehr	el servicio de cercanías • el servicio de lanzadera	pendeltrafikk • skytteltrafikk	LAB
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	forhør • avhør	DE
 b2:1899	B2	sich verhören	oír mal	høre feil	DE
 b2:1902	B2	Verleger	el editor	forlegger • utgiver	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	testamente • arv	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	formue	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	formue • evne	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	avhør	DE
 b2:1909	B2	Verrat	la traición	forræderi • svik	DE
 b2:1910	B2	Vers	el verso	vers • strofe	DE
@@ -8421,7 +8421,7 @@ c1:165	C1	Heiratsurkunde	el certificado de matrimonio	vigselsattest	DE
 c1:166	C1	Urteil	la sentencia	dom	DE
 c1:168	C1	verantworten	asumir la responsabilidad de	stå til ansvar for • ta ansvar for	DE
 c1:171	C1	Vergangenheit	el pasado	fortid	DE
-c1:173	C1	Verlegenheit	el desconcierto • la turbación	forlegenhet	DE
+c1:173	C1	Verlegenheit	el desconcierto • la turbación	forvirring • forlegenhet	DE
 c1:178	C1	sich verständigen	entenderse	forstå hverandre • bli enige	DE
 c1:179	C1	verständlich	comprensible	forståelig	DE
 c1:180	C1	Vertrag	el contrato	kontrakt • avtale	DE

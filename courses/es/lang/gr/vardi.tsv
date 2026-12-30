@@ -1004,7 +1004,7 @@ a2:414	A2	entlang	a lo largo de	κατά μήκος	DE
 a2:365	A2	durch	a través de	μέσα από	DE
 a2:1418	A2	Tanne	el abeto	έλατο	DE
 a2:1419	A2	Tannenbaum	el abeto • el árbol de Navidad	έλατο • χριστουγεννιάτικο δέντρο	DE
-a2:116	A2	aufgehen	abrirse • salir	ανοίγω	DE
+a2:116	A2	aufgehen	abrirse • salir	ανοίγω • ανατέλλω	DE
 b2:624	B2	sich entfalten	desplegarse • desarrollarse	ανοίγομαι • αναπτύσσομαι • ξεδιπλώνομαι	DE
 a2:1399	A2	streicheln	acariciar	χαϊδεύω	DE
 b2:1246	B2	liebkosen	acariciar • mimar	χαϊδεύω • κανακεύω	DE
@@ -1704,7 +1704,7 @@ b1:373	B1	Berührung	el roce	άγγιγμα • επαφή	DE
 a2:433	A2	erzählen	contar	διηγούμαι • μετρώ	LAB
 a2:1062	A2	Passwort	la contraseña	κωδικός πρόσβασης	DE
 b2:1426	B2	Parole	la contraseña • la consigna	συνθηματικό • σύνθημα	DE
-a2:65	A2	anstellen	encender • contratar	ανάβω	DE
+a2:65	A2	anstellen	encender • contratar	ανάβω • προσλαμβάνω	DE
 b2:2342	B2	engagieren	contratar	προσλαμβάνω	DE
 a2:587	A2	Gespräch	la conversación	συζήτηση • κουβέντα	DE
 b1:3705	B1	Unterhaltung	la charla	κουβέντα • συζήτηση	LAB
@@ -1775,7 +1775,7 @@ a2:659	A2	herunterladen	descargar	κατεβάζω (αρχείο) • ξεφορ
 a2:145	A2	auftauen	descongelar	ξεπαγώνω	DE
 a2:235	A2	beschreiben	describir	περιγράφω	DE
 b1:2432	B1	schildern	relatar	αφηγούμαι • περιγράφω	LAB
-b2:1796	B2	umschreiben	parafrasear • reescribir	περιγράφω	DE
+b2:1796	B2	umschreiben	parafrasear • reescribir	παραφράζω • ξαναγράφω	DE
 a2:1664	A2	Ermäßigung	el descuento	έκπτωση	DE
 b1:3608	B1	Rabatt	la rebaja	έκπτωση	DE
 a2:1181	A2	rutschen	resbalar	γλιστρώ	DE
@@ -1809,7 +1809,7 @@ b1:2792	B1	streiten	reñir	μαλώνω • καβγαδίζω	DE
 b1:352	B1	bereden	hablar de	συζητώ	DE
 b2:696	B2	erörtern	debatir	συζητώ • αναλύω	DE
 a2:1219	A2	schießen	disparar	πυροβολώ	DE
-b1:894	B1	feuern	disparar • despedir	πυροβολώ	DE
+b1:894	B1	feuern	disparar • despedir	πυροβολώ • απολύω	DE
 a2:14	A2	Abstand	la distancia	απόσταση	DE
 b1:886	B1	Ferne	la lejanía	απόσταση	DE
 a2:457	A2	falten	plegar	διπλώνω	DE
@@ -1921,7 +1921,7 @@ a2:596	A2	Glückwunsch	la felicitación	συγχαρητήρια • ευχή	DE
 b1:1139	B1	Gratulation	la enhorabuena	συγχαρητήρια	DE
 a2:602	A2	gratulieren	felicitar	συγχαίρω	DE
 c1:213	C1	beglückwünschen	dar la enhorabuena	δίνω συγχαρητήρια • συγχαίρω	LAB
-a2:187	A2	Bahn	el ferrocarril • la pista	σιδηρόδρομος	DE
+a2:187	A2	Bahn	el ferrocarril • la pista	σιδηρόδρομος • πίστα	DE
 a2:400	A2	Eisenbahn	el ferrocarril	σιδηρόδρομος	DE
 a2:1668	A2	Festival	el festival	φεστιβάλ	DE
 a2:1058	A2	Party	la fiesta	πάρτι	DE
@@ -2647,7 +2647,7 @@ a2:551	A2	Gang	el pasillo • el plato	διάδρομος • πιάτο (φαγ
 a2:836	A2	Korridor	el pasillo	διάδρομος	DE
 b1:1213	B1	Hausflur	el portal • el pasillo	είσοδος • διάδρομος	DE
 a2:1251	A2	Schritt	el paso	βήμα • διάβαση • πέρασμα	LAB
-b1:2918	B1	Tritt	el paso • la patada	βήμα	DE
+b1:2918	B1	Tritt	el paso • la patada	βήμα • κλοτσιά	DE
 a2:1024	A2	Nudeln	los fideos	φιδές • ζυμαρικά	LAB
 b1:2067	B1	Paste	la pasta	πάστα • ζυμαρικά	LAB
 a2:525	A2	Frieden	la paz	ειρήνη	DE
@@ -2894,7 +2894,7 @@ b1:208	B1	äußerst	extremadamente	εξαιρετικά • άκρως	DE
 b1:209	B1	Aussicht	la vista • la perspectiva	θέα • προοπτική • πιθανότητες	LAB
 b1:210	B1	Aussichtsturm	la torre de observación	πύργος παρατήρησης	DE
 b1:211	B1	Aussprache	la pronunciación	προφορά	DE
-b1:213	B1	ausstellen	expedir • exponer	εκδίδω	DE
+b1:213	B1	ausstellen	expedir • exponer	εκδίδω • εκθέτω	DE
 b1:215	B1	sich ausstrecken	estirarse	τεντώνομαι • ξαπλώνω	DE
 b1:217	B1	austrocknen	secarse	ξεραίνομαι • στεγνώνω	DE
 b1:218	B1	ausüben	ejercer	ασκώ	DE
@@ -3316,7 +3316,7 @@ b1:3340	B1	sich ereignen	acontecer	συμβαίνει	DE
 b2:2857	B2	widerfahren	sucederle	συμβαίνει	DE
 a2:1240	A2	Schmutz	la suciedad	βρομιά	DE
 b2:435	B2	Dreck	la mugre • el barro	βρομιά • λάσπη	LAB
-a2:272	A2	Boden	el suelo • la tierra	πάτωμα • δάπεδο	DE
+a2:272	A2	Boden	el suelo • la tierra	πάτωμα • γη • έδαφος	DE
 a2:546	A2	Fußboden	el suelo	πάτωμα	DE
 a2:1224	A2	Schlaf	el sueño	ύπνος • όνειρο	LAB
 a2:875	A2	Leid	el sufrimiento • la pena	πόνος • λύπη	DE
@@ -3343,7 +3343,7 @@ a2:332	A2	Deckel	la tapa	καπάκι	DE
 b2:1178	B2	Klappe	la válvula	βαλβίδα	DE
 a2:1102	A2	Postkarte	la tarjeta postal	καρτ ποστάλ • ταχυδρομική κάρτα	DE
 a2:1437	A2	Theater	el teatro	θέατρο	DE
-a2:793	A2	Keyboard	el sintetizador • el teclado	πληκτρολόγιο	DE
+a2:793	A2	Keyboard	el sintetizador • el teclado	συνθεσάιζερ • πληκτρολόγιο	DE
 b1:3671	B1	Tastatur	el teclado	πληκτρολόγιο	DE
 a2:1186	A2	Saison	la temporada	σεζόν • εποχή	DE
 a2:39	A2	angespannt	tenso	τεταμένος • αγχωμένος	DE
@@ -3501,7 +3501,7 @@ b1:2156	B1	Preiselbeere	el arándano rojo europeo	κόκκινο βακκίνι�
 b1:193	B1	Aufzug	el ascensor	ανελκυστήρας • ασανσέρ	DE
 b1:2611	B1	sichern	asegurar	εξασφαλίζω	DE
 b1:3102	B1	versichern	contratar un seguro	κάνω ασφάλεια • ασφαλίζομαι	LAB
-b1:3103	B1	sich versichern	cerciorarse • asegurarse	ασφαλίζομαι	DE
+b1:3103	B1	sich versichern	cerciorarse • asegurarse	βεβαιώνομαι • ασφαλίζομαι	DE
 b2:2450	B2	sichergehen	asegurarse	βεβαιώνομαι	DE
 b1:147	B1	Ansiedlung	el asentamiento	οικισμός	DE
 b1:2616	B1	Siedlung	el poblado	οικισμός	DE
@@ -4316,7 +4316,7 @@ b1:3647	B1	speziell	especial	ειδικός	DE
 b1:850	B1	extra	aparte • adicionalmente	χωριστά • επιπλέον	LAB
 b1:2682	B1	Spezialist	el/la especialista	ειδικός	DE
 b1:1138	B1	Gräte	la espina	ψαροκόκαλο	DE
-b2:418	B2	Dorn	la espina • el aguijón	αγκάθι	DE
+b2:418	B2	Dorn	la espina • el aguijón	αγκάθι • κεντρί	DE
 b1:2150	B1	prächtig	espléndido	μεγαλοπρεπής • λαμπρός	DE
 b1:2151	B1	prachtvoll	suntuoso	λαμπρός • πολυτελής	DE
 b1:214	B1	ausstrecken	estirar	τεντώνω	DE
@@ -4702,7 +4702,7 @@ b1:2085	B1	Pfand	la prenda	ενέχυρο • εγγύηση	DE
 b1:2086	B1	Pfarrer	el párroco	ιερέας • εφημέριος	DE
 b1:2087	B1	Pfau	el pavo real	παγόνι	DE
 b1:2088	B1	Pfefferminze	la menta piperita	μέντα	DE
-b1:2089	B1	Pfeife	el silbato • la pipa	σφυρίχτρα	DE
+b1:2089	B1	Pfeife	el silbato • la pipa	σφυρίχτρα • πίπα	DE
 b1:2090	B1	pfeifen	silbar	σφυρίζω	DE
 b1:2091	B1	Pfeiler	el pilar	πυλώνας • κίονας	DE
 b1:2092	B1	Pfiff	el silbido	σφύριγμα	DE
@@ -5489,7 +5489,7 @@ b1:2708	B1	Spule	el carrete	πηνίο • καρούλι • μασούρι	DE
 b1:2711	B1	stabil	estable	σταθερός	DE
 b1:2712	B1	Stachel	el aguijón	κεντρί • αγκάθι	DE
 b1:2713	B1	Stachelbeere	la grosella espinosa	αγκαθωτό φραγκοστάφυλο	LAB
-b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	αστικός σιδηρόδρομος	DE
+b1:2714	B1	Stadtbahn	el tren urbano • el metro ligero	αστικός σιδηρόδρομος • ελαφρύ μετρό	DE
 b1:2715	B1	Städter	el/la urbanita	κάτοικος πόλης	DE
 b1:2716	B1	Stahl	el acero	χάλυβας • ατσάλι	DE
 b1:2717	B1	Stall	el establo	στάβλος	DE
@@ -5670,7 +5670,7 @@ b1:3031	B1	unwohl	indispuesto	αδιάθετος	DE
 b1:3032	B1	uralt	antiquísimo	πανάρχαιος	DE
 b1:3033	B1	Ursache	la causa	αιτία	DE
 b1:3041	B1	verärgern	enfadar	θυμώνω • εκνευρίζω	DE
-b1:3042	B1	Verband	el vendaje • la asociación	επίδεσμος	DE
+b1:3042	B1	Verband	el vendaje • la asociación	επίδεσμος • σύλλογος	DE
 b1:3046	B1	Verbot	la prohibición	απαγόρευση	DE
 b1:3049	B1	Verbrechen	el delito	έγκλημα	DE
 b1:3050	B1	verbreiten	difundir	διαδίδω • εξαπλώνω	DE
@@ -5720,7 +5720,7 @@ b1:3140	B1	Volkslied	la canción popular	δημοτικό τραγούδι	DE
 b1:3143	B1	Vollmond	la luna llena	πανσέληνος	DE
 b1:3145	B1	voraus	de antemano	εκ των προτέρων • προκαταβολικά	DE
 b1:3146	B1	Vorbereitung	la preparación	προετοιμασία	DE
-b1:3150	B1	vorhanden	existente • disponible	διαθέσιμος	DE
+b1:3150	B1	vorhanden	existente • disponible	υπάρχων • διαθέσιμος	DE
 b1:3151	B1	vorig	anterior	προηγούμενος	DE
 b1:3155	B1	vorletzt	penúltimo	προτελευταίος	DE
 b1:3163	B1	Vorspeise	el entrante	ορεκτικό	DE
@@ -5955,7 +5955,7 @@ b1:602	B1	Dotter	la yema	κρόκος	DE
 b2:520	B2	Eidotter	la yema de huevo	κρόκος αβγού	DE
 b2:919	B2	Gemüt	el temperamento	ταμπεραμέντο • ιδιοσυγκρασία	LAB
 b1:404	B1	Betonung	el énfasis	έμφαση • τονισμός	DE
-b2:1348	B2	Nachdruck	el énfasis • la reimpresión	έμφαση	DE
+b2:1348	B2	Nachdruck	el énfasis • la reimpresión	έμφαση • ανατύπωση	DE
 b1:1373	B1	innig	entrañable	αγαπητός • εγκάρδιος	LAB
 b1:1389	B1	intim	íntimo	οικείος • στενός • προσωπικός	DE
 b1:2037	B1	Organ	el órgano	όργανο	DE
@@ -6570,7 +6570,7 @@ b2:175	B2	belagern	asediar	πολιορκώ • περικυκλώνω	DE
 b2:176	B2	belanglos	insignificante	ασήμαντος • επουσιώδης	DE
 b2:179	B2	beleben	revitalizar	αναζωογονώ • ζωντανεύω	DE
 b2:181	B2	beleibt	corpulento	παχύς • εύσωμος	DE
-b2:183	B2	Belieben	el gusto • la voluntad	επιθυμία	DE
+b2:183	B2	Belieben	el gusto • la voluntad	ευχαρίστηση • επιθυμία	DE
 b2:185	B2	sich bemächtigen	apoderarse de	κυριεύω • αρπάζω	DE
 b2:186	B2	Benennung	la designación	ονομασία • διορισμός	LAB
 b2:187	B2	Steuerberater	el asesor fiscal	φοροτεχνικός • φορολογικός σύμβουλος	DE
@@ -6610,7 +6610,7 @@ b2:251	B2	Binnenhandel	el comercio interior	εσωτερικό εμπόριο	DE
 b2:252	B2	Bienenwachs	la cera de abeja	κερί μέλισσας	DE
 b2:253	B2	Bienenstock	la colmena	κυψέλη	DE
 b2:254	B2	Bienenzucht	la apicultura	μελισσοκομία	DE
-b2:255	B2	Prüfer	el examinador • el auditor	ελεγκτής	DE
+b2:255	B2	Prüfer	el examinador • el auditor	εξεταστής • ελεγκτής	DE
 b2:256	B2	Bildbericht	el reportaje fotográfico	φωτορεπορτάζ	DE
 b2:257	B2	bildend	educativo	εκπαιδευτικός • μορφωτικός	LAB
 b2:258	B2	blähen	hinchar	φουσκώνω	DE
@@ -6977,7 +6977,7 @@ b2:740	B2	Export	la exportación	εξαγωγή	DE
 b2:741	B2	exportieren	exportar	εξάγω	DE
 b2:742	B2	exquisit	exquisito	εκλεκτός • εκλεπτυσμένος	DE
 b2:743	B2	Extremismus	el extremismo	εξτρεμισμός	DE
-b2:744	B2	Fabel	la fábula • la leyenda	μύθος	DE
+b2:744	B2	Fabel	la fábula • la leyenda	μύθος • θρύλος	DE
 b2:745	B2	Fabrikat	el producto manufacturado	προϊόν • βιομηχανικό προϊόν	DE
 b2:748	B2	Fackel	la antorcha	πυρσός • δάδα	DE
 b2:749	B2	fahl	pálido • apagado	θαμπός • χλωμός	DE
@@ -7314,7 +7314,7 @@ b2:1224	B2	Lawinenopfer	la víctima de un alud	θύμα χιονοστιβάδα
 b2:1226	B2	legalisieren	legalizar	νομιμοποιώ	DE
 b2:1227	B2	Lehrstuhl	la cátedra	έδρα (πανεπιστημίου)	DE
 b2:1229	B2	Leibwächter	el/la guardaespaldas	σωματοφύλακας	DE
-b2:1230	B2	Leichenhalle	el depósito de cadáveres • el tanatorio	νεκροθάλαμος	DE
+b2:1230	B2	Leichenhalle	el depósito de cadáveres • el tanatorio	νεκροθάλαμος • γραφείο τελετών	DE
 b2:1231	B2	Leichtgewicht	el peso ligero	(αθλ.) ελαφρά κατηγορία	DE
 b2:1232	B2	leichtgläubig	crédulo	ευκολόπιστος	DE
 b2:1233	B2	leichtsinnig	temerario	επιπόλαιος • απερίσκεπτος	DE
@@ -7782,7 +7782,7 @@ b2:1897	B2	Verhör	el interrogatorio	ανάκριση	DE
 b2:1899	B2	sich verhören	oír mal	παρακούω	DE
 b2:1902	B2	Verleger	el editor	εκδότης	DE
 b2:1904	B2	Vermächtnis	el legado • el testamento	διαθήκη • κληροδότημα	DE
-b2:1906	B2	Vermögen	el patrimonio • la capacidad	περιουσία	DE
+b2:1906	B2	Vermögen	el patrimonio • la capacidad	περιουσία • ικανότητα	DE
 b2:1908	B2	Vernehmung	el interrogatorio policial	ανάκριση	DE
 b2:1909	B2	Verrat	la traición	προδοσία	DE
 b2:1910	B2	Vers	el verso	στίχος	DE
@@ -8571,7 +8571,7 @@ c1:374	C1	Grundgesetz	la ley fundamental	θεμελιώδης νόμος • σ�
 c1:375	C1	Gütertransport	el transporte de mercancías	εμπορευματικές μεταφορές	DE
 c1:376	C1	Haft	la detención	κράτηση • σύλληψη	DE
 c1:377	C1	Haftbefehl	la orden de detención	ένταλμα σύλληψης	DE
-c1:378	C1	haften	responder de • avalar	ευθύνομαι	LAB
+c1:378	C1	haften	responder de • avalar	ευθύνομαι • εγγυώμαι	LAB
 c1:380	C1	Haltbarkeitsdauer	el plazo de conservación	διάρκεια συντήρησης	DE
 c1:382	C1	Handelsvertretung	la representación comercial	εμπορική αντιπροσωπεία	DE
 c1:383	C1	Hauptversammlung	la junta general	γενική συνέλευση	DE
