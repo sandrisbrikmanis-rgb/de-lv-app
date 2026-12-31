@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Por favor, tire o casaco."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ela pousa a mala na cadeira."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "a três • os três",
       "explanation": [
         "Ideia principal: zu dritt significa a três, os três juntos – três pessoas no total. Da mesma forma diz-se zu zweit (a dois), zu viert (a quatro), zu fünft (a cinco).",
-        "A forma dritt sem terminação só aparece nas expressões zu dritt (a três) e zum Dritten (em terceiro lugar). O numeral ordinal “terceiro” é dritte, com terminação: der dritte Tag, am dritten Mai."
+        "A forma dritt sem terminação só aparece na expressão zu dritt (a três). O numeral ordinal “terceiro” é dritte, com terminação: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt escreve-se em duas palavras e com minúscula."
       ],
       "important": [
-        "Dritt sem terminação usa-se apenas nas expressões zu dritt e zum Dritten; o numeral ordinal é dritte, dritten, etc.",
+        "Dritt sem terminação usa-se apenas na expressão zu dritt; o numeral ordinal é dritte, dritten, etc.",
         "Não confundas zu dritt (a três) com drei (três) e der dritte (terceiro)."
       ],
       "sectionAccents": {
@@ -36380,12 +36380,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "ano de publicação",
+    "lv": "ano de nascimento • colheita",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "ano de publicação",
+      "translation": "ano de nascimento • colheita",
       "explanation": [
         "Ideia principal: der Jahrgang é um substantivo masculino que designa um conjunto relativo a um ano: a coleção anual de uma revista ou de um jornal, o ano da colheita de um vinho ou as pessoas nascidas no mesmo ano. Plural: die Jahrgänge.",
         "A expressão Jahrgang 1990 significa os nascidos em 1990 (num vinho: a vindima de 1990). Na escola, também: todos os alunos do mesmo ano de escolaridade (Jahrgangsstufe)."

@@ -358,7 +358,7 @@ window.lesson6TrainingCardsDa = [
   },
   {
     "front": "Hvor mange nåle er der her?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Her er seks nåle.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsDa = [
   },
   {
     "front": "Hvor mange tallerkener?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Jeg tager tre nåle.",

@@ -17544,7 +17544,7 @@ const A1_WORDS = [
       ],
       "important": [
         "Der Mann un man neapmaini: man nozīmē “cilvēks, viens” (Man kann hier parken).",
-        "Der Mann bez lietvārda parasti nenozīmē “cilvēks” — tam ir der Mensch."
+        "Der Mann parasti nenozīmē “cilvēks” vispār — tam ir der Mensch."
       ],
       "sectionAccents": {
         "explanation": {
@@ -23651,7 +23651,7 @@ const A1_WORDS = [
     "study": {
       "id": "a1-sie-study",
       "layout": "standardStudy",
-      "translation": "viņi / viņas",
+      "translation": "viņa • viņi / viņas",
       "explanation": [
         "Galvenā doma: sie ir 3. personas vietniekvārds. Vienskaitlī tas nozīmē viņa (sie ist), daudzskaitlī — viņi vai viņas (sie sind). Darbības vārda galotne parāda, kurš no abiem domāts: sie kommt (viņa) un sie kommen (viņi).",
         "Locījumi: akuzatīvs sie (ich sehe sie), datīvs vienskaitlī ihr, daudzskaitlī ihnen. Ja runā par lietu ar sieviešu dzimtes artikulu, arī to var apzīmēt ar sie: die Tasche – sie.",

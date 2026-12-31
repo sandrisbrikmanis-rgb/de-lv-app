@@ -20212,7 +20212,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "No gegenüber kënnt den Dativ: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Verwiessel gegenüber (vis-à-vis, Dativ) net mat gegen (géint, Akkusativ): gegen die Wand."
@@ -32947,7 +32947,7 @@ const A2_WORDS = [
           "lv": "Wou ass däin Nummereschëld?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "D'Nummereschëld ass dreckeg."
         },
         {
@@ -37443,7 +37443,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Géigendeel: öffnen (opmaachen); zu — geschlossen, auf — offen."
+        "Géigendeel: öffnen (opmaachen); zu = geschlossen, auf = offen."
       ],
       "important": [
         "Wann d'Dier mam Schlëssel zougemaach gi soll, benotzt een abschließen, an net einfach schließen."

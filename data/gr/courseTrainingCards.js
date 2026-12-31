@@ -358,7 +358,7 @@ window.lesson6TrainingCardsGr = [
   },
   {
     "front": "Πόσες βελόνες είναι εδώ;",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Εδώ είναι έξι βελόνες.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsGr = [
   },
   {
     "front": "Πόσα πιάτα;",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Παίρνω τρεις βελόνες.",

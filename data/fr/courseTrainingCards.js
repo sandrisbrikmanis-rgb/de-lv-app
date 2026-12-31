@@ -358,7 +358,7 @@ window.lesson6TrainingCardsFr = [
   },
   {
     "front": "Combien d’aiguilles y a-t-il ici ?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Ici, il y a six aiguilles.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsFr = [
   },
   {
     "front": "Combien d’assiettes ?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Je prends trois aiguilles.",

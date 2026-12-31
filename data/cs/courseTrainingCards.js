@@ -358,7 +358,7 @@ window.lesson6TrainingCardsCs = [
   },
   {
     "front": "Kolik jehel je tady?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Tady je šest jehel.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsCs = [
   },
   {
     "front": "Kolik talířů?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Beru tři jehly.",

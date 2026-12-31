@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Efter gegenüber följer dativ: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Blanda inte ihop gegenüber (mittemot, dativ) med gegen (mot, ackusativ): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Var är din registreringsskylt?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Registreringsskylten är smutsig."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Motsats: öffnen (öppna), zu — geschlossen, auf — offen."
+        "Motsats: öffnen (öppna), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Om dörren ska låsas med nyckel använder man abschließen, inte bara schließen."

@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "După gegenüber urmează dativul: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Nu confunda gegenüber (vizavi, dativ) cu gegen (împotriva, acuzativ): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Unde e numărul tău de înmatriculare?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Numărul de înmatriculare este murdar."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Opusul: öffnen (a deschide), zu — geschlossen, auf — offen."
+        "Opusul: öffnen (a deschide), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Dacă ușa trebuie încuiată cu cheia, se folosește abschließen, nu doar schließen."

@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "После gegenüber следует дательный падеж: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Не путай gegenüber (напротив, дательный падеж) с gegen (против, винительный падеж): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Где твой номерной знак?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Номерной знак грязный."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Противоположное значение: öffnen (открывать), zu — geschlossen, auf — offen."
+        "Противоположное значение: öffnen (открывать), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Если дверь нужно запереть на ключ, используют abschließen, а не просто schließen."

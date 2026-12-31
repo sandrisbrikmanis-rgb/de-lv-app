@@ -20228,7 +20228,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Etter gegenüber følger dativ: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Ikke bland sammen gegenüber (overfor, dativ) og gegen (mot, akkusativ): gegen die Wand."
@@ -32963,7 +32963,7 @@ const A2_WORDS = [
           "lv": "Hvor er nummerskiltet ditt?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Bilskiltet er skittent."
         },
         {
@@ -37459,7 +37459,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Motsetninger: öffnen (åpne), zu – geschlossen, auf – offen."
+        "Motsetninger: öffnen (åpne), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Skal døren låses med nøkkel, bruker man abschließen, ikke bare schließen."

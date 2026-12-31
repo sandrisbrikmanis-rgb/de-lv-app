@@ -358,7 +358,7 @@ window.lesson6TrainingCardsSq = [
   },
   {
     "front": "Sa gjilpëra ka këtu?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Këtu ka gjashtë gjilpëra.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsSq = [
   },
   {
     "front": "Sa pjata?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Unë marr tri gjilpëra.",

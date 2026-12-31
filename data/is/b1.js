@@ -2001,7 +2001,7 @@ const B1_WORDS = [
           "lv": "Gjörið svo vel að fara úr kápunni."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Hún leggur töskuna á stólinn."
         },
         {
@@ -2072,7 +2072,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15814,7 +15814,7 @@ const B1_WORDS = [
       "translation": "þrjú saman • við þrjú",
       "explanation": [
         "Aðalatriðið: zu dritt þýðir þrjú saman, við þrjú – alls þrír saman. Á sama hátt segir maður zu zweit (tvö saman), zu viert (fjögur saman), zu fünft (fimm saman).",
-        "Formið dritt án endingar kemur aðeins fyrir í orðasamböndunum zu dritt (þrjú saman) og zum Dritten (í þriðja lagi). Raðtalan „þriðji“ er dritte með endingu: der dritte Tag, am dritten Mai."
+        "Formið dritt án endingar kemur aðeins fyrir í orðasambandinu zu dritt (þrjú saman). Raðtalan „þriðji“ er dritte með endingu: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15860,7 +15860,7 @@ const B1_WORDS = [
         "Zu dritt er skrifað í tveimur orðum og með litlum staf."
       ],
       "important": [
-        "Dritt án endingar er aðeins notað í orðasamböndunum zu dritt og zum Dritten; raðtalan er dritte, dritten o.s.frv.",
+        "Dritt án endingar er aðeins notað í orðasambandinu zu dritt; raðtalan er dritte, dritten o.s.frv.",
         "Ekki rugla saman zu dritt (þrjú saman) við drei (þrír) og der dritte (þriðji)."
       ],
       "sectionAccents": {

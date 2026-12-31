@@ -358,7 +358,7 @@ window.lesson6TrainingCardsFi = [
   },
   {
     "front": "Kuinka monta neulaa täällä on?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Täällä on kuusi neulaa.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsFi = [
   },
   {
     "front": "Kuinka monta lautasta?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Minä otan kolme neulaa.",

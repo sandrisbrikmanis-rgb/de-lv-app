@@ -358,7 +358,7 @@ window.lesson6TrainingCardsLt = [
   },
   {
     "front": "Kiek adatų yra čia?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Čia yra šešios adatos.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsLt = [
   },
   {
     "front": "Kiek lėkščių?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Aš imu tris adatas.",

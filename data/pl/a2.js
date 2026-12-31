@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Po gegenüber następuje celownik: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Nie myl gegenüber (naprzeciwko, celownik) z gegen (przeciw, biernik): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Gdzie jest twoja tablica rejestracyjna?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Tablica rejestracyjna jest brudna."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Przeciwieństwo: öffnen (otwierać), zu — geschlossen, auf — offen."
+        "Przeciwieństwo: öffnen (otwierać), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Jeśli drzwi trzeba zamknąć na klucz, używa się abschließen, a nie samego schließen."

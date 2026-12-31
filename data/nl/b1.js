@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Doet u alstublieft uw jas uit."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ze legt de tas op de stoel."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15817,7 +15817,7 @@ const B1_WORDS = [
       "translation": "met zijn drieën",
       "explanation": [
         "Kern: zu dritt betekent met zijn drieën – met drie mensen samen. Zo zeg je ook zu zweit (met zijn tweeën), zu viert (met zijn vieren), zu fünft (met zijn vijven).",
-        "De vorm dritt zonder uitgang komt alleen voor in de uitdrukkingen zu dritt (met zijn drieën) en zum Dritten (ten derde). Het rangtelwoord ‘derde’ is dritte met uitgang: der dritte Tag, am dritten Mai."
+        "De vorm dritt zonder uitgang komt alleen voor in de uitdrukking zu dritt (met zijn drieën). Het rangtelwoord ‘derde’ is dritte met uitgang: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15863,7 +15863,7 @@ const B1_WORDS = [
         "Zu dritt schrijf je als twee woorden en met een kleine letter."
       ],
       "important": [
-        "Dritt zonder uitgang gebruik je alleen in zu dritt en zum Dritten; het rangtelwoord is dritte, dritten enz.",
+        "Dritt zonder uitgang gebruik je alleen in zu dritt; het rangtelwoord is dritte, dritten enz.",
         "Niet verwarren: zu dritt (met zijn drieën), drei (drie) en der dritte (de derde)."
       ],
       "sectionAccents": {

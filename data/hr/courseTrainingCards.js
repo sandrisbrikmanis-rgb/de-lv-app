@@ -358,7 +358,7 @@ window.lesson6TrainingCardsHr = [
   },
   {
     "front": "Koliko je igala ovdje?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Ovdje je šest igala.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsHr = [
   },
   {
     "front": "Koliko tanjura?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Uzimam tri igle.",

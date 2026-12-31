@@ -358,7 +358,7 @@ window.lesson6TrainingCardsRo = [
   },
   {
     "front": "Câte ace sunt aici?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Aici sunt șase ace.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsRo = [
   },
   {
     "front": "Câte farfurii?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Eu iau trei ace.",

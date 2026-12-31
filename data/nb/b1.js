@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Vennligst ta av deg frakken."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Hun legger veska på stolen."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15817,7 +15817,7 @@ const B1_WORDS = [
       "translation": "tre sammen • tre og tre",
       "explanation": [
         "Hovedtanken: zu dritt betyr tre sammen, tre og tre – tre personer sammen. På samme måte sier man zu zweit (to sammen), zu viert (fire sammen), zu fünft (fem sammen).",
-        "Formen dritt uten endelse forekommer bare i uttrykkene zu dritt (tre sammen) og zum Dritten (for det tredje). Ordenstallet «tredje» er dritte med endelse: der dritte Tag, am dritten Mai."
+        "Formen dritt uten endelse forekommer bare i uttrykket zu dritt (tre sammen). Ordenstallet «tredje» er dritte med endelse: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15863,7 +15863,7 @@ const B1_WORDS = [
         "Zu dritt skrives i to ord og med liten forbokstav."
       ],
       "important": [
-        "Dritt uten endelse brukes bare i uttrykkene zu dritt og zum Dritten; ordenstallet er dritte, dritten osv.",
+        "Dritt uten endelse brukes bare i uttrykket zu dritt; ordenstallet er dritte, dritten osv.",
         "Ikke bland zu dritt (tre sammen) med drei (tre) og der dritte (tredje)."
       ],
       "sectionAccents": {
@@ -36379,12 +36379,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "årgang • utgivelsesår",
+    "lv": "årgang",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "årgang • utgivelsesår",
+      "translation": "årgang",
       "explanation": [
         "Hovedbetydning: der Jahrgang er et hankjønnssubstantiv som betegner det som hører til ett år: en årgang av et tidsskrift eller en avis, en vins årgang eller personer som er født samme år. Flertall: die Jahrgänge.",
         "Uttrykket Jahrgang 1990 betyr født i 1990 (om vin også: årgang 1990). På skolen også: alle elevene på samme trinn (Jahrgangsstufe)."

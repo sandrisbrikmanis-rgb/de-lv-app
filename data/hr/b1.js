@@ -2001,7 +2001,7 @@ const B1_WORDS = [
           "lv": "Molim Vas, skinite kaput."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ona odlaže torbu na stolac."
         },
         {
@@ -2072,7 +2072,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15813,7 +15813,7 @@ const B1_WORDS = [
       "translation": "utroje • po troje",
       "explanation": [
         "Glavna misao: zu dritt znači utroje, po troje – zajedno su tri osobe. Isto se kaže zu zweit (udvoje), zu viert (učetvero), zu fünft (upetero).",
-        "Oblik dritt bez nastavka pojavljuje se samo u izrazima zu dritt (utroje) i zum Dritten (treće, kao treće). Redni broj „treći” je dritte s nastavkom: der dritte Tag, am dritten Mai."
+        "Oblik dritt bez nastavka pojavljuje se samo u izrazu zu dritt (utroje). Redni broj „treći” je dritte s nastavkom: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15859,7 +15859,7 @@ const B1_WORDS = [
         "Zu dritt piše se kao dvije riječi i malim slovom."
       ],
       "important": [
-        "Dritt bez nastavka koristi se samo u izrazima zu dritt i zum Dritten; redni broj je dritte, dritten itd.",
+        "Dritt bez nastavka koristi se samo u izrazu zu dritt; redni broj je dritte, dritten itd.",
         "Ne miješaj zu dritt (utroje) s drei (tri) i der dritte (treći)."
       ],
       "sectionAccents": {

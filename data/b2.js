@@ -11650,7 +11650,7 @@ const B2_WORDS = [
     "study": {
       "id": "b2-sich-fassen",
       "layout": "standardStudy",
-      "translation": "sagrābt • saņemties • savaldīties",
+      "translation": "saņemties • savaldīties",
       "explanation": [
         "Galvenā doma: sich fassen nozīmē saņemties, atgūt mieru pēc šoka vai satraukuma — savaldīties. Formas: fasst sich, fasste sich, hat sich gefasst. Prievārda tam nav.",
         "Stabila frāze sich kurz fassen nozīmē izteikties īsi: Fassen Sie sich bitte kurz! Bez sich darbības vārds fassen nozīmē sagrābt, satvert (jemanden am Arm fassen) un arī pieņemt lēmumu (einen Entschluss fassen)."

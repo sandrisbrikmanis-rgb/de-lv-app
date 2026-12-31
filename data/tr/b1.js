@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Lütfen paltonuzu çıkarın."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Çantayı sandalyenin üstüne bırakıyor."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "üç kişi olarak • üçlü olarak",
       "explanation": [
         "Ana fikir: zu dritt, üç kişi olarak, üçlü olarak anlamına gelir — yani üç kişi bir arada. Aynı şekilde zu zweit (iki kişi olarak), zu viert (dört kişi olarak), zu fünft (beş kişi olarak) denir.",
-        "Eksiz dritt biçimi yalnızca zu dritt (üç kişi olarak) ve zum Dritten (üçüncü olarak) ifadelerinde görülür. “Üçüncü” sıra sayısı ek alan dritte biçimidir: der dritte Tag, am dritten Mai."
+        "Eksiz dritt biçimi yalnızca zu dritt (üç kişi olarak) ifadesinde görülür. “Üçüncü” sıra sayısı ek alan dritte biçimidir: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt iki kelime olarak ve küçük harfle yazılır."
       ],
       "important": [
-        "Eksiz dritt yalnızca zu dritt ve zum Dritten ifadelerinde kullanılır; sıra sayısı dritte, dritten vb. biçimindedir.",
+        "Eksiz dritt yalnızca zu dritt ifadesinde kullanılır; sıra sayısı dritte, dritten vb. biçimindedir.",
         "zu dritt (üç kişi olarak) ifadesini drei (üç) ve der dritte (üçüncü) ile karıştırma."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "yayın yılı • basım yılı",
+    "lv": "doğum yılı • rekolte",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "yayın yılı • basım yılı",
+      "translation": "doğum yılı • rekolte",
       "explanation": [
         "der Jahrgang, eril bir isimdir ve bir yılın bütününü anlatır: bir derginin ya da gazetenin bir yıllık sayılarını, şarabın hasat yılını ya da aynı yıl doğmuş insanları. Çoğulu: die Jahrgänge.",
         "Jahrgang 1990 ifadesi 1990 doğumlular demektir (şarap için de: 1990 hasadı). Okulda ayrıca aynı sınıf düzeyindeki bütün öğrencileri anlatır (Jahrgangsstufe)."

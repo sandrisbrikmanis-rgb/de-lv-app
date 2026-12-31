@@ -358,7 +358,7 @@ window.lesson6TrainingCardsIs = [
   },
   {
     "front": "Hve margar nálar eru hér?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Hér eru sex nálar.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsIs = [
   },
   {
     "front": "Hve margir diskar?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Ég tek þrjár nálar.",

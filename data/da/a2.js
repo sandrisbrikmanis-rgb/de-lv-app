@@ -20248,7 +20248,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Efter gegenüber følger dativ: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Forveksl ikke gegenüber (over for, dativ) med gegen (mod, akkusativ): gegen die Wand."
@@ -32968,7 +32968,7 @@ const A2_WORDS = [
           "lv": "Hvor er din nummerplade?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Nummerpladen er beskidt."
         },
         {
@@ -37461,7 +37461,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Modsætninger: öffnen (åbne), zu – geschlossen, auf – offen."
+        "Modsætninger: öffnen (åbne), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Hvis døren skal låses med en nøgle, bruger man abschließen, ikke bare schließen."

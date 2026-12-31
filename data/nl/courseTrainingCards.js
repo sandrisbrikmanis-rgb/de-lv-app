@@ -358,7 +358,7 @@ window.lesson6TrainingCardsNl = [
   },
   {
     "front": "Hoeveel naalden zijn er hier?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Hier zijn zes naalden.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsNl = [
   },
   {
     "front": "Hoeveel borden?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Ik neem drie naalden.",

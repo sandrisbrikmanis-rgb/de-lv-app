@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Vă rog să vă scoateți paltonul."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Își pune geanta pe scaun."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "în trei • câte trei",
       "explanation": [
         "Ideea principală: zu dritt înseamnă în trei, câte trei – împreună trei persoane. La fel se spune zu zweit (în doi), zu viert (în patru), zu fünft (în cinci).",
-        "Forma dritt fără terminație apare doar în expresiile zu dritt (în trei) și zum Dritten (în al treilea rând). Numeralul ordinal „al treilea” este dritte, cu terminație: der dritte Tag, am dritten Mai."
+        "Forma dritt fără terminație apare doar în expresia zu dritt (în trei). Numeralul ordinal „al treilea” este dritte, cu terminație: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt se scrie în două cuvinte și cu literă mică."
       ],
       "important": [
-        "Dritt fără terminație se folosește doar în expresiile zu dritt și zum Dritten; numeralul ordinal este dritte, dritten etc.",
+        "Dritt fără terminație se folosește doar în expresia zu dritt; numeralul ordinal este dritte, dritten etc.",
         "Nu confunda zu dritt (în trei) cu drei (trei) și der dritte (al treilea)."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "an de apariție",
+    "lv": "generație • recoltă",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "an de apariție",
+      "translation": "generație • recoltă",
       "explanation": [
         "Ideea principală: der Jahrgang este un substantiv masculin care desemnează ansamblul unui an: colecția anuală a unei reviste sau a unui ziar, anul de recoltă al unui vin sau persoanele născute în același an. Plural: die Jahrgänge.",
         "Expresia Jahrgang 1990 înseamnă cei născuți în 1990 (la vin: recolta din 1990). La școală înseamnă și toți elevii din același an de studiu (Jahrgangsstufe)."

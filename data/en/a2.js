@@ -20247,7 +20247,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Gegenüber is followed by the dative: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Do not confuse gegenüber (opposite, dative) with gegen (against, accusative): gegen die Wand."
@@ -32980,7 +32980,7 @@ const A2_WORDS = [
           "lv": "Where is your number plate?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "The number plate is dirty."
         },
         {
@@ -37479,7 +37479,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Opposites: öffnen (to open); zu — geschlossen, auf — offen."
+        "Opposites: öffnen (to open); zu = geschlossen, auf = offen."
       ],
       "important": [
         "If a door has to be locked with a key, use abschließen, not just schließen."
@@ -44095,7 +44095,7 @@ const A2_WORDS = [
         },
         {
           "word": "vor",
-          "meaning": "before",
+          "meaning": "in front of, before",
           "example": "Das Auto steht vor dem Haus. – The car is parked in front of the house."
         },
         {

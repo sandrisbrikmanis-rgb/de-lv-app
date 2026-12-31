@@ -358,7 +358,7 @@ window.lesson6TrainingCardsHu = [
   },
   {
     "front": "Hány tű van itt?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Itt hat tű van.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsHu = [
   },
   {
     "front": "Hány tányér?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Elveszek három tűt.",

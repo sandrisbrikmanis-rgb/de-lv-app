@@ -20234,7 +20234,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Μετά το gegenüber ακολουθεί δοτική: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Μην μπερδεύεις το gegenüber (απέναντι, δοτική) με το gegen (εναντίον, κατά, αιτιατική): gegen die Wand."
@@ -32967,7 +32967,7 @@ const A2_WORDS = [
           "lv": "Πού είναι η πινακίδα σου;"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Η πινακίδα είναι βρόμικη."
         },
         {
@@ -37464,7 +37464,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Αντίθετο: öffnen (ανοίγω), zu — geschlossen, auf — offen."
+        "Αντίθετο: öffnen (ανοίγω), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Αν η πόρτα πρέπει να κλειδωθεί με κλειδί, χρησιμοποιείται το abschließen, όχι σκέτο το schließen."

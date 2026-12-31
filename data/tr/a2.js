@@ -20238,7 +20238,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "gegenüber edatından sonra Dativ gelir: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "gegenüber (karşısında, Dativ) ile gegen (karşı, Akkusativ) edatlarını karıştırma: gegen die Wand."
@@ -32977,7 +32977,7 @@ const A2_WORDS = [
           "lv": "Plakan nerede?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Plaka kirli."
         },
         {
@@ -37474,7 +37474,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Zıt anlamlıları: öffnen (açmak), zu — geschlossen, auf — offen."
+        "Zıt anlamlıları: öffnen (açmak), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Kapı anahtarla kilitlenecekse yalnızca schließen değil, abschließen kullanılır."

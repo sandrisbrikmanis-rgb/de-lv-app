@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Будь ласка, зніміть пальто."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Вона кладе сумку на стілець."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "утрьох • по троє",
       "explanation": [
         "Головна думка: zu dritt означає утрьох, по троє — разом троє людей. Так само кажуть zu zweit (удвох), zu viert (учотирьох), zu fünft (уп’ятьох).",
-        "Форма dritt без закінчення трапляється лише у виразах zu dritt (утрьох) і zum Dritten (по-третє). Порядковий числівник «третій» — це dritte із закінченням: der dritte Tag, am dritten Mai."
+        "Форма dritt без закінчення трапляється лише у виразі zu dritt (утрьох). Порядковий числівник «третій» — це dritte із закінченням: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt пишуть двома словами й з малої літери."
       ],
       "important": [
-        "Dritt без закінчення вживають лише у виразах zu dritt і zum Dritten; порядковий числівник — dritte, dritten тощо.",
+        "Dritt без закінчення вживають лише у виразі zu dritt; порядковий числівник — dritte, dritten тощо.",
         "Не плутай zu dritt (утрьох) з drei (три) і der dritte (третій)."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "рік видання",
+    "lv": "рік народження • урожай",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "рік видання",
+      "translation": "рік народження • урожай",
       "explanation": [
         "Головна думка: der Jahrgang — іменник чоловічого роду, що позначає сукупність одного року: річний комплект журналу чи газети, рік урожаю вина або людей, народжених в одному році. Множина: die Jahrgänge.",
         "Вислів Jahrgang 1990 означає «народжені 1990 року» (також про вино: урожай 1990 року). У школі також: усі учні одного навчального року (Jahrgangsstufe)."

@@ -20234,7 +20234,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Pēc gegenüber seko datīvs: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Nejauc gegenüber (pretī, datīvs) ar gegen (pret, akuzatīvs): gegen die Wand."
@@ -25576,7 +25576,7 @@ const A2_WORDS = [
     "study": {
       "id": "a2-keyboard",
       "layout": "standardStudy",
-      "translation": "tastatūra",
+      "translation": "sintezators • tastatūra",
       "explanation": [
         "Galvenā doma: das Keyboard ir aizgūts vārds. Vācu valodā tas visbiežāk nozīmē taustiņinstrumentu, elektronisko klavieru tipa mūzikas instrumentu, bet dažkārt arī datora tastatūru (angļu ietekmē).",
         "Daudzskaitlis ir die Keyboards. Vārds ir vidējās dzimtes. Mūziķis spēlē Keyboard: Er spielt Keyboard.",
@@ -32970,7 +32970,7 @@ const A2_WORDS = [
           "lv": "Kur ir tava numura zīme?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Numura zīme ir netīra."
         },
         {
@@ -37467,7 +37467,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Pretstats: öffnen (atvērt), zu — geschlossen, auf — offen."
+        "Pretstats: öffnen (atvērt), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Ja durvis jāaizslēdz ar atslēgu, lieto abschließen, nevis tikai schließen."
@@ -44083,7 +44083,7 @@ const A2_WORDS = [
         },
         {
           "word": "vor",
-          "meaning": "pirms",
+          "meaning": "priekšā, pirms",
           "example": "Das Auto steht vor dem Haus. – Automašīna stāv mājas priekšā."
         },
         {

@@ -2001,7 +2001,7 @@ const B1_WORDS = [
           "lv": "Veuillez retirer votre manteau."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Elle pose son sac sur la chaise."
         },
         {
@@ -2072,7 +2072,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15813,7 +15813,7 @@ const B1_WORDS = [
       "translation": "à trois • par trois",
       "explanation": [
         "Idée principale : zu dritt signifie « à trois », « par trois » – trois personnes ensemble. On dit de même zu zweit (à deux), zu viert (à quatre), zu fünft (à cinq).",
-        "La forme dritt sans terminaison n'apparaît que dans les expressions zu dritt (à trois) et zum Dritten (troisièmement). Le nombre ordinal « troisième » est dritte, avec une terminaison : der dritte Tag, am dritten Mai."
+        "La forme dritt sans terminaison n'apparaît que dans l'expression zu dritt (à trois). Le nombre ordinal « troisième » est dritte, avec une terminaison : der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15859,7 +15859,7 @@ const B1_WORDS = [
         "Zu dritt s'écrit en deux mots et avec une minuscule."
       ],
       "important": [
-        "Dritt sans terminaison ne s'emploie que dans les expressions zu dritt et zum Dritten ; le nombre ordinal est dritte, dritten, etc.",
+        "Dritt sans terminaison ne s'emploie que dans l'expression zu dritt ; le nombre ordinal est dritte, dritten, etc.",
         "Ne pas confondre zu dritt (à trois) avec drei (trois) et der dritte (troisième)."
       ],
       "sectionAccents": {

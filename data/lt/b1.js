@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Prašom nusivilkti paltą."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ji pasideda rankinę ant kėdės."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "trise • po tris",
       "explanation": [
         "Pagrindinė mintis: zu dritt reiškia trise, po tris – kartu trys žmonės. Taip pat sakoma zu zweit (dviese), zu viert (keturiese), zu fünft (penkiese).",
-        "Forma dritt be galūnės pasitaiko tik junginiuose zu dritt (trise) ir zum Dritten (trečia). Kelintinis skaitvardis „trečias“ yra dritte su galūne: der dritte Tag, am dritten Mai."
+        "Forma dritt be galūnės pasitaiko tik junginyje zu dritt (trise). Kelintinis skaitvardis „trečias“ yra dritte su galūne: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt rašoma dviem žodžiais ir mažąja raide."
       ],
       "important": [
-        "Dritt be galūnės vartojamas tik junginiuose zu dritt ir zum Dritten; kelintinis skaitvardis yra dritte, dritten ir t. t.",
+        "Dritt be galūnės vartojamas tik junginyje zu dritt; kelintinis skaitvardis yra dritte, dritten ir t. t.",
         "Nepainiok zu dritt (trise) su drei (trys) ir der dritte (trečias)."
       ],
       "sectionAccents": {
@@ -36377,12 +36377,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "išleidimo metai",
+    "lv": "gimimo metai • derliaus metai",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "išleidimo metai",
+      "translation": "gimimo metai • derliaus metai",
       "explanation": [
         "Pagrindinė mintis: der Jahrgang yra vyriškosios giminės daiktavardis, žymintis vienų metų visumą: žurnalo ar laikraščio metų komplektą, vyno derliaus metus arba tais pačiais metais gimusius žmones. Daugiskaita: die Jahrgänge.",
         "Posakis Jahrgang 1990 reiškia 1990 metais gimusius (apie vyną — 1990 metų derlių). Mokykloje taip pat: visi tų pačių mokslo metų mokiniai (Jahrgangsstufe)."

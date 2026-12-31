@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Пожалуйста, снимите пальто."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Она кладёт сумку на стул."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "втроём • по трое",
       "explanation": [
         "Главное: zu dritt означает втроём, по трое — вместе три человека. Так же говорят zu zweit (вдвоём), zu viert (вчетвером), zu fünft (впятером).",
-        "Форма dritt без окончания встречается только в выражениях zu dritt (втроём) и zum Dritten (в-третьих). Порядковое числительное «третий» — это dritte с окончанием: der dritte Tag, am dritten Mai."
+        "Форма dritt без окончания встречается только в выражении zu dritt (втроём). Порядковое числительное «третий» — это dritte с окончанием: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt пишется в два слова и с маленькой буквы."
       ],
       "important": [
-        "Dritt без окончания используется только в выражениях zu dritt и zum Dritten; порядковое числительное — dritte, dritten и др.",
+        "Dritt без окончания используется только в выражении zu dritt; порядковое числительное — dritte, dritten и др.",
         "Не путай zu dritt (втроём) с drei (три) и der dritte (третий)."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "год издания",
+    "lv": "год рождения • урожай",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "год издания",
+      "translation": "год рождения • урожай",
       "explanation": [
         "Главное: der Jahrgang — существительное мужского рода, которое обозначает совокупность, относящуюся к одному году: годовой комплект журнала или газеты, год урожая вина или людей, которые родились в одном году. Множественное число: die Jahrgänge.",
         "Выражение Jahrgang 1990 значит родившиеся в 1990 году (также о вине: урожай 1990 года). В школе также: все ученики одного года обучения (Jahrgangsstufe)."

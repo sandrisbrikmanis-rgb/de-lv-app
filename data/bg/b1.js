@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Моля, свалете палтото си."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Тя оставя чантата на стола."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "трима заедно • по трима",
       "explanation": [
         "Накратко: zu dritt означава „трима заедно“, „по трима“ – общо трима души. По същия начин се казва zu zweit (двама заедно), zu viert (четирима заедно), zu fünft (петима заедно).",
-        "Формата dritt без окончание се среща само в изразите zu dritt (трима заедно) и zum Dritten (трето). Редното числително „трети“ е dritte с окончание: der dritte Tag, am dritten Mai."
+        "Формата dritt без окончание се среща само в израза zu dritt (трима заедно). Редното числително „трети“ е dritte с окончание: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt се пише с две думи и с малка буква."
       ],
       "important": [
-        "Dritt без окончание се използва само в изразите zu dritt и zum Dritten; редното числително е dritte, dritten и др.",
+        "Dritt без окончание се използва само в израза zu dritt; редното числително е dritte, dritten и др.",
         "Не бъркай zu dritt (трима заедно) с drei (три) и der dritte (трети)."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "година на издаване",
+    "lv": "набор • реколта",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "година на издаване",
+      "translation": "набор • реколта",
       "explanation": [
         "Накратко: der Jahrgang е съществително от мъжки род, което обозначава годишна съвкупност: годишното течение на списание или вестник, годината на реколтата при виното или хората, родени в една и съща година. Множествено число: die Jahrgänge.",
         "Изразът Jahrgang 1990 означава родените през 1990 г. (при виното: реколта 1990). В училище също: всички ученици от една и съща година на обучение (Jahrgangsstufe)."

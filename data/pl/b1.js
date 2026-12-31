@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Proszę zdjąć płaszcz."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ona kładzie torbę na krześle."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "we trójkę • we trzech",
       "explanation": [
         "Najważniejsze: zu dritt znaczy we trójkę, we trzech – razem trzy osoby. Tak samo mówi się zu zweit (we dwójkę), zu viert (we czwórkę), zu fünft (w piątkę).",
-        "Forma dritt bez końcówki występuje tylko w zwrotach zu dritt (we trójkę) i zum Dritten (po trzecie). Liczebnik porządkowy „trzeci” to dritte z końcówką: der dritte Tag, am dritten Mai."
+        "Forma dritt bez końcówki występuje tylko w zwrocie zu dritt (we trójkę). Liczebnik porządkowy „trzeci” to dritte z końcówką: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt pisze się w dwóch słowach i małą literą."
       ],
       "important": [
-        "Dritt bez końcówki używa się tylko w zwrotach zu dritt i zum Dritten; liczebnik porządkowy to dritte, dritten itd.",
+        "Dritt bez końcówki używa się tylko w zwrocie zu dritt; liczebnik porządkowy to dritte, dritten itd.",
         "Nie myl zu dritt (we trójkę) z drei (trzy) i der dritte (trzeci)."
       ],
       "sectionAccents": {

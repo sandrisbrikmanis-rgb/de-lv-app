@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Lūdzu, novelciet mēteli."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Viņa noliek somu uz krēsla."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "trijatā • pa trim",
       "explanation": [
         "Galvenā doma: zu dritt nozīmē trijatā, pa trim — kopā trīs cilvēki. Tāpat saka zu zweit (divatā), zu viert (četratā), zu fünft (piecatā).",
-        "Forma dritt bez galotnes sastopama tikai izteicienos zu dritt (trijatā) un zum Dritten (treškārt). Kārtas skaitlis “trešais” ir dritte ar galotni: der dritte Tag, am dritten Mai."
+        "Forma dritt bez galotnes sastopama tikai izteicienā zu dritt (trijatā). Kārtas skaitlis “trešais” ir dritte ar galotni: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt raksta divos vārdos un ar mazo burtu."
       ],
       "important": [
-        "Dritt bez galotnes lieto tikai izteicienos zu dritt un zum Dritten; kārtas skaitlis ir dritte, dritten u. c.",
+        "Dritt bez galotnes lieto tikai izteicienā zu dritt; kārtas skaitlis ir dritte, dritten u. c.",
         "Nejauc zu dritt (trijatā) ar drei (trīs) un der dritte (trešais)."
       ],
       "sectionAccents": {
@@ -36377,12 +36377,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "izdošanas gads",
+    "lv": "gadagājums",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "izdošanas gads",
+      "translation": "gadagājums",
       "explanation": [
         "Galvenā doma: der Jahrgang ir vīriešu dzimtes lietvārds, kas apzīmē gada kopumu: žurnāla vai laikraksta gada komplektu, vīna ražas gadu vai cilvēkus, kas dzimuši vienā gadā. Daudzskaitlis: die Jahrgänge.",
         "Izteiciens Jahrgang 1990 nozīmē 1990. gadā dzimušie (arī vīnam: 1990. gada raža). Skolā arī: visi skolēni vienā mācību gadā (Jahrgangsstufe)."

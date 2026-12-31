@@ -20231,7 +20231,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Na gegenüber volgt de datief: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Verwar gegenüber (tegenover, datief) niet met gegen (tegen, accusatief): gegen die Wand."
@@ -32965,7 +32965,7 @@ const A2_WORDS = [
           "lv": "Waar is je kentekenplaat?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Het kenteken is vies."
         },
         {
@@ -37462,7 +37462,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Tegenovergestelde: öffnen (openen); zu — geschlossen, auf — offen."
+        "Tegenovergestelde: öffnen (openen); zu = geschlossen, auf = offen."
       ],
       "important": [
         "Als een deur met een sleutel op slot moet, gebruik je abschließen, niet alleen schließen."

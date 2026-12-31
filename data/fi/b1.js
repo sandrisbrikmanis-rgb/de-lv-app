@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Riisukaa takkinne, olkaa hyvä."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Hän laskee laukun tuolille."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "kolmestaan • kolmisin",
       "explanation": [
         "Perusajatus: zu dritt tarkoittaa kolmestaan, kolmisin – yhdessä kolme ihmistä. Samoin sanotaan zu zweit (kahdestaan), zu viert (neljästään), zu fünft (viidestään).",
-        "Muoto dritt ilman päätettä esiintyy vain ilmauksissa zu dritt (kolmestaan) ja zum Dritten (kolmanneksi). Järjestysluku ”kolmas” on päätteellinen dritte: der dritte Tag, am dritten Mai."
+        "Muoto dritt ilman päätettä esiintyy vain ilmauksessa zu dritt (kolmestaan). Järjestysluku ”kolmas” on päätteellinen dritte: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt kirjoitetaan kahtena sanana ja pienellä alkukirjaimella."
       ],
       "important": [
-        "Dritt ilman päätettä käytetään vain ilmauksissa zu dritt ja zum Dritten; järjestysluku on dritte, dritten ja niin edelleen.",
+        "Dritt ilman päätettä käytetään vain ilmauksessa zu dritt; järjestysluku on dritte, dritten ja niin edelleen.",
         "Älä sekoita ilmausta zu dritt (kolmestaan) sanoihin drei (kolme) ja der dritte (kolmas)."
       ],
       "sectionAccents": {
@@ -36380,12 +36380,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "julkaisuvuosi",
+    "lv": "ikäluokka • vuosikerta",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "julkaisuvuosi",
+      "translation": "ikäluokka • vuosikerta",
       "explanation": [
         "Perusajatus: der Jahrgang on maskuliinisubstantiivi, joka tarkoittaa yhden vuoden kokonaisuutta: aikakauslehden tai sanomalehden vuosikertaa, viinin satovuotta tai samana vuonna syntyneitä ihmisiä. Monikko: die Jahrgänge.",
         "Ilmaus Jahrgang 1990 tarkoittaa: vuonna 1990 syntyneet (viinistä myös vuoden 1990 sato). Koulussa myös: kaikki saman luokka-asteen oppilaat (Jahrgangsstufe)."

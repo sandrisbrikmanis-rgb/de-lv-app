@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Ju lutem, hiqni pallton."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ajo e lë çantën mbi karrige."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "të tre bashkë • nga tre",
       "explanation": [
         "Ideja kryesore: zu dritt do të thotë të tre bashkë, nga tre – bashkë janë tre veta. Po kështu thuhet zu zweit (të dy bashkë), zu viert (të katër bashkë), zu fünft (të pesë bashkë).",
-        "Forma dritt pa mbaresë shfaqet vetëm në shprehjet zu dritt (të tre bashkë) dhe zum Dritten (së treti). Numërori rreshtor „i treti” është dritte me mbaresë: der dritte Tag, am dritten Mai."
+        "Forma dritt pa mbaresë shfaqet vetëm në shprehjen zu dritt (të tre bashkë). Numërori rreshtor „i treti” është dritte me mbaresë: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt shkruhet me dy fjalë dhe me shkronjë të vogël."
       ],
       "important": [
-        "Dritt pa mbaresë përdoret vetëm në shprehjet zu dritt dhe zum Dritten; numërori rreshtor është dritte, dritten etj.",
+        "Dritt pa mbaresë përdoret vetëm në shprehjen zu dritt; numërori rreshtor është dritte, dritten etj.",
         "Mos e ngatërro zu dritt (të tre bashkë) me drei (tre) dhe der dritte (i treti)."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "vit i botimit",
+    "lv": "vit i lindjes • vit i vjeljes",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "vit i botimit",
+      "translation": "vit i lindjes • vit i vjeljes",
       "explanation": [
         "Ideja kryesore: der Jahrgang është emër i gjinisë mashkullore që tregon tërësinë e një viti: koleksionin vjetor të një reviste ose gazete, vitin e vjeljes së një vere ose njerëz të lindur në të njëjtin vit. Shumësi: die Jahrgänge.",
         "Shprehja Jahrgang 1990 do të thotë të lindurit në vitin 1990 (edhe për verën: vjelja e vitit 1990). Në shkollë edhe: të gjithë nxënësit e të njëjtit vit shkollor (Jahrgangsstufe)."

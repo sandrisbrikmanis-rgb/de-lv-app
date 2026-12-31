@@ -358,7 +358,7 @@ window.lesson6TrainingCardsTr = [
   },
   {
     "front": "Burada kaç iğne var?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Burada altı iğne var.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsTr = [
   },
   {
     "front": "Kaç tabak?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Üç iğne alıyorum.",

@@ -20232,7 +20232,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Après gegenüber vient le datif : dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Ne confonds pas gegenüber (en face de, datif) avec gegen (contre, accusatif) : gegen die Wand."
@@ -32968,7 +32968,7 @@ const A2_WORDS = [
           "lv": "Où est ta plaque d'immatriculation ?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "La plaque d'immatriculation est sale."
         },
         {
@@ -37465,7 +37465,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Contraire : öffnen (ouvrir) ; zu — geschlossen, auf — offen."
+        "Contraire : öffnen (ouvrir) ; zu = geschlossen, auf = offen."
       ],
       "important": [
         "Si la porte doit être fermée à clé, on utilise abschließen, et pas simplement schließen."

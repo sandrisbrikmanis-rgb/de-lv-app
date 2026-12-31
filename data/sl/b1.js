@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Prosim, slecite plašč."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Torbo odloži na stol."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "v trojici • vsi trije",
       "explanation": [
         "Glavna misel: zu dritt pomeni v trojici, vsi trije – skupaj so trije ljudje. Podobno se reče zu zweit (v dvoje), zu viert (v četvero), zu fünft (v petero).",
-        "Oblika dritt brez končnice se pojavlja samo v frazah zu dritt (v trojici) in zum Dritten (tretjič). Vrstilni števnik “tretji” je dritte s končnico: der dritte Tag, am dritten Mai."
+        "Oblika dritt brez končnice se pojavlja samo v frazi zu dritt (v trojici). Vrstilni števnik “tretji” je dritte s končnico: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt se piše z dvema besedama in z malo začetnico."
       ],
       "important": [
-        "Dritt brez končnice se uporablja samo v frazah zu dritt in zum Dritten; vrstilni števnik je dritte, dritten itd.",
+        "Dritt brez končnice se uporablja samo v frazi zu dritt; vrstilni števnik je dritte, dritten itd.",
         "Ne zamenjuj zu dritt (v trojici) z drei (tri) in der dritte (tretji)."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "leto izdaje",
+    "lv": "letnik",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "leto izdaje",
+      "translation": "letnik",
       "explanation": [
         "Glavna misel: der Jahrgang je samostalnik moškega spola, ki označuje celoto enega leta: letnik revije ali časopisa, letnik vina (leto trgatve) ali ljudi, rojene v istem letu. Množina: die Jahrgänge.",
         "Izraz Jahrgang 1990 pomeni rojeni leta 1990 (pri vinu: letnik 1990). V šoli tudi: vsi učenci istega šolskega leta (Jahrgangsstufe)."

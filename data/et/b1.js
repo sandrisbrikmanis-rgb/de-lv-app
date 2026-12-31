@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Palun võtke mantel seljast."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ta paneb koti toolile."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15826,7 +15826,7 @@ const B1_WORDS = [
       "translation": "kolmekesi • kolmekaupa",
       "explanation": [
         "Põhimõte: zu dritt tähendab kolmekesi, kolmekaupa – koos on kolm inimest. Samamoodi öeldakse zu zweit (kahekesi), zu viert (neljakesi), zu fünft (viiekesi).",
-        "Lõputa vorm dritt esineb ainult väljendites zu dritt (kolmekesi) ja zum Dritten (kolmandaks). Järgarvsõna „kolmas“ on lõpuga dritte: der dritte Tag, am dritten Mai."
+        "Lõputa vorm dritt esineb ainult väljendis zu dritt (kolmekesi). Järgarvsõna „kolmas“ on lõpuga dritte: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15872,7 +15872,7 @@ const B1_WORDS = [
         "Zu dritt kirjutatakse kahe sõnana ja väikese algustähega."
       ],
       "important": [
-        "Dritt ilma lõputa kasutatakse ainult väljendites zu dritt ja zum Dritten; järgarvsõna on dritte, dritten jne.",
+        "Dritt ilma lõputa kasutatakse ainult väljendis zu dritt; järgarvsõna on dritte, dritten jne.",
         "Ära aja segi väljendit zu dritt (kolmekesi) sõnadega drei (kolm) ja der dritte (kolmas)."
       ],
       "sectionAccents": {

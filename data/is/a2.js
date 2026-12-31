@@ -20225,7 +20225,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Á eftir gegenüber kemur þágufall: dem Haus, der Schule, mir (sbr. gagnvart mér)."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Ekki rugla saman gegenüber (á móti, þágufall) og gegen (gegn, þolfall): gegen die Wand."
@@ -32961,7 +32961,7 @@ const A2_WORDS = [
           "lv": "Hvar er númeraplatan þín?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Númeraplatan er skítug."
         },
         {
@@ -37458,7 +37458,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Andheiti: öffnen (opna); zu — geschlossen, auf — offen."
+        "Andheiti: öffnen (opna); zu = geschlossen, auf = offen."
       ],
       "important": [
         "Ef læsa á dyrum með lykli er notað abschließen, ekki bara schließen."

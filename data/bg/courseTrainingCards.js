@@ -358,7 +358,7 @@ window.lesson6TrainingCardsBg = [
   },
   {
     "front": "Колко игли има тук?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Тук има шест игли.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsBg = [
   },
   {
     "front": "Колко чинии?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Вземам три игли.",

@@ -2001,7 +2001,7 @@ const B1_WORDS = [
           "lv": "Odložte si, prosím, kabát."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Položí tašku na židli."
         },
         {
@@ -2073,7 +2073,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15841,7 +15841,7 @@ const B1_WORDS = [
       "translation": "Ve třech • Po třech",
       "explanation": [
         "Hlavní myšlenka: zu dritt znamená ve třech, po třech – pohromadě tři lidé. Stejně se říká zu zweit (ve dvou), zu viert (ve čtyřech), zu fünft (v pěti).",
-        "Tvar dritt bez koncovky se vyskytuje jen ve spojeních zu dritt (ve třech) a zum Dritten (zatřetí). Řadová číslovka „třetí“ je dritte s koncovkou: der dritte Tag, am dritten Mai."
+        "Tvar dritt bez koncovky se vyskytuje jen ve spojení zu dritt (ve třech). Řadová číslovka „třetí“ je dritte s koncovkou: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15887,7 +15887,7 @@ const B1_WORDS = [
         "Zu dritt se píše dvěma slovy a s malým písmenem."
       ],
       "important": [
-        "Dritt bez koncovky se používá jen ve spojeních zu dritt a zum Dritten; řadová číslovka je dritte, dritten atd.",
+        "Dritt bez koncovky se používá jen ve spojení zu dritt; řadová číslovka je dritte, dritten atd.",
         "Nezaměňuj zu dritt (ve třech) s drei (tři) a der dritte (třetí)."
       ],
       "sectionAccents": {
@@ -36391,12 +36391,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "Rok vydání",
+    "lv": "Ročník",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "Rok vydání",
+      "translation": "Ročník",
       "explanation": [
         "Hlavní myšlenka: der Jahrgang je podstatné jméno mužského rodu, které označuje souhrn jednoho roku: ročník časopisu nebo novin (rok vydání), ročník vína (rok sklizně) nebo lidi narozené ve stejném roce. Množné číslo: die Jahrgänge.",
         "Výraz Jahrgang 1990 znamená ročník narození 1990 (u vína: sklizeň z roku 1990). Ve škole také: všichni žáci jednoho ročníku (Jahrgangsstufe)."

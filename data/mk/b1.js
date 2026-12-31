@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Ве молам, соблечете го палтото."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Таа ја остава чантата на столот."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "во тројца • по тројца",
       "explanation": [
         "Главна идеја: zu dritt значи во тројца, по тројца — заедно три лица. Исто така се вели zu zweit (во двајца), zu viert (во четворица), zu fünft (во петмина).",
-        "Формата dritt без наставка се среќава само во изразите zu dritt (во тројца) и zum Dritten (трето). Редниот број „трет“ е dritte со наставка: der dritte Tag, am dritten Mai."
+        "Формата dritt без наставка се среќава само во изразот zu dritt (во тројца). Редниот број „трет“ е dritte со наставка: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt се пишува со два збора и со мала буква."
       ],
       "important": [
-        "Dritt без наставка се користи само во изразите zu dritt и zum Dritten; редниот број е dritte, dritten итн.",
+        "Dritt без наставка се користи само во изразот zu dritt; редниот број е dritte, dritten итн.",
         "Не мешај го zu dritt (во тројца) со drei (три) и der dritte (трет)."
       ],
       "sectionAccents": {
@@ -36381,12 +36381,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "година на издавање",
+    "lv": "генерација • берба",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "година на издавање",
+      "translation": "генерација • берба",
       "explanation": [
         "Главна идеја: der Jahrgang е именка од машки род што означува сѐ што припаѓа на една година: годишен комплет на списание или весник, година на берба на виното или луѓе родени во иста година. Множина: die Jahrgänge.",
         "Изразот Jahrgang 1990 значи родените во 1990 година (и за вино: бербата од 1990 година). Во училиштето и: сите ученици во една учебна година (Jahrgangsstufe)."

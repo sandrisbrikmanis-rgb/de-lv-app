@@ -2654,7 +2654,7 @@ const C1_WORDS = [
     "study": {
       "id": "c1-berufung",
       "layout": "standardStudy",
-      "translation": "aicinājums • atsaukšanās",
+      "translation": "aicinājums • iecelšana (amatā) • apelācija",
       "explanation": [
         "Galvenā doma: die Berufung ir vārds ar vairākām nozīmēm. Aicinājums (iekšējs aicinājums uz profesiju), iecelšana amatā (īpaši augstskolā), atsaukšanās uz ko (unter Berufung auf), un jurisprudencē apelācija (Berufung einlegen).",
         "Sieviešu dzimtes lietvārds: die Berufung, daudzskaitlis die Berufungen. Atbilstošais darbības vārds ir berufen, bet atsaukšanos izsaka sich berufen auf + akuzatīvs.",
@@ -3352,7 +3352,7 @@ const C1_WORDS = [
       "layout": "standardStudy",
       "translation": "noteikts • nolikts",
       "explanation": [
-        "Galvenā doma: festgesetzt ir divdabis no festsetzen un nozīmē oficiāli noteikts, nolikts vai noteikts (termiņš, cena, sods). Tas apraksta kaut ko, kas ir noteikts kā saistošs.",
+        "Galvenā doma: festgesetzt ir divdabis no festsetzen un nozīmē oficiāli noteikts vai nolikts (termiņš, cena, sods). Tas apraksta kaut ko, kas ir noteikts kā saistošs.",
         "Atdalāmais darbības vārds: er setzt fest, setzte fest, hat festgesetzt. Kā īpašības vārds lokās: der festgesetzte Termin, die festgesetzte Frist. Pasīvā: wurde festgesetzt.",
         "Jurisprudencē festsetzen var nozīmēt arī aizturēt cilvēku: Die Täter wurden festgesetzt."
       ],
@@ -4934,7 +4934,7 @@ const C1_WORDS = [
     "study": {
       "id": "c1-verabschieden",
       "layout": "standardStudy",
-      "translation": "atvadīties",
+      "translation": "pavadīt • pieņemt (likumu)",
       "explanation": [
         "Galvenā doma: sich verabschieden nozīmē atvadīties no kāda: Ich verabschiede mich von dir. Persona, no kuras atvadās, seko ar von + datīvs.",
         "Atgriezeniskais darbības vārds: ich verabschiede mich, er verabschiedet sich, verabschiedete sich, hat sich verabschiedet. Bez sich verabschieden var nozīmēt pavadīt kādu, atvadīties no kāda (der Direktor wurde in den Ruhestand verabschiedet) vai pieņemt likumu (ein Gesetz verabschieden).",

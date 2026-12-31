@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Після gegenüber іде Dativ: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Не плутай gegenüber (навпроти, Dativ) з gegen (проти, Akkusativ): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Де твій номерний знак?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Номерний знак брудний."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Протилежність: öffnen (відчиняти), zu — geschlossen, auf — offen."
+        "Протилежність: öffnen (відчиняти), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Якщо двері треба замкнути на ключ, уживають abschließen, а не просто schließen."

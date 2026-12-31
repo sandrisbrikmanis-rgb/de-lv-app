@@ -20283,7 +20283,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Pärast gegenüber järgneb datiiv: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Ära aja segi gegenüber (vastas, datiiv) ja gegen (vastu, akusatiiv): gegen die Wand."
@@ -33025,7 +33025,7 @@ const A2_WORDS = [
           "lv": "Kus su numbrimärk on?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Numbrimärk on must."
         },
         {
@@ -37522,7 +37522,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Vastandid: öffnen (avama), zu — geschlossen, auf — offen."
+        "Vastandid: öffnen (avama), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Kui uks tuleb võtmega lukustada, kasutatakse abschließen, mitte lihtsalt schließen."

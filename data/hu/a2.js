@@ -20226,7 +20226,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "A gegenüber után Dativ (részes eset) áll: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Ne keverd össze a gegenüber (szemben, Dativ) és a gegen (ellen, Akkusativ) szót: gegen die Wand."
@@ -32954,7 +32954,7 @@ const A2_WORDS = [
           "lv": "Hol van a rendszámtáblád?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Piszkos a rendszám."
         },
         {
@@ -37451,7 +37451,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Ellentétek: öffnen (kinyit); zu – geschlossen, auf – offen."
+        "Ellentétek: öffnen (kinyit); zu = geschlossen, auf = offen."
       ],
       "important": [
         "Ha az ajtót kulccsal kell bezárni, az abschließen igét használjuk, nem csupán a schließen-t."

@@ -20235,7 +20235,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Prepositiota gegenüber seuraa datiivi: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Älä sekoita sanaa gegenüber (vastapäätä, datiivi) sanaan gegen (vastaan, akkusatiivi): gegen die Wand."
@@ -32972,7 +32972,7 @@ const A2_WORDS = [
           "lv": "Missä rekisterikilpesi on?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Rekisterikilpi on likainen."
         },
         {
@@ -37469,7 +37469,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Vastakohdat: öffnen (avata), zu — geschlossen, auf — offen."
+        "Vastakohdat: öffnen (avata), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Jos ovi on lukittava avaimella, käytetään verbiä abschließen, ei pelkkää schließen."

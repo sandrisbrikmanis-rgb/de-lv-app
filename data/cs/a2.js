@@ -20269,7 +20269,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Po gegenüber následuje dativ: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Nezaměňuj gegenüber (naproti, dativ) s gegen (proti, akuzativ): gegen die Wand."
@@ -32995,7 +32995,7 @@ const A2_WORDS = [
           "lv": "Kde máš poznávací značku?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Značka je špinavá."
         },
         {
@@ -37492,7 +37492,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Protiklad: öffnen (otevřít), zu – geschlossen, auf – offen."
+        "Protiklad: öffnen (otevřít), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Když je třeba dveře zamknout klíčem, používá se abschließen, ne jen schließen."

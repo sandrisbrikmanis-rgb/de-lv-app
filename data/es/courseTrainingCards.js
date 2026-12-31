@@ -358,7 +358,7 @@ window.lesson6TrainingCardsEs = [
   },
   {
     "front": "¿Cuántas agujas hay aquí?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Aquí hay seis agujas.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsEs = [
   },
   {
     "front": "¿Cuántos platos?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Cojo tres agujas.",

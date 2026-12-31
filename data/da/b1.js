@@ -2001,7 +2001,7 @@ const B1_WORDS = [
           "lv": "Tag venligst frakken af."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Hun lægger tasken på stolen."
         },
         {
@@ -2072,7 +2072,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15833,7 +15833,7 @@ const B1_WORDS = [
       "translation": "Tre sammen",
       "explanation": [
         "Hovedidé: zu dritt betyder tre sammen – i alt tre personer. På samme måde siger man zu zweit (to sammen), zu viert (fire sammen), zu fünft (fem sammen).",
-        "Formen dritt uden endelse findes kun i udtrykkene zu dritt (tre sammen) og zum Dritten (for det tredje). Ordenstallet \"tredje\" er dritte med endelse: der dritte Tag, am dritten Mai."
+        "Formen dritt uden endelse findes kun i udtrykket zu dritt (tre sammen). Ordenstallet \"tredje\" er dritte med endelse: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15879,7 +15879,7 @@ const B1_WORDS = [
         "Zu dritt skrives i to ord og med lille begyndelsesbogstav."
       ],
       "important": [
-        "Dritt uden endelse bruges kun i udtrykkene zu dritt og zum Dritten; ordenstallet er dritte, dritten osv.",
+        "Dritt uden endelse bruges kun i udtrykket zu dritt; ordenstallet er dritte, dritten osv.",
         "Forveksl ikke zu dritt (tre sammen) med drei (tre) og der dritte (tredje)."
       ],
       "sectionAccents": {

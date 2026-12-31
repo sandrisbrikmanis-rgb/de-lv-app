@@ -358,7 +358,7 @@ window.lesson6TrainingCardsEn = [
   },
   {
     "front": "How many needles are there here?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "There are six needles here.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsEn = [
   },
   {
     "front": "How many plates?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "I take three needles.",

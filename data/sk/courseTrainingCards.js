@@ -358,7 +358,7 @@ window.lesson6TrainingCardsSk = [
   },
   {
     "front": "Koľko ihiel je tu?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Tu je šesť ihiel.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsSk = [
   },
   {
     "front": "Koľko tanierov?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Beriem tri ihly.",

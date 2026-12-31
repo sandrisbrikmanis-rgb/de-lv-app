@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Kérem, vegye le a kabátját."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Leteszi a táskát a székre."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15813,7 +15813,7 @@ const B1_WORDS = [
       "translation": "hármasban • hárman",
       "explanation": [
         "Fő gondolat: a zu dritt jelentése hármasban, hárman – hárman együtt. Ugyanígy mondjuk: zu zweit (ketten), zu viert (négyen), zu fünft (öten).",
-        "A végződés nélküli dritt alak csak a zu dritt (hármasban) és a zum Dritten (harmadszor) kifejezésekben fordul elő. A „harmadik” sorszámnév végződéssel dritte: der dritte Tag, am dritten Mai."
+        "A végződés nélküli dritt alak csak a zu dritt (hármasban) kifejezésben fordul elő. A „harmadik” sorszámnév végződéssel dritte: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15859,7 +15859,7 @@ const B1_WORDS = [
         "Zu dritt: két szóban és kisbetűvel írjuk."
       ],
       "important": [
-        "Végződés nélkül a dritt csak a zu dritt és a zum Dritten kifejezésekben használatos; a sorszámnév dritte, dritten stb.",
+        "Végződés nélkül a dritt csak a zu dritt kifejezésben használatos; a sorszámnév dritte, dritten stb.",
         "Ne keverd össze a zu dritt (hármasban) kifejezést a drei (három) és a der dritte (harmadik) szóval."
       ],
       "sectionAccents": {

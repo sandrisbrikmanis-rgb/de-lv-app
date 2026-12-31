@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Ver venleg og ta av deg frakken."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ho legg veska på stolen."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15817,7 +15817,7 @@ const B1_WORDS = [
       "translation": "tre saman • tre og tre",
       "explanation": [
         "Hovudtanken: zu dritt tyder tre saman, tre og tre – tre personar saman. På same måten seier ein zu zweit (to saman), zu viert (fire saman), zu fünft (fem saman).",
-        "Forma dritt utan ending finst berre i uttrykka zu dritt (tre saman) og zum Dritten (for det tredje). Ordenstalet «tredje» er dritte med ending: der dritte Tag, am dritten Mai."
+        "Forma dritt utan ending finst berre i uttrykket zu dritt (tre saman). Ordenstalet «tredje» er dritte med ending: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15863,7 +15863,7 @@ const B1_WORDS = [
         "Zu dritt skriv ein i to ord og med liten forbokstav."
       ],
       "important": [
-        "Dritt utan ending vert berre brukt i uttrykka zu dritt og zum Dritten; ordenstalet er dritte, dritten osb.",
+        "Dritt utan ending vert berre brukt i uttrykket zu dritt; ordenstalet er dritte, dritten osb.",
         "Ikkje bland zu dritt (tre saman) med drei (tre) og der dritte (tredje)."
       ],
       "sectionAccents": {
@@ -36371,12 +36371,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "årgang • utgjevingsår",
+    "lv": "årgang",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "årgang • utgjevingsår",
+      "translation": "årgang",
       "explanation": [
         "Hovudtyding: der Jahrgang er eit hankjønnssubstantiv for det som høyrer til eitt år: ein årgang av eit tidsskrift eller ei avis, årgangen til ein vin eller personar som er fødde same året. Fleirtal: die Jahrgänge.",
         "Uttrykket Jahrgang 1990 tyder fødd i 1990 (om vin også: årgang 1990). På skulen også: alle elevane på same trinn (Jahrgangsstufe)."

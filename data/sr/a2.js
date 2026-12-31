@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Posle gegenüber dolazi dativ: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Ne mešaj gegenüber (preko puta, dativ) sa gegen (protiv, akuzativ): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Gde je tvoja registarska tablica?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Registarska tablica je prljava."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Suprotnosti: öffnen (otvoriti), zu — geschlossen, auf — offen."
+        "Suprotnosti: öffnen (otvoriti), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Ako vrata treba zaključati ključem, koristi se abschließen, a ne samo schließen."

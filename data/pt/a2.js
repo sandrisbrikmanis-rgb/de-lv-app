@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Depois de gegenüber vem o dativo: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Não confundas gegenüber (em frente, dativo) com gegen (contra, acusativo): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Onde está a tua matrícula?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "A matrícula está suja."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Contrário: öffnen (abrir), zu — geschlossen, auf — offen."
+        "Contrário: öffnen (abrir), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Se a porta tem de ser fechada à chave, usa-se abschließen, e não apenas schließen."

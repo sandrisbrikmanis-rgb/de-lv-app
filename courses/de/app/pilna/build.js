@@ -9,6 +9,8 @@ const sub = (s, a, b, n = 1) => { const k = typeof a === 'string' ? s.split(a).l
 const run = f => { const w = {}; w.window = w; vm.runInNewContext(fs.readFileSync(f, 'utf8'), w); delete w.window; return w; };
 
 let ui = require('./rakstit.js')(rd('ui.js'), sub);
+// 9. nodarbības vingrinājums (kartītes ar `forms`) rādījās tikai latviski: citās valodās sadaļu pazina pēc latviskā virsraksta
+ui = sub(ui, /function isCourseExerciseCardShape\(card\) \{[\s\S]*?return Boolean\(\n/g, 'function isCourseExerciseCardShape(card) {\n  if (!card || typeof card !== "object") return false;\n  return Boolean(\n    Array.isArray(card.forms) ||\n');
 ui = sub(ui, '  unlockCardAudioPlayback().finally(startPlayback);', `  const token = cardAutoplayToken;
   Promise.all([unlockCardAudioPlayback(), window.DeAudio.prepare(src)]).then(() => {
     if (button ? button.dataset.audioSrc !== src : token !== cardAutoplayToken) return;

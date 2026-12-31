@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Molim Vas, skinite kaput."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Ona odlaže torbu na stolicu."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15820,7 +15820,7 @@ const B1_WORDS = [
       "translation": "utroje • po troje",
       "explanation": [
         "Glavna ideja: zu dritt znači utroje, po troje – zajedno tri osobe. Isto se kaže zu zweit (udvoje), zu viert (učetvoro), zu fünft (upetoro).",
-        "Oblik dritt bez nastavka javlja se samo u izrazima zu dritt (utroje) i zum Dritten (treće). Redni broj „treći” je dritte sa nastavkom: der dritte Tag, am dritten Mai."
+        "Oblik dritt bez nastavka javlja se samo u izrazu zu dritt (utroje). Redni broj „treći” je dritte sa nastavkom: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15866,7 +15866,7 @@ const B1_WORDS = [
         "Zu dritt se piše kao dve reči i malim slovom."
       ],
       "important": [
-        "Dritt bez nastavka koristi se samo u izrazima zu dritt i zum Dritten; redni broj je dritte, dritten itd.",
+        "Dritt bez nastavka koristi se samo u izrazu zu dritt; redni broj je dritte, dritten itd.",
         "Ne mešaj zu dritt (utroje) sa drei (tri) i der dritte (treći)."
       ],
       "sectionAccents": {
@@ -36384,12 +36384,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "godina izdanja",
+    "lv": "godište",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "godina izdanja",
+      "translation": "godište",
       "explanation": [
         "Osnovna ideja: der Jahrgang je imenica muškog roda koja označava celinu jedne godine: godišnji komplet časopisa ili novina, godinu berbe vina ili ljude rođene iste godine. Množina: die Jahrgänge.",
         "Izraz Jahrgang 1990 znači rođeni 1990. godine (i za vino: berba iz 1990). U školi takođe: svi učenici iste školske godine (Jahrgangsstufe)."

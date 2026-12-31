@@ -358,7 +358,7 @@ window.lesson6TrainingCardsPl = [
   },
   {
     "front": "Ile igieł tu jest?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Tu jest sześć igieł.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsPl = [
   },
   {
     "front": "Ile talerzy?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Biorę trzy igły.",

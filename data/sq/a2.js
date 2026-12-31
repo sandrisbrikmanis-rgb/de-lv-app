@@ -20237,7 +20237,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Pas gegenüber vjen dhanorja: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Mos e ngatërro gegenüber (përballë, dhanore) me gegen (kundër, kallëzore): gegen die Wand."
@@ -32976,7 +32976,7 @@ const A2_WORDS = [
           "lv": "Ku është targa jote?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Targa është e pistë."
         },
         {
@@ -37473,7 +37473,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "E kundërta: öffnen (hap), zu — geschlossen, auf — offen."
+        "E kundërta: öffnen (hap), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Kur dera duhet mbyllur me çelës, përdoret abschließen, jo vetëm schließen."

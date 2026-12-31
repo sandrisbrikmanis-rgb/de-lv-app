@@ -2002,7 +2002,7 @@ const B1_WORDS = [
           "lv": "Dot Iech w.e.g. de Mantel aus."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Si leet d'Täsch op de Stull."
         },
         {
@@ -2073,7 +2073,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15805,7 +15805,7 @@ const B1_WORDS = [
       "translation": "zu dräi",
       "explanation": [
         "Haaptiddi: zu dritt heescht zu dräi – dräi Leit zesummen. Esou seet een och zu zweit (zu zwee), zu viert (zu véier), zu fünft (zu fënnef).",
-        "D'Form dritt ouni Endung gëtt et nëmmen an den Ausdréck zu dritt (zu dräi) an zum Dritten (drëttens). D'Uerdnungszuel „drëtt“ ass dritte mat Endung: der dritte Tag, am dritten Mai."
+        "D'Form dritt ouni Endung gëtt et nëmmen am Ausdrock zu dritt (zu dräi). D'Uerdnungszuel „drëtt“ ass dritte mat Endung: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15851,7 +15851,7 @@ const B1_WORDS = [
         "Zu dritt schreift ee mat zwee Wierder a mat klengem Ufanksbuschtaf."
       ],
       "important": [
-        "Dritt ouni Endung gëtt et nëmmen an den Ausdréck zu dritt an zum Dritten; d'Uerdnungszuel ass dritte, dritten, asw.",
+        "Dritt ouni Endung gëtt et nëmmen am Ausdrock zu dritt; d'Uerdnungszuel ass dritte, dritten, asw.",
         "Net verwiesselen: zu dritt (zu dräi), drei (dräi) an der dritte (den drëtten)."
       ],
       "sectionAccents": {

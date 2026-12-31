@@ -20235,7 +20235,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Po gegenüber eina naudininkas: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Nepainiok gegenüber (priešais, naudininkas) su gegen (prieš, galininkas): gegen die Wand."
@@ -32971,7 +32971,7 @@ const A2_WORDS = [
           "lv": "Kur tavo numerio ženklas?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "Numerio ženklas nešvarus."
         },
         {
@@ -37468,7 +37468,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Priešingybė: öffnen (atidaryti), zu — geschlossen, auf — offen."
+        "Priešingybė: öffnen (atidaryti), zu = geschlossen, auf = offen."
       ],
       "important": [
         "Jei duris reikia užrakinti raktu, vartojamas abschließen, o ne vien schließen."

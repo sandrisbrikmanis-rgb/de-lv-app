@@ -358,7 +358,7 @@ window.lesson6TrainingCardsIt = [
   },
   {
     "front": "Quanti aghi ci sono qui?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Qui ci sono sei aghi.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsIt = [
   },
   {
     "front": "Quanti piatti?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Prendo tre aghi.",

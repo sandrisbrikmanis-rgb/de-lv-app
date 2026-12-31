@@ -2005,7 +2005,7 @@ const B1_WORDS = [
           "lv": "Παρακαλώ, βγάλτε το παλτό σας."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "Αφήνει την τσάντα πάνω στην καρέκλα."
         },
         {
@@ -2076,7 +2076,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15818,7 +15818,7 @@ const B1_WORDS = [
       "translation": "τρεις μαζί • ανά τρεις",
       "explanation": [
         "Βασική ιδέα: το zu dritt σημαίνει «τρεις μαζί», «ανά τρεις» — τρία άτομα μαζί. Με τον ίδιο τρόπο λέμε zu zweit (δύο μαζί), zu viert (τέσσερις μαζί), zu fünft (πέντε μαζί).",
-        "Η μορφή dritt χωρίς κατάληξη εμφανίζεται μόνο στις φράσεις zu dritt (τρεις μαζί) και zum Dritten (τρίτον). Το τακτικό αριθμητικό «τρίτος» είναι dritte με κατάληξη: der dritte Tag, am dritten Mai."
+        "Η μορφή dritt χωρίς κατάληξη εμφανίζεται μόνο στη φράση zu dritt (τρεις μαζί). Το τακτικό αριθμητικό «τρίτος» είναι dritte με κατάληξη: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15864,7 +15864,7 @@ const B1_WORDS = [
         "Zu dritt γράφεται με δύο λέξεις και με μικρό αρχικό γράμμα."
       ],
       "important": [
-        "Dritt χωρίς κατάληξη χρησιμοποιείται μόνο στις φράσεις zu dritt και zum Dritten· το τακτικό αριθμητικό είναι dritte, dritten κ.λπ.",
+        "Dritt χωρίς κατάληξη χρησιμοποιείται μόνο στη φράση zu dritt· το τακτικό αριθμητικό είναι dritte, dritten κ.λπ.",
         "Μην μπερδεύεις το zu dritt (τρεις μαζί) με το drei (τρία) και το der dritte (τρίτος)."
       ],
       "sectionAccents": {
@@ -36380,12 +36380,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "έτος έκδοσης",
+    "lv": "χρονιά • σοδειά",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "έτος έκδοσης",
+      "translation": "χρονιά • σοδειά",
       "explanation": [
         "Βασική ιδέα: der Jahrgang είναι αρσενικό ουσιαστικό που δηλώνει ένα σύνολο που ανήκει σε μια χρονιά: τους τόμους ενός περιοδικού ή μιας εφημερίδας για ένα έτος, τη σοδειά ενός κρασιού ή ανθρώπους που γεννήθηκαν την ίδια χρονιά. Πληθυντικός: die Jahrgänge.",
         "Η έκφραση Jahrgang 1990 σημαίνει γεννημένοι το 1990 (και για κρασί: σοδειά του 1990). Στο σχολείο επίσης: όλοι οι μαθητές της ίδιας σχολικής χρονιάς (Jahrgangsstufe)."

@@ -358,7 +358,7 @@ window.lesson6TrainingCardsSv = [
   },
   {
     "front": "Hur många nålar finns det här?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Här finns sex nålar.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsSv = [
   },
   {
     "front": "Hur många tallrikar?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Jag tar tre nålar.",

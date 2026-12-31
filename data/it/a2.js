@@ -20232,7 +20232,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Dopo gegenüber segue il dativo: dem Haus, der Schule, mir."
+        "gegenüber + Dativ: gegenüber dem Haus, gegenüber der Schule; mir gegenüber."
       ],
       "important": [
         "Non confondere gegenüber (di fronte, dativo) con gegen (contro, accusativo): gegen die Wand."
@@ -32968,7 +32968,7 @@ const A2_WORDS = [
           "lv": "Dov'è la tua targa?"
         },
         {
-          "de": "Das Kennzeichen ist schmutzig.",
+          "de": "Das Nummernschild ist schmutzig.",
           "lv": "La targa è sporca."
         },
         {
@@ -37465,7 +37465,7 @@ const A2_WORDS = [
         }
       ],
       "tip": [
-        "Contrario: öffnen (aprire); zu — geschlossen, auf — offen."
+        "Contrario: öffnen (aprire); zu = geschlossen, auf = offen."
       ],
       "important": [
         "Se la porta va chiusa a chiave, si usa abschließen, non solo schließen."

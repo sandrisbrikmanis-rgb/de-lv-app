@@ -361,7 +361,7 @@ window.lesson6TrainingCardsUk = [
   },
   {
     "front": "Скільки тут голок?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Тут шість голок.",
@@ -369,7 +369,7 @@ window.lesson6TrainingCardsUk = [
   },
   {
     "front": "Скільки тарілок?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Я беру три голки.",

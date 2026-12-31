@@ -358,7 +358,7 @@ window.lesson6TrainingCardsPt = [
   },
   {
     "front": "Quantas agulhas estão aqui?",
-    "back": "Wieviel Nadeln sind hier?"
+    "back": "Wie viele Nadeln sind hier?"
   },
   {
     "front": "Aqui estão seis agulhas.",
@@ -366,7 +366,7 @@ window.lesson6TrainingCardsPt = [
   },
   {
     "front": "Quantos pratos?",
-    "back": "Wieviel Teller?"
+    "back": "Wie viele Teller?"
   },
   {
     "front": "Eu pego em três agulhas.",

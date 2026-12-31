@@ -2000,7 +2000,7 @@ const B1_WORDS = [
           "lv": "Please take off your coat."
         },
         {
-          "de": "Sie legt die Tasche auf den Stuhl ab.",
+          "de": "Sie legt die Tasche auf dem Stuhl ab.",
           "lv": "She puts her bag down on the chair."
         },
         {
@@ -2073,7 +2073,7 @@ const B1_WORDS = [
           {
             "de": {
               "blue": [
-                "legt die Tasche auf den Stuhl ab"
+                "legt die Tasche auf dem Stuhl ab"
               ]
             },
             "lv": {
@@ -15744,7 +15744,7 @@ const B1_WORDS = [
       "translation": "As a group of three • in threes",
       "explanation": [
         "Main idea: zu dritt means as a group of three, in threes – three people together. In the same way you say zu zweit (as a pair), zu viert (as a group of four), zu fünft (as a group of five).",
-        "The form dritt without an ending appears only in the phrases zu dritt (as a group of three) and zum Dritten (thirdly). The ordinal number “third” is dritte with an ending: der dritte Tag, am dritten Mai."
+        "The form dritt without an ending appears only in the phrase zu dritt (as a group of three). The ordinal number “third” is dritte with an ending: der dritte Tag, am dritten Mai."
       ],
       "examples": [
         {
@@ -15790,7 +15790,7 @@ const B1_WORDS = [
         "Zu dritt is written as two words and with a lowercase letter."
       ],
       "important": [
-        "Dritt without an ending is used only in the phrases zu dritt and zum Dritten; the ordinal number is dritte, dritten and so on.",
+        "Dritt without an ending is used only in the phrase zu dritt; the ordinal number is dritte, dritten and so on.",
         "Do not confuse zu dritt (as a group of three) with drei (three) and der dritte (third)."
       ],
       "sectionAccents": {
@@ -36284,12 +36284,12 @@ const B1_WORDS = [
     "de": "Jahrgang",
     "de_article": "der",
     "de_plural": "die Jahrgänge",
-    "lv": "Year of publication",
+    "lv": "Year group • vintage",
     "level": "B1",
     "study": {
       "id": "b1-jahrgang",
       "layout": "standardStudy",
-      "translation": "Year of publication",
+      "translation": "Year group • vintage",
       "explanation": [
         "Main idea: der Jahrgang is a masculine noun denoting the whole of one year: a magazine's or newspaper's volume for a year (its year of publication), a wine's vintage, or the people born in the same year. Plural: die Jahrgänge.",
         "The expression Jahrgang 1990 means those born in 1990 (for wine: the 1990 vintage). At school it also means all pupils in the same year group (Jahrgangsstufe)."
