@@ -10,7 +10,7 @@ fs.mkdirSync(out + '/data', { recursive: true });
 
 // ui.js
 const ART = 'the|an|a';
-let ui = rd('ui.js').split('der|die|das').join(ART);
+let ui = require('./rakstit.js')(rd('ui.js'), sub).split('der|die|das').join(ART);
 ui = sub(ui, /const stages = \[[\s\S]*?\n  \];/g, 'const stages = enVerbStages(forms);');
 ui = sub(ui, /elements\.cardLevel\.innerHTML = \[\s*t\("verb\.infinitive"\)[\s\S]*?\]\.map/g, 'elements.cardLevel.innerHTML = enVerbLabels().map');
 ui = sub(ui, 'state.verbStep = (state.verbStep + 1) % 5;', 'state.verbStep = (state.verbStep + 1) % enVerbStages(verbForms(currentVerb())).length;');
@@ -24,6 +24,7 @@ ui = sub(ui, '  unlockCardAudioPlayback().finally(startPlayback);', `  const tok
   }).catch((error) => console.error("Skaņa:", error));`);
 ui = sub(ui, '.replace(/[A-Z]{2,3}-DE\\b/g, pair)', '.replace(/[A-Z]{2,3}-EN\\b/g, pair)');
 ui = sub(ui, '  document.title = localizedAppTitle();', '  enRenderVariantSwitch();\n  document.title = localizedAppTitle();');
+ui = sub(ui, 'state.spellingCorrect = typedAnswerIsCorrect(', 'state.spellingCorrect = enTypedAnswerIsCorrect(');
 put('ui.js', ui + me('ui-en.js'));
 for (const f of ['groups.js', 'storage.js', 'confetti.browser.js', 'premium.js', 'splash-anim.js', 'splash-anim.css', 'style.css', 'mobile-home.css', 'languages/i18n.js', 'languages/launch.js', 'languages/launch.css', 'languages/launch-config.js', 'languages/datasets.js']) put(f, rd(f));
 put('wordRain.js', rd('wordRain.js').split('der|die|das').join(ART));

@@ -34,12 +34,10 @@ function spellingVerbOptions(verb) {
 function verbRandomOptions(verb) {
   return [[0, "verb.guessInfinitive"], [3, "verb.guessImperfect"], [6, "verb.guessPastParticiple"]].map(([i, k]) => ({ show: verb.lv[0], prompt: t(k), reveal: verb.es[i] })).filter((item) => item.show && item.reveal);
 }
-// ja ierakstā ir vairāki varianti (a • b), der arī viens no tiem
-function typedAnswerIsCorrect(answer, expected) {
-  const a = normalizeTypedAnswer(answer), e = normalizeTypedAnswer(expected);
-  const he = (x) => x.replace(/^he /, "");   // „he went”: der arī tikai „went”
-  const ok = e.split(/\s*[•]\s*|\s+\/\s+/);
-  return Boolean(a) && (a === e || ok.includes(a) || (/^he /.test(e) && ok.map(he).includes(he(a))));
+// der jebkurš variants; „he went”: der arī tikai „went”
+function enTypedAnswerIsCorrect(answer, expected) {
+  const a = normalizeTypedAnswer(answer), he = (x) => x.replace(/^he /, "");
+  return typedAnswerIsCorrect(answer, expected) || (Boolean(a) && /^he /.test(normalizeTypedAnswer(expected)) && spellingVariants(expected).map(he).includes(he(a)));
 }
 
 // skaidrojošā kartīte; ja vārdam ir vairākas kartītes, rāda visas pēc kārtas
