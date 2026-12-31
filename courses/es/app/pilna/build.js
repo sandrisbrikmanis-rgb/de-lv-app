@@ -12,7 +12,7 @@ const kurssHtml = fs.readFileSync(path.join(out, 'index.html'), 'utf8');
 
 // ui.js
 const ART = 'el\\/la|los\\/las|un\\/una|unos|unas|una|un|el|la|los|las';
-let ui = rd('ui.js');
+let ui = require('./rakstit.js')(rd('ui.js'), sub);
 ui = ui.split('der|die|das').join(ART);
 if (/\bder\b.*\bdas\b/.test(ui.replace(/const COMPARISON_ONLY_NOUN_ARTICLES[\s\S]*?const COMPARISON_PHRASE_AUDIO[\s\S]*?\];/, '').split('\n').filter(x => !/^\s*(\/\/|\*|[`"<'])|\["|de: |instruction|answer|prompt|task/.test(x)).join('\n'))) console.warn('pārbaudi: der/die/das');
 ui = sub(ui, /const stages = \[[\s\S]*?\n  \];/g, 'const stages = esVerbStages(forms);');

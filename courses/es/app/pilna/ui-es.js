@@ -35,12 +35,6 @@ function spellingVerbOptions(verb) {
 function verbRandomOptions(verb) {
   return [[0, "verb.guessInfinitive"], [2, "verb.guessImperfect"], [6, "verb.guessPastParticiple"]].map(([i, k]) => ({ show: verb.lv[0], prompt: esPrompt(k), reveal: verb.es[i] })).filter((item) => item.show && item.reveal);
 }
-// ja ierakstā ir vairāki varianti (a • b), der arī viens no tiem
-function typedAnswerIsCorrect(answer, expected) {
-  const a = normalizeTypedAnswer(answer), e = normalizeTypedAnswer(expected);
-  return Boolean(a) && (a === e || e.split("•").map((x) => x.trim()).includes(a));
-}
-
 // skaidrojošā kartīte; ja vārdam ir vairākas kartītes, rāda visas pēc kārtas
 function renderStudyCard(card, autoplayToken = cardAutoplayToken) {
   const ok = renderOneStudyCard(card, autoplayToken), parts = card.study && card.study.parts;
