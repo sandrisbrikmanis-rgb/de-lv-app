@@ -12,4 +12,6 @@ Lietotāja uzdevums 2026-12-30. `br` ir pilnvērtīga dzimtā valoda blakus `pt`
 - Gaita: melnraksts no angļu un spāņu kursa `br`; pieci tulkotāji izlasīja visu pret vācu vārdu, pieci citi pārskatīja (37 no 37 tīšām kļūdām atrastas), gala lēmumi Claude. A1 un A2 Claude izlasīja arī pats.
 - Avoti: Michaelis, Dicio (tikai šaubīgie vārdi, pa vienam), Hunspell pt_BR, Vikivārdnīca. Aulete un academia.org.br (VOLP) NELIETOT: noteikumi vai robots to aizliedz.
 - Lēmumi: Krüppel = aleijado (pejorativo); taubstumm = surdo-mudo (em desuso); duzen = tratar informalmente • tratar por tu; Advento ar lielo burtu; Dosenmilch = leite evaporado.
-- Atlicis: 5. kurss, 6. pārbaude un ieslēgšana.
+- `kurss.txt` — 5. posms (2026-12-31), sadaļa „Kurss”: 21 nodarbība, 6 pamatlapas, treniņa kartītes; 2 264 teksta vietas `[vieta] teksts`. `kurss.js` saliek kursu: uzbūvi un vācu tekstu ņem no `data/pt`; ja vieta trūkst vai ir lieka, apstājas. Četri tulkotāji, divi citi pārskatītāji (visas 31 tīšās kļūdas), Claude izlasīja visu. Izrunas pieraksts pielāgots brazīlietim (NOTEIKUMI.md). Kur LV gramatikas teikums neprecīzs, brazīliski rakstīts precīzi.
+- `kurss-piezimes.tsv` — pamanīts LV vai vācu kursa tekstā; NAV labots, labojumu vēsture un vārdnīcas vēl NAV pārbaudītas.
+- Atlicis: 6. pārbaude un ieslēgšana.
