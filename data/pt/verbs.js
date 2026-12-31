@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "ele moeu"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "ele moeria"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "ele gira / vira"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "ele girou / virou"
     },
     "imperfektKonjunktiv": {

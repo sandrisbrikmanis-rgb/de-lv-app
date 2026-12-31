@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "ta jahvatas"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "ta jahvataks"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "ta pöörab / pöörab ümber"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "ta pööras / pööras ümber"
     },
     "imperfektKonjunktiv": {

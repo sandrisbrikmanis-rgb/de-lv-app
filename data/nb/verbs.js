@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "han malte"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "han ville male"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "han dreier / snur"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "han dreide / snudde"
     },
     "imperfektKonjunktiv": {
