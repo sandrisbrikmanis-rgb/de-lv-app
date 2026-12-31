@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "on je mlio"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "on bi mlio"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "on okreće / preokrene"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "on je okretao / preokrenuo"
     },
     "imperfektKonjunktiv": {

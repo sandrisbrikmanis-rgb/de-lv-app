@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "on mełł"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "on mełłby"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "on obraca / odwraca"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "on obracał / odwracał"
     },
     "imperfektKonjunktiv": {

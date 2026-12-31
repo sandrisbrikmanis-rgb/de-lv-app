@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "hien huet gemuel"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "hie géif muelen"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "hien dréit / dréit ëm"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "hien huet gedréit / huet ëmgedréit"
     },
     "imperfektKonjunktiv": {

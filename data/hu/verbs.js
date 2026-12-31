@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "ő őrölt"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "ő őrölne"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "ő forgat / fordít"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "ő forgatott / fordított"
     },
     "imperfektKonjunktiv": {

@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "el măcină"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "el ar măcina"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "el învârte / întoarce"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "el învârti / întoarse"
     },
     "imperfektKonjunktiv": {

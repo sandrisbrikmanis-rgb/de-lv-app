@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "αυτός άλεσε"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "αυτός θα άλεθε"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "αυτός γυρίζει / αναποδογυρίζει"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "αυτός γύρισε / αναποδογύρισε"
     },
     "imperfektKonjunktiv": {

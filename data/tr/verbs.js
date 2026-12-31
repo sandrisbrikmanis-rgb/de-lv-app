@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "o öğüttü"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "o öğütürdü"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "o döndürür / çevirir"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "o döndürdü / çevirdi"
     },
     "imperfektKonjunktiv": {

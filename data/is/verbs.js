@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "hann malaði"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "hann myndi mala"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "hann snýr / snýr við"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "hann sneri / sneri við"
     },
     "imperfektKonjunktiv": {
