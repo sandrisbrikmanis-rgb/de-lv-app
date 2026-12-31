@@ -8,7 +8,7 @@ const put = (f, s) => { fs.mkdirSync(path.dirname(path.join(out, f)), { recursiv
 const sub = (s, a, b, n = 1) => { const k = typeof a === 'string' ? s.split(a).length - 1 : (s.match(a) || []).length; if (k !== n) throw Error(`aizstāšana (${k}, vajag ${n}): ${a}`); return typeof a === 'string' ? s.split(a).join(b) : s.replace(a, () => b); };
 const run = f => { const w = {}; w.window = w; vm.runInNewContext(fs.readFileSync(f, 'utf8'), w); delete w.window; return w; };
 
-let ui = rd('ui.js');
+let ui = require('./rakstit.js')(rd('ui.js'), sub);
 ui = sub(ui, '  unlockCardAudioPlayback().finally(startPlayback);', `  const token = cardAutoplayToken;
   Promise.all([unlockCardAudioPlayback(), window.DeAudio.prepare(src)]).then(() => {
     if (button ? button.dataset.audioSrc !== src : token !== cardAutoplayToken) return;
