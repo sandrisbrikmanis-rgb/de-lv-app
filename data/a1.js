@@ -1499,7 +1499,7 @@ const A1_WORDS = [
       "translation": "arī",
       "explanation": [
         "Galvenā doma: auch nozīmē 'arī, tāpat': Ich komme auch. Tas pievieno vēl vienu cilvēku, lietu vai faktu tam, kas jau teikts.",
-        "Auch nemaina formu. Tā vieta teikumā nosaka, uz ko tas attiecas: Auch ich habe Hunger (arī es), Ich habe auch Hunger (man arī ir izsalcis). Noliegumam lieto auch nicht — 'arī ne'.",
+        "Auch nemaina formu. Tā vieta teikumā nosaka, uz ko tas attiecas: Auch ich habe Hunger (arī es), Ich habe auch Hunger (es arī esmu izsalcis). Noliegumam lieto auch nicht — 'arī ne'.",
         "Sarunvalodā auch var pastiprināt jautājumu vai pārmetumu: Hast du auch daran gedacht? ('vai tu arī par to padomāji?')."
       ],
       "examples": [
@@ -1513,7 +1513,7 @@ const A1_WORDS = [
         },
         {
           "de": "Auch ich habe Hunger.",
-          "lv": "Arī man ir izsalcis."
+          "lv": "Arī es esmu izsalcis."
         },
         {
           "de": "Hast du auch Geschwister?",

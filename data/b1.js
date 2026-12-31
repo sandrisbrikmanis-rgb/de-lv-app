@@ -42818,7 +42818,7 @@ const B1_WORDS = [
       "translation": "kastanis",
       "explanation": [
         "Galvenā doma: die Kastanie ir kastaņu koks un tā brūnie augļi — kastaņas. Daudzskaitlis ir die Kastanien. Latviski koku sauc kastanis, augļus — kastaņas.",
-        "Vācu valodā jānošķir divi dažādi koki: die Rosskastanie (zirgkastanis, parasti ar ne-ēdamiem augļiem) un die Esskastanie jeb Marone (ēdamais kastanis). Ziemā tirgos pārdod grauzdētas ēdamās kastaņas.",
+        "Vācu valodā jānošķir divi dažādi koki: die Rosskastanie (zirgkastanis, parasti ar neēdamiem augļiem) un die Esskastanie jeb Marone (ēdamais kastanis). Ziemā tirgos pārdod grauzdētas ēdamās kastaņas.",
         "Bērni rudenī no kastaņām mēdz taisīt rotaļlietas, tāpēc vārds bieži parādās ikdienas runā."
       ],
       "examples": [
@@ -65668,7 +65668,7 @@ const B1_WORDS = [
         },
         {
           "de": "Die Ente taucht kurz ins Wasser.",
-          "lv": "Pīle uz brīdi nogrimst zem ūdens."
+          "lv": "Pīle uz brīdi ienirst zem ūdens."
         },
         {
           "de": "Er taucht nach einer alten Münze.",
@@ -65741,7 +65741,7 @@ const B1_WORDS = [
             },
             "lv": {
               "purple": [
-                "nogrimst"
+                "ienirst"
               ]
             }
           },
