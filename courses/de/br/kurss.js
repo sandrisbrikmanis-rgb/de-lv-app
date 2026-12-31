@@ -9,7 +9,7 @@ const H=P.COURSE_LESSON_HTML,D=P.COURSE_LESSON_DATA;const seg=h=>h.split(/(<[^>]
 for(const k in H){const n=k.replace('kurss','').replace(/Lesson$/,'').replace('Lesson','L'),lv=pl(L.COURSE_LESSON_HTML[k]);let i=-1;H[k]=seg(H[k]).map(x=>{if(x.startsWith('<')||!x.trim())return x;i++;return x.replace(x.trim(),()=>get(n+'#'+i,x.trim(),lv[i]))}).join('');if(D[k]?.legacyHtml)D[k].legacyHtml=D[k].legacyHtml.match(/^\s*/)[0]+H[k].trim()+D[k].legacyHtml.match(/\s*$/)[0]}
 const w=(a,b,q)=>{for(const z in a){const p=q+'.'+z;if(typeof a[z]==='string'){if(!/^(legacyHtml|id|type|exerciseType)$/.test(z))a[z]=get(p,a[z],b?.[z])}else if(a[z]&&typeof a[z]==='object')w(a[z],b?.[z],p)}};
 for(let i=1;i<=21;i++)w(D['kurssLesson'+i],L.COURSE_LESSON_DATA['kurssLesson'+i],'L'+i);
-const T={};for(const k in K){const n=k.match(/\d/)[0];T['lesson'+n+'TrainingCardsBr']=K[k].map((x,i)=>x.front?{...x,front:get(`T${n}.${i}`,x.front)}:x)}
+const T={};for(const k in K){const n=k.match(/\d/)[0];T[k.replace(/Pt$/,'Br')]=K[k].map((x,i)=>x.front?{...x,front:get(`T${n}.${i}`,x.front)}:{...x,lv:get(`T${n}.${i}`,x.lv)})}
 const lieki=[...G.keys()].filter(x=>!used.has(x));if(need.length||lieki.length)throw Error('br kurss: trūkst '+need.slice(0,5)+' | lieki '+lieki.slice(0,5));
 return{COURSE_LESSON_HTML:H,COURSE_LESSON_DATA:D,cards:T}};
 if(require.main===module){const r=module.exports();if(process.argv[2])fs.writeFileSync(process.argv[2],JSON.stringify(r));console.log(Object.keys(r.COURSE_LESSON_HTML).length,Object.keys(r.COURSE_LESSON_DATA).length,'gatavs')}

@@ -22,8 +22,14 @@ put('ui.js', ui);
 let dl = rd('languages/data-loader.js');
 dl = sub(dl, '  async function pathExists(url) {\n', '  async function pathExists(url) {\n    return url ? window.DeDati.has(url) : false;\n');
 dl = sub(dl, '  function loadScript(src) {\n', '  function loadScript(src) {\n    if (src.includes("/data/") && !src.includes("/languages/")) return window.DeDati.load(src);\n');
+dl = sub(dl, 'nativeLanguage === "pt" ||', 'nativeLanguage === "pt" || nativeLanguage === "br" ||');
 put('languages/data-loader.js', dl);
-for (const f of ['groups.js', 'storage.js', 'confetti.browser.js', 'premium.js', 'splash-anim.js', 'splash-anim.css', 'style.css', 'mobile-home.css', 'wordRain.js', 'languages/registry.js', 'languages/language-context.js', 'languages/i18n.js', 'languages/launch.js', 'languages/launch.css', 'languages/launch-config.js', 'languages/datasets.js']) put(f, rd(f));
+const BR = require('./br.js'), PTR = 'dataManifestPath: "./languages/pt/data/manifest.js"\n    },';   // Português (Brasil): courses/de/br/
+put('languages/registry.js', sub(rd('languages/registry.js'), PTR, PTR + BR.reg));
+put('languages/i18n.js', sub(rd('languages/i18n.js'), 'document.documentElement.lang = code;', 'document.documentElement.lang = code === "br" ? "pt-BR" : code;'));
+put('languages/br/ui.js', BR.ui());
+put('languages/br/data/manifest.js', rd('languages/pt/data/manifest.js').replace(/data\/pt\//g, 'data/br/').replace(/(ativeLanguage|code): "pt"/g, '$1: "br"'));
+for (const f of ['groups.js', 'storage.js', 'confetti.browser.js', 'premium.js', 'splash-anim.js', 'splash-anim.css', 'style.css', 'mobile-home.css', 'wordRain.js', 'languages/language-context.js', 'languages/launch.js', 'languages/launch.css', 'languages/launch-config.js', 'languages/datasets.js']) put(f, rd(f));
 for (const f of ['assets/home-eagle.webp', 'assets/icon-only.png', ...['base.webp', 'bub_A.webp', 'bub_ahi.webp', 'bub_ain.webp', 'bub_ajp.webp', 'bub_wen.webp', 'globe.webp', 'splash.mp3'].map(x => 'assets/splash/' + x)]) put(f, fs.readFileSync(path.join(R, f)));
 put('vacu-dati.js', me('vacu-dati.js'));
 
@@ -55,7 +61,8 @@ for (const l of codes) {
   // vācu pusei jābūt vienādai visās valodās
   const de = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'].flatMap(s => Object.values(P[l === 'lv' ? `data/${s}.js` : `data/${l}/${s}.js`])[0].map(x => [x.de_article, x.de, x.de_plural].join('|')));
   if (!ref) ref = de; else if (de.length !== ref.length || de.some((x, i) => x !== ref[i])) { const i = de.findIndex((x, i) => x !== ref[i]); console.log('VĀCU PUSE atšķiras', l, de.length, ref.length, de.filter((x, i) => x !== ref[i]).length, de[i], '<>', ref[i]); }
-  put(`data/${l}.js`, `window.DE_Z=${JSON.stringify(zlib.gzipSync(JSON.stringify(P), { level: 9 }).toString('base64'))};\n`);
+  const save = (l, P) => put(`data/${l}.js`, `window.DE_Z=${JSON.stringify(zlib.gzipSync(JSON.stringify(P), { level: 9 }).toString('base64'))};\n`);
+  save(l, P); if (l === 'pt') save('br', BR.dati(P));
 }
 console.log('valodas', codes.length, 'vārdi', ref.length, 'abos zaros mainītas saskarnes atslēgas', both);
 
@@ -67,7 +74,7 @@ for (const n of names) { const b = fs.readFileSync(path.join(AU, n)); if (len + 
 flush(); put('audio-index.js', `window.DE_AUDIO=${JSON.stringify({ max: MAX, f: names, g })};\n`); console.log('skaņa', names.length, 'faili', c, 'gabali', (tot / 1e6).toFixed(1), 'MB');
 
 let h = rd('index.html').replace(/(\.(?:js|css))\?v=\d+/g, '$1');
-h = sub(h, '<title>X Orbiglot</title>', '<title>Vācu kurss: darba versija</title>\n  <meta name="claude:search" content="Vācu valodas kursa darba versija: A1–C2 vārdu kartītes, teikumi, darbības vārdi un nodarbības 32 valodās, ar izrunas skaņu. Lietotnes izskats ar sākuma izvēlni un kartītēm.">');
+h = sub(h, '<title>X Orbiglot</title>', '<title>Vācu kurss: darba versija</title>\n  <meta name="claude:search" content="Vācu valodas kursa darba versija: A1–C2 vārdu kartītes, teikumi, darbības vārdi un nodarbības 33 valodās, ar izrunas skaņu. Lietotnes izskats ar sākuma izvēlni un kartītēm.">');
 h = sub(h, /\s*<link rel="manifest"[^>]*>/g, ''); h = h.replace(/\s*<meta http-equiv="(?:Cache-Control|Pragma|Expires)"[^>]*>/g, '');
 h = sub(h, /\s*<script src="\.\/audio-index\.js"><\/script>/g, '');
 h = sub(h, '<script src="./storage.js"></script>', '<script src="./audio-index.js"></script>\n  <script src="./vacu-dati.js"></script>\n  <script src="./storage.js"></script>');

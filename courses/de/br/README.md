@@ -1,5 +1,5 @@
 # Português (Brasil) vācu kursam (kods `br`) — darba faili
-Lietotāja uzdevums 2026-12-30. `br` ir pilnvērtīga dzimtā valoda blakus `pt` (Portugāle), kas paliek neskarta. Darba versijā vēl NAV ieslēgta (6. posms).
+Lietotāja uzdevums 2026-12-30. `br` ir pilnvērtīga dzimtā valoda blakus `pt` (Portugāle), kas paliek neskarta. Vācu darba versijā ieslēgta 2026-12-31 (6. posms).
 - `vardi.tsv` — 1. posms (2026-12-31), 9 995 vārdi: `id, level, de, glosa`. `id` = vieta līmeņa failā (`a1:0` = `data/a1.js` 1. vārds). Secība tāda pati kā `data/`.
 - `pamanits-avotos.tsv` — palīgu piezīmes: šaubīgi brazīliešu vārdi un iespējamas kļūdas LV/EN/ES/PT glosās. Kolonna `vesture` rāda, kur vārds jau izskatīts (94 no 103 avotu piezīmju vārdiem jau bija; lietotājs 2026-12-31: vairs nejautāt). Nav labotas.
 - `kartites/<līmenis>.txt` — 2. posms (2026-12-31), 803 skaidrojošās kartītes, tikai brazīliešu teksts: `### id | vācu vārds`, tad T = tulkojums, S = skaidrojums, P = piemēri, C = salīdzinājums (nozīme | piemērs), I = padoms, B = svarīgi; `_violets_`. `kartites.js` saliek pilnas kartītes: vācu tekstu un zilo/zaļo krāsu ņem no `data/pt`; ja rinda trūkst vai ir lieka, apstājas.
@@ -12,6 +12,7 @@ Lietotāja uzdevums 2026-12-30. `br` ir pilnvērtīga dzimtā valoda blakus `pt`
 - Gaita: melnraksts no angļu un spāņu kursa `br`; pieci tulkotāji izlasīja visu pret vācu vārdu, pieci citi pārskatīja (37 no 37 tīšām kļūdām atrastas), gala lēmumi Claude. A1 un A2 Claude izlasīja arī pats.
 - Avoti: Michaelis, Dicio (tikai šaubīgie vārdi, pa vienam), Hunspell pt_BR, Vikivārdnīca. Aulete un academia.org.br (VOLP) NELIETOT: noteikumi vai robots to aizliedz.
 - Lēmumi: Krüppel = aleijado (pejorativo); taubstumm = surdo-mudo (em desuso); duzen = tratar informalmente • tratar por tu; Advento ar lielo burtu; Dosenmilch = leite evaporado.
-- `kurss.txt` — 5. posms (2026-12-31), sadaļa „Kurss”: 21 nodarbība, 6 pamatlapas, treniņa kartītes; 2 264 teksta vietas `[vieta] teksts`. `kurss.js` saliek kursu: uzbūvi un vācu tekstu ņem no `data/pt`; ja vieta trūkst vai ir lieka, apstājas. Četri tulkotāji, divi citi pārskatītāji (visas 31 tīšās kļūdas), Claude izlasīja visu. Izrunas pieraksts pielāgots brazīlietim (NOTEIKUMI.md). Kur LV gramatikas teikums neprecīzs, brazīliski rakstīts precīzi.
+- `kurss.txt` — 5. posms (2026-12-31), sadaļa „Kurss”: 21 nodarbība, 6 pamatlapas, treniņa kartītes; 2 280 teksta vietas `[vieta] teksts`. `kurss.js` saliek kursu: uzbūvi un vācu tekstu ņem no `data/pt`; ja vieta trūkst vai ir lieka, apstājas. Četri tulkotāji, divi citi pārskatītāji (visas 31 tīšās kļūdas), Claude izlasīja visu. Izrunas pieraksts pielāgots brazīlietim (NOTEIKUMI.md). Kur LV gramatikas teikums neprecīzs, brazīliski rakstīts precīzi.
 - `kurss-piezimes.tsv` — pamanīts LV vai vācu kursa tekstā; NAV labots, labojumu vēsture un vārdnīcas vēl NAV pārbaudītas.
-- Atlicis: 6. pārbaude un ieslēgšana.
+- `ui.js` — saskarnes teksti (no spāņu kursa `br`, „espanhol” → „alemão”, darbības vārdu formu nosaukumi vāciski).
+- 6. posms (2026-12-31, lietotāja jā 13:59): ieslēgts ar `courses/de/app/pilna/br.js`. Pārlūkā izstaigāti visi vārdi, 803 kartītes, teikumi, 188 darbības vārdi, 21 nodarbība, pamatlapas; pārējās 32 valodas baits baitā nemainītas. Brazīlietis nav lasījis.
