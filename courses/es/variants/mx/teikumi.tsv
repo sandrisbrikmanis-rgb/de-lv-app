@@ -60,6 +60,7 @@ idx	es	mx	veids	drosiba	avots
 670	El piso tiene tres habitaciones y una cocina.	El departamento tiene tres cuartos y una cocina.	M	A	vardi.tsv: piso → departamento; habitación → cuarto
 673	¿Lo has empaquetado todo?	¿Ya empacaste todo?	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 679	¿Cuántas habitaciones tenéis?	¿Cuántos cuartos tienen?	M	A	vardi.tsv: vosotros → ustedes; habitación → cuarto
+683	¿Te bañas todos los días?	¿Nadas todos los días?	M	A	SpanishDict: bañarse – Latīņamerikā „iet dušā”; tulkojums visās valodās ir „peldēties”
 691	Me he resfriado.	Me resfrié.	P	B	UNAM (nahuatl.historicas.unam.mx): Meksikā vienkāršā pagātne
 702	Quiero amueblar de nuevo mi piso.	Quiero amueblar de nuevo mi departamento.	M	A	vardi.tsv: piso → departamento
 725	¿Tiene buena carne de vacuno?	¿Tiene buena carne de res?	M	A	vardi.tsv: carne de vacuno → carne de res

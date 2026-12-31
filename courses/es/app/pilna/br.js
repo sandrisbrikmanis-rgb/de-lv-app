@@ -11,7 +11,8 @@ const dati = (raw, vecie = {}) => {
   o['v-br'] = {
     w: V.w.map(r => { const x = W.get(r[0]), v = vecie[r[0]]; return v && v[0] === r[2] ? v[1] : x && x[2] === r[2] && x[3] ? x[3] : bad('vārds', r[0], r[2]); }),
     s: V.s.map(r => { const x = S.get(String(r[0])); return x && x[1] === r[1] && x[2] ? x[2] : bad('teikums', r[0], r[1]); }),
-    v: V.v.map(verb), vm: M.v.map(verb)
+    v: V.v.map(verb), vm: M.v.map(verb),
+    wm: Object.fromEntries(fs.readFileSync(path.join(B, '../variants/mx/glosas.tsv'), 'utf8').trim().split('\n').map(x => x.split('\t')).filter(x => x[1] === 'br').map(x => [V.w.findIndex(r => r[0] === x[0]), x[2]]))
   };
   // skaidrojošās kartītes; Meksikas slānim spāņu pusi ņem no pt, tekstu — no `mx`
   const E = raw('k-es'), P = raw('k-pt'), PX = raw('k-pt-mx'), K = new Map(LV.flatMap(l => js(`kartites/${l}.json`)).map(c => [c.ids + '|' + c.es, c]));

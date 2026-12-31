@@ -18,7 +18,7 @@ E	a1:99	la hoja	e4	Necesito hojas de afeitar nuevas.	Necesito hojas de rasurar n
 E	a1:99	la hoja	c0e	Abre el libro por la página diez.	Abre el libro en la página diez.	por la página → en la página	B
 F	a1:99	la hoja	t1	afeitar	rasurar	afeitar → rasurar	B
 E	a1:161	el fin	e2	Pagamos el alquiler a fin de mes.	Pagamos la renta a fin de mes.	alquiler → renta	B
-E	a1:161	el fin	e4	Al final de la película pone „Fin”.	Al final de la película dice „Fin”.	pone (ir rakstīts) → dice	A
+E	a1:161	el fin	e4	Al final de la película pone «Fin».	Al final de la película dice «Fin».	pone (ir rakstīts) → dice	A
 E	a1:204	fresco	e1	Por la noche el aire es fresco.	En la noche el aire es fresco.	por la noche → en la noche	B
 F	a1:204	fresco	x2	agua fresca	fruta fresca	agua fresca (Meksikā augļu dzēriens) → fruta fresca	A
 N	a1:204	fresco	e2	Quiero un vaso de agua fresca. = Es gribu glāzi vēsa ūdens.	La noche está fresca. = Nakts ir vēsa.	agua fresca (Meksikā augļu dzēriens) → cits piemērs	A

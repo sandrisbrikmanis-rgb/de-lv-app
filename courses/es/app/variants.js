@@ -1,7 +1,7 @@
 // Meksikas slānis: nodarbības (variants/mx/lessons/<l>) un gramatikas lapas (variants/mx/gramatika.json).
 const fs = require('fs'), path = require('path');
 const V = path.resolve(__dirname, '../variants/mx'), rd = f => JSON.parse(fs.readFileSync(f, 'utf8'));
-const VOS = rd(V + '/gramatika-vosotros.json'), M = rd(V + '/gramatika.json'), copy = x => JSON.parse(JSON.stringify(x));
+const VOS = rd(V + '/gramatika-vosotros.json'), M = rd(V + '/gramatika.json'), P35 = rd(V + '/gramatika-35.json'), copy = x => JSON.parse(JSON.stringify(x));
 const lesson = (l, name, d) => {
   const f = `${V}/lessons/${l}/${name}.json`; d = copy(d);
   if (!fs.existsSync(f)) return d;
@@ -19,6 +19,11 @@ const gram = (nr, d, note, l) => {
     let n = 0;
     for (const s of d.sections) for (const b of s.b) if (b.t === 'text') for (const [no, uz] of VOS.valodas[l]) if (b.s.includes(no)) { b.s = b.s.replace(no, uz); n++; }
     if (n !== 1 || d.sections.some(s => s.b.some(b => b.t === 'text' && /\*vosotros\*/.test(b.s)))) throw Error(`vosotros ${l} ${nr}: ${n}`);
+  }
+  if (nr === '35') {   // „vairākiem draugiem forma ir regulāra” der tikai vosotros formām; Meksikā (vengan, hagan) to izlaiž
+    let n = 0; const [no, uz] = P35[l];
+    for (const s of d.sections) for (const b of s.b) if (b.t === 'text' && b.s.includes(no)) { b.s = b.s.replace(no, uz); n++; }
+    if (n !== 1 && !/Para vários amigos, dizemos/.test(JSON.stringify(d))) throw Error(`35. lapa ${l}: ${n}`);
   }
   const z = M.zvaigznes[nr] || {};
   const dz = (M.dzest_tekstu || {})[nr];

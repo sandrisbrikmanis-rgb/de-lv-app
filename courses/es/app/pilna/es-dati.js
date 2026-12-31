@@ -29,10 +29,11 @@
     await window.EsAudio.index(v);
     const st = studies(l), g = G[l];
     for (const q of levels) window[q + "_WORDS"] = [];
+    const gw = v === "mx" && g.wm ? g.w.map((x, i) => g.wm[i] || x) : g.w;
     V[v].w.forEach((r, i) => {
-      const card = { id: r[0], de: r[2], lv: g.w[i], level: r[1] }, s = st[r[0]];
+      const card = { id: r[0], de: r[2], lv: gw[i], level: r[1] }, s = st[r[0]];
       if (r[3]) card.de_plural = r[3];
-      if (s) card.study = s.length === 1 && s[0].es === r[2] ? s[0] : { ...s[0], translation: g.w[i], parts: s };
+      if (s) card.study = s.length === 1 && s[0].es === r[2] ? s[0] : { ...s[0], translation: gw[i], parts: s };
       window[r[1] + "_WORDS"].push(card);
     });
     window.SENTENCE_ENTRIES = V[v].s.map((r, i) => ({ id: "s" + r[0], de: r[1], lv: g.s[i], level: "Sätze" }));

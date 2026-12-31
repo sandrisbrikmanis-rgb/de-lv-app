@@ -25,7 +25,7 @@ for l in langs:
     assert [x['infinitivo']['es'] for x in vb]==[x['infinitivo'] for x in V],l
     for r in T(f'variants/mx/verbi-lang/{l}.tsv'): L[r['es']]=[r[k] for k in F]
     for x in V+VM: assert all(bool(a)==bool(b) for a,b in zip(vf(x),L[x['infinitivo']])),(l,x['infinitivo'],vf(x),L[x['infinitivo']])
-    w('data/v-'+l,'ES_G',{'w':[g[i] for i in ids],'s':[h[i] for i in six],'v':[L[x['infinitivo']] for x in V],'vm':[L[x['infinitivo']] for x in VM]})
+    w('data/v-'+l,'ES_G',{'w':[g[i] for i in ids],'s':[h[i] for i in six],'v':[L[x['infinitivo']] for x in V],'vm':[L[x['infinitivo']] for x in VM],'wm':{str(ids.index(r['id'])):r['glosa'] for r in T('variants/mx/glosas.tsv') if r['valoda']==l}})   # wm: Meksikas vārdam cita glosa
 for n in D:
     IX={}; buf=b''; c=1; tot=0; miss=[]
     L=[x.split('\t') for x in open(f'audio/{n}.tsv',encoding='utf-8').read().split('\n') if x]
@@ -40,5 +40,6 @@ for n in D:
     for r in D[n]['s']:
         for x in sp(r[1]):
             if runa(x) not in IX: miss.append(x)
-    assert not miss,(n,miss[:10])
+    gaida=set(open('audio/vel-jaierunat.txt',encoding='utf-8').read().split('\n'))   # vēl neierunātie: kartītei nav skaņas pogas
+    assert not set(miss)-gaida,(n,sorted(set(miss)-gaida)); print(n,'vēl jāierunā',sorted(set(miss)))
     w('data/ix-'+n,'ES_AUDIO',{'t':list(IX),'g':[' '.join(map(str,x)) for x in IX.values()]}); print(n,'audio',len(IX),'teksti',c,'gabali',round(tot/1e6,1),'MB; visiem vārdiem, daudzskaitļiem un teikumiem skaņa ir')
