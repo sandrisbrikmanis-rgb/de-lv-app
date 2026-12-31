@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "viņš mala"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "viņš maltu"
     },
     "partizipVergangenheit": {
@@ -2086,7 +2086,7 @@ const VERB_ENTRIES = [
     },
     "partizipVergangenheit": {
       "de": "gerungen",
-      "lv": "laucies"
+      "lv": "lauzies"
     }
   },
   {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "viņš groza / apgriež"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "viņš grozīja / apgrieza"
     },
     "imperfektKonjunktiv": {

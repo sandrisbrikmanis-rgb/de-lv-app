@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "jis malė"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "jis maltų"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "jis sukioja / apverčia"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "jis sukiojo / apvertė"
     },
     "imperfektKonjunktiv": {

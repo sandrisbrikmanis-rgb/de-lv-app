@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "ai bloi"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "ai do të bluante"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "ai rrotullon / kthen"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "ai rrotulloi / ktheu"
     },
     "imperfektKonjunktiv": {

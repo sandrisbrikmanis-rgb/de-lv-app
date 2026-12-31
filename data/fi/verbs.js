@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "hän jauhoi"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "hän jauhaisi"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "hän kääntää / kääntää ympäri"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "hän käänsi / käänsi ympäri"
     },
     "imperfektKonjunktiv": {

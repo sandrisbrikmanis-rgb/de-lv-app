@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "he ground"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "he would grind"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "he turns / turns over"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "he turned / turned over"
     },
     "imperfektKonjunktiv": {

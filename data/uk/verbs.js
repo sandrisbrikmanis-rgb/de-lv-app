@@ -1663,7 +1663,7 @@ const VERB_ENTRIES = [
       "lv": "він молов"
     },
     "imperfektKonjunktiv": {
-      "de": "er malte",
+      "de": "er mahlte",
       "lv": "він би молов"
     },
     "partizipVergangenheit": {
@@ -3727,7 +3727,7 @@ const VERB_ENTRIES = [
       "lv": "він повертає / перевертає"
     },
     "imperfektIndikativ": {
-      "de": "er wandte / es wendete",
+      "de": "er wandte / er wendete",
       "lv": "він повертав / перевертав"
     },
     "imperfektKonjunktiv": {
