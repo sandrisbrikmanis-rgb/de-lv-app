@@ -17,6 +17,9 @@ Spāņu kursā labojumu ieraksta divās vietās: `courses/es/lang/<l>/vardi.tsv`
 
 5. **Izlemtos vārdus vairs neaiztiek** (lietotājs 2026-12-26). Pirms par vārdu jautā vai to labo, skatās `tools/vardu-parbaude/izlemti.tsv` (`python3 tools/vardu-parbaude/izlemti.py <nr>`). Ja vārds tur ir, par to nejautā un to nemaina; ja otrs palīgs to apšauba, atzīmi noraida. Katru jaunu lietotāja lēmumu par vārdu uzreiz ieraksta sarakstā.
 
+6. **Pirms ieteikt labojumu, pārbauda labojumu vēsturi** (lietotājs 2026-12-31): vai šāds gadījums jau nav izskatīts. Attiecas uz visiem kursiem un arī uz palīgu piezīmēm. Skatās pēc numura un pēc vārda: `tools/vardu-parbaude/izlemti.tsv`; `Biblioteka/<VALODA>/parbauditie.tsv` un `vardi.tsv` lietotāja datorā; projekta doki (`claude/lv-glosas-saubigas.md` u. c.); pašreizējā glosa kursa datos. Izlemts: nerāda. Jau pārbaudīts: rāda tikai, ja ir jauns avots vai lēmums šajā kursā vēl nav ielikts, un pasaka, kad un kas izlemts. Nav izskatīts: vispirms vārdnīcā, tad iesaka.
+   *Cēlonis:* 2026-12-31 nodots saraksts ar 103 „iespējamām kļūdām”, no kurām 94 vārdi jau bija izskatīti.
+
 ## Automātiskā pārbaude
 `python3 tools/vardu-parbaude/parbaude.py` — tikai lasa un ziņo, tulkojumus nemaina. Sarakstus liek /tmp/vardu-parbaude.
 - `mainas` — kas mainīts kopš pēdējās apstiprinātās pārbaudes (`stavoklis.json`): kurās valodās vārds nav aiztikts, kur otrā kursā vai kartītē palicis vecais tulkojums.
