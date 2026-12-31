@@ -1,0 +1,14 @@
+### c2:27 | die Gewichtseinheit
+T: unidade de peso
+S0: Ideia principal: die Gewichtseinheit é uma _unidade de peso_, usada para medir o peso: grama, quilograma, tonelada, libra.
+S1: Palavra composta feminina: die Gewichtseinheit, plural die Gewichtseinheiten. É formada por das Gewicht (peso) e die Einheit (_unidade_).
+S2: A palavra composta é técnica e neutra; no dia a dia, são usadas as unidades concretas (Kilogramm, Gramm, Pfund).
+P0: O quilograma é uma _unidade de peso_.
+P1: A libra é uma antiga _unidade de peso_.
+P2: Que _unidade de peso_ se usa na Alemanha?
+C0: unidade de _medida_ | O metro é uma unidade de medida.
+C1: unidade de _comprimento_ | O quilômetro é uma unidade de comprimento.
+C2: _peso_ | O peso é de dois quilos.
+I0: Em uma palavra composta, o artigo é o do último elemento: die Einheit, portanto die Gewichtseinheit.
+I1: Outras palavras formadas do mesmo jeito: Längeneinheit, Zeiteinheit, Volumeneinheit.
+B0: No dia a dia, a palavra Gewicht muitas vezes indica a massa, mas na física peso e massa são conceitos diferentes.
