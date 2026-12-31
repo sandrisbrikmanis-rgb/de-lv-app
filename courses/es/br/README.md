@@ -14,3 +14,8 @@ Lietotāja uzdevums 2026-12-30. `br` ir pilnvērtīga dzimtā valoda blakus `pt`
 - 6. posms: `ui.js` saskarne, `kurss-ui.json` kursa saskarne. Lietotnē ieliek `courses/es/app/pilna/br.js` (izsauc `build.js`); ja spāņu vārds, teikums, kartīte vai kurss mainās, būve apstājas ar „br: …”, un jālabo tulkojums šeit. `br` nav mapē `lang/`, jo rīki tur gaida tieši 32 valodas.
 - Darba versijā spāņu vārdu saraksts ir vecāks par GitHub: 4 vārdiem tur cits spāņu ieraksts, tāpēc arī cits tulkojums: a1:217 el pie • la pierna = pé • perna; b1:603 el dragón = dragão • pipa; b2:1333 el/la conocedor = conhecedor; b2:2244 hablar largo y tendido = falar longamente • conversar longamente. Nākamajā būvē pietiek ar `vardi.tsv`.
 - Pilna `build.js` palaišana vēl nav pārbaudīta: to aptur novecojuši json (lb „la planta”, pt „empeñar”). `br.js` pārbaudīts ar darba versijas datiem.
+
+## 2026-12-31 (lietotāja jā 16:06): pamanītās kļūdas pārbaudītas
+- Izlabots: b2:1575 Spānijā un Meksikā „la corredera” → „el pasador” (bulta); Meksikas „asaltar” bez „piestāt (kuģim)” (`variants/mx/glosas.tsv`); Meksikas 683. teikums „¿Nadas todos los días?”; Meksikas 5. nodarbība „sentados / sentadas”; 16. lapas apakšvirsraksts „si + presente” 31 valodā; Meksikas 35. lapā nav „forma ir regulāra” (`variants/mx/gramatika-35.json`); «Fin»; nn „kvalp”, pt „empeñar”.
+- Nav kļūda, atstāts: „ladrón” (lieto arī meksikāņu veikals Steren), „el congreso” (kartīte skaidri runā par Spāniju), „despejar”, „la estufa” (Meksikā arī malkas plīts); „la venta” vārda „undefined” vairs nav.
+- Pilnā būve darbojas. Lietotnes robežas dēļ dzīvajā versijā ir mazāki skaņas faili nekā būvē: publicējot izlaist `audio/` un `data/ix-*.js`, ja skaņa nav mainīta. Vēl neierunātie teksti: `courses/es/audio/vel-jaierunat.txt`.
