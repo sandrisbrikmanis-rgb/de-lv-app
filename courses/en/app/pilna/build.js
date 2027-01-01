@@ -1,4 +1,4 @@
-// Pilnā angļu darba versija: tā pati lietotne (index.html, ui.js, style.css), angļu dati (skaņas vēl nav). Lietotnes failus nemaina.
+// Pilnā angļu darba versija: tā pati lietotne (index.html, ui.js, style.css), angļu dati un skaņa. Lietotnes failus nemaina.
 // node courses/en/app/pilna/build.js <izvades mape>   (APP_LANG=<cita repo mape>: saskarnes tekstus languages/<l>/ui.js ņem no turienes, piem., no spanu-valoda, kur tie ir jaunāki)
 globalThis.window = globalThis;
 const fs = require('fs'), path = require('path'), cp = require('child_process'), zlib = require('zlib');
@@ -68,7 +68,7 @@ require('./kurss-build.js')(out, uiOf, codes, TX);
 // index.html
 const kurssHtml = me('kurss.html');
 let h = rd('index.html').replace(/(\.(?:js|css))\?v=\d+/g, '$1');
-h = sub(h, '<title>X Orbiglot</title>', '<title>Angļu kurss: darba versija</title>\n  <meta name="claude:search" content="Angļu valodas kursa darba versija: A1–C2 vārdu kartītes, teikumi, darbības vārdi, nodarbības un gramatika 32 valodās, britu un amerikāņu variants, pagaidām bez skaņas. Lietotnes izskats ar sākuma izvēlni un kartītēm.">');
+h = sub(h, '<title>X Orbiglot</title>', '<title>Angļu kurss: darba versija</title>\n  <meta name="claude:search" content="Angļu valodas kursa darba versija: A1–C2 vārdu kartītes, teikumi, darbības vārdi, nodarbības un gramatika 32 valodās, britu un amerikāņu variants, ar skaņu. Lietotnes izskats ar sākuma izvēlni un kartītēm.">');
 h = sub(h, /\s*<link rel="manifest"[^>]*>/g, ''); h = h.replace(/\s*<meta http-equiv="(?:Cache-Control|Pragma|Expires)"[^>]*>/g, '');
 h = sub(h, '<link rel="stylesheet" href="./splash-anim.css">', '<link rel="stylesheet" href="./splash-anim.css">\n  <link rel="stylesheet" href="./kurss.css">\n  <link rel="stylesheet" href="./en.css">');
 h = sub(h, /\s*<script src="\.\/audio-index\.js"><\/script>/g, '');
@@ -89,7 +89,7 @@ for (const f of fs.readdirSync(D)) { const [, v, d] = fs.readFileSync(path.join(
 const strings = (x, a = []) => { if (typeof x === 'number') throw Error('skaitlis'); if (typeof x === 'string') a.push(x); else if (x && typeof x === 'object') Object.values(x).forEach(y => strings(y, a)); return a; };
 const packs = {}, packOf = n => /^[vk]-(gb|us)$/.test(n) ? 'en' : n.match(/^(?:[vk]-)?(\w\w)/)[1];   // viena pakotne katrai valodai + kopīgā angļu puse
 for (const [n, [v, d]] of Object.entries(raw)) {
-  let t = d, base = n === 'k-us' ? 'k-gb' : n === 'v-us' ? 'v-gb' : /-us$/.test(n) ? n.slice(0, -3) : '';
+  let t = d, base = n === 'k-us' ? 'k-gb' : n === 'v-us' ? 'v-gb' : n === 'ix-us' ? '' : /-us$/.test(n) ? n.slice(0, -3) : '';
   const o = JSON.parse(d); strings(o);
   if (base) { const m = new Map(); strings(JSON.parse(raw[base][1])).forEach((x, i) => m.has(x) || m.set(x, i)); t = JSON.stringify(o, (k, x) => typeof x === 'string' && m.has(x) ? m.get(x) : x); }
   (packs[packOf(n)] = packs[packOf(n)] || {})[n] = [v, zlib.gzipSync(t, { level: 9 }).toString('base64'), ...(base ? [base] : [])];

@@ -51,6 +51,21 @@
     }
   };
 
-  // Skaņas vēl nav (lietotājs 2026-12-29: vispirms viss pārējais). Kad būs, šeit liek to pašu kā courses/es/app/pilna/es-dati.js.
-  window.EnAudio = { async index() {}, src: () => null, async prepare() { throw new Error("nav skaņas"); }, url: () => "", warm() {} };
+  // Skaņa: teksts -> gabals no kopīga MP3 faila. tag = „v:<id>” (vārds) vai „d:<id>” (daudzskaitlis): vārdam ar divām izrunām pasaka, kuru ņemt („lead#2” = svins)
+  const IX = {}, files = {}, urls = {};
+  const say = (s) => s.replace(/\s*\([^)]*\)/g, "").replace(/…/g, "").replace(/\s+/g, " ").trim();   // tā pati pārveide kā tools/audio_saraksts.py runa()
+  const parts = (t, tag, ix) => String(t || "").split("•").map((x) => say(x.trim())).filter(Boolean).map((x) => ix.o[tag] === x + "#2" ? x + "#2" : x);
+  const file = (v, n) => { const f = `audio/${v}-${String(n).padStart(3, "0")}.mp3`; return files[f] || (files[f] = fetch(f).then((r) => { if (!r.ok) throw new Error(f + " " + r.status); return r.arrayBuffer(); }).catch((e) => { delete files[f]; throw e; })); };
+  window.EnAudio = {
+    async index(v) { if (!IX[v]) { await window.enLoad("ix-" + v); const A = window.EN_AUDIO; IX[v] = { m: new Map(A.t.map((x, i) => [x, A.g[i].split(" ").map(Number)])), o: A.o }; } },
+    src(text, tag) { const ix = IX[variant]; if (!ix) return null; const p = parts(text, tag, ix); return p.length && p.every((x) => ix.m.has(x)) ? `en-audio:${variant}:${p.join("•")}` : null; },
+    async prepare(src) {
+      if (urls[src]) return urls[src];
+      const [, v, t] = src.match(/^en-audio:(\w+):(.*)$/s), out = [];
+      for (const x of t.split("•")) { const [n, o, len] = IX[v].m.get(x); out.push((await file(v, n)).slice(o, o + len)); }
+      return (urls[src] = URL.createObjectURL(new Blob(out, { type: "audio/mpeg" })));
+    },
+    url: (src) => urls[src] || "",
+    warm(text) { const s = this.src(text); if (s) this.prepare(s).catch(() => {}); }
+  };
 })();

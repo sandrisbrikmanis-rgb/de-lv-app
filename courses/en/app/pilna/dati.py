@@ -1,6 +1,6 @@
 """Angļu A1–C2, teikumu, darbības vārdu un kartīšu dati darba versijai: python3 dati.py <izvades mape>
 v-gb.js, v-us.js = angļu puse; v-<l>.js = tulkojumi tajā pašā secībā; k-gb.js, k-us.js = kartīšu angļu puse; k-<l>.js, k-<l>-us.js = kartīšu tulkojumi ar zīmēm *zils* _violets_.
-Skaņa: ja ir EN_MP3=<mape ar gb/ un us/> un saraksti audio/gb.tsv, audio/us.tsv, saliek ap 1 MB gabalos (kā spāņu kursā)."""
+audio/<v>-NNN.mp3 = ap 2 MB gabali no courses/en/audio/mp3 (vai EN_MP3=<mape>); ix-<v>.js = atslēga -> gabals, sākums, garums; o = vārdi ar otru izrunu."""
 import sys,os,csv,glob,json,re
 OUT=os.path.abspath(sys.argv[1]);C=os.path.abspath(os.path.dirname(os.path.abspath(__file__))+'/../..');os.chdir(C);sys.path.insert(0,'tools')
 T=lambda p:list(csv.DictReader(open(p,encoding='utf-8'),delimiter='\t',quoting=csv.QUOTE_NONE))
@@ -63,4 +63,19 @@ for l in langs:
         if l=='bg':D[v]['k']=en;w('k-'+v,'EN_KE',en)
         assert en==D[v]['k'],(l,v)
         w('k-'+l+('-us' if v=='us' else ''),'EN_K',tr)
+# skaņa
+from audio_saraksts import runa,sp
+MP3=os.path.abspath(os.environ['EN_MP3']) if 'EN_MP3' in os.environ else 'audio/mp3'
+os.makedirs(OUT+'/audio',exist_ok=True);OT=json.load(open('audio/otras.json'))
+for n in D:
+    IX={};buf=b'';c=1;tot=0
+    for f,t,_ in (x.split('\t') for x in open(f'audio/{n}.tsv',encoding='utf-8').read().split('\n') if x):
+        b=open(f'{MP3}/{n}/{f}','rb').read()
+        if len(buf)+len(b)>2000000:open(f'{OUT}/audio/{n}-{c:03}.mp3','wb').write(buf);buf=b'';c+=1
+        IX[t]=[c,len(buf),len(b)];buf+=b;tot+=len(b)
+    open(f'{OUT}/audio/{n}-{c:03}.mp3','wb').write(buf)
+    at=lambda i,x:runa(x)+'#2' if OT.get(i)==runa(x)+'#2' else runa(x)   # tāpat kā EnAudio.src ar tag
+    miss={x for r in D[n]['w'] for k,t in(('v:',r[2]),('d:',r[3])) for x in sp(t) if at(k+r[0],x) not in IX}|{x for r in D[n]['s'] for x in sp(r[1]) if runa(x) not in IX}|{k for k in OT.values() if k not in IX and n=='gb'}
+    assert not miss,(n,sorted(miss))
+    w('ix-'+n,'EN_AUDIO',{'t':list(IX),'g':[' '.join(map(str,x)) for x in IX.values()],'o':{k:x for k,x in OT.items() if x in IX}});print(n,'audio',len(IX),'teksti',c,'gabali',round(tot/1e6,1),'MB; visiem vārdiem, daudzskaitļiem un teikumiem skaņa ir')
 print('vārdi',len(W),'teikumi',len(S),'darbības vārdi',len(V),'kartītes',[len(D[v]['k']) for v in D],'valodas',len(langs))

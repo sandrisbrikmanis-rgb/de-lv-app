@@ -5,10 +5,10 @@ function enTenses() { return EN_TENSES; }
 
 // skaņa
 function resolveAudioUrl(src) { return window.EnAudio.url(src) || src; }
-function resolveSingularCardAudioSrc(card) { return card ? window.EnAudio.src(card.de) : null; }
+function resolveSingularCardAudioSrc(card) { return card ? window.EnAudio.src(card.de, "v:" + card.id) : null; }
 function a1SingularAudioFile(entry) { return entry ? entry.de : null; }
-function a1PluralAudioFile(entry) { return (entry && entry.de_plural) || null; }
-function a1AudioSrc(text) { return text ? window.EnAudio.src(text) : null; }
+function a1PluralAudioFile(entry) { return (entry && entry.de_plural && { text: entry.de_plural, tag: "d:" + entry.id }) || null; }   // tag: axes = asis / cirvji
+function a1AudioSrc(x) { return x ? window.EnAudio.src(x.text || x, x.tag) : null; }
 function a1AudioForBareWord() { return null; }
 function resolveAudioSrc() { return null; }
 function comparisonWordAudioSrc(text) { return window.EnAudio.src(text); }
